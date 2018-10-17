@@ -35,7 +35,7 @@
 `bool` : Connected
 
 #### Example:
-> Usage of [connect(cfgFile, password)](#connect(cfgFile, password)) method with the configuration file path `"~/initiator.cfg"` and the password `"password"`:
+> Usage of [connect(cfgFile, password)](#connectcfgfile-password) method with the configuration file path `"~/initiator.cfg"` and the password `"password"`:
 >
 > ```python
 > import shift
