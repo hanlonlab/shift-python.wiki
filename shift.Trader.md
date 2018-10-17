@@ -1,6 +1,6 @@
-* Constructors:
+* **Constructors**:
   * [Trader(userName)](#traderusername)
-* Functions:
+* **Functions**:
   * [connect(cfgFile, password)](#connectcfgfile-password)
   * [getPortfolioSummary()](#getportfoliosummary)
 
