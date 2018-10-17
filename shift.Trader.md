@@ -2,7 +2,7 @@
 * Constructors:
   * [Trader(userName)](#Trader(userName))
 * Functions:
-  * [connect(cfgFile, password)](#connectcfgfilepassword)
+  * [connect(cfgFile, password)](#connectcfgfile-password)
 
 ## Trader(userName)
 #### Parameters:
