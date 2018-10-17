@@ -3,7 +3,7 @@
   * [Trader(userName)](#traderusername)
 * Functions:
   * [connect(cfgFile, password)](#connectcfgfile-password)
-  * [getPortfolioSummary()](#getPortfolioSummary)
+  * [getPortfolioSummary()](#getportfoliosummary)
 
 ## Trader(userName)
 #### Parameters:
