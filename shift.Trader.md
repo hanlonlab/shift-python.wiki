@@ -22,7 +22,7 @@
 > ```
 
 ## connect(cfgFile,password)
-#### Parameter:
+#### Parameters:
 * `cfgFile : str`
 
     The path to the configuration file, usually named `initiator.cfg`.
