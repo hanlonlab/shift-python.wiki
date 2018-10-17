@@ -2,7 +2,7 @@
 * Constructors:
   * [Trader(userName)](#Trader(userName))
 * Functions:
-  * [connect(cfgFile, password)](#connectcfgfile-password)
+  * [connect(cfgFile, password)](#connect-cfgfile-password)
 
 ## Trader(userName)
 #### Parameters:
@@ -21,7 +21,7 @@
 > trader = shift.Trader("FooBar")
 > ```
 
-## connect(cfgFile, password)
+## connect(cfgFile, password) <a name="connect-cfgfile-password"></a>
 #### Parameters:
 * `cfgFile : str`
 
