@@ -52,4 +52,4 @@
 
 #### Return Value: 
 
-`shift.PortfolioSummary` : The portfolio summary, see also [shift.PortfolioSummary](#).
+`shift.PortfolioSummary` : The current portfolio summary, see also [shift.PortfolioSummary](#).
