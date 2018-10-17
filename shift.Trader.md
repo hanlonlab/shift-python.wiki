@@ -4,6 +4,7 @@
   * [connect(cfgFile, password)](#connectcfgfile-password)
   * [getPortfolioSummary()](#getportfoliosummary)
 
+# Documentations:
 ## Trader(userName)
 #### Parameters:
 * `userName : str`
