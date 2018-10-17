@@ -14,7 +14,7 @@
 `None` 
 
 #### Example:
-> Usage of the constructor [Trader(userName)](#Trader(userName)) with user name `"FooBar"`:
+> Usage of the constructor [Trader(userName)](#Traderusername) with user name `"FooBar"`:
 >
 > ```python
 > import shift
