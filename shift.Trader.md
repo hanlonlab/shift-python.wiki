@@ -48,8 +48,8 @@
 
 #### Parameters:
 
-- `None`
+`None`
 
 #### Return Value: 
 
-`shift.PortfolioSummary` : The portfolio summary, see: [shift.PortfolioSummary](#).
+`shift.PortfolioSummary` : The portfolio summary, see [shift.PortfolioSummary](#).
