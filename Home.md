@@ -7,4 +7,4 @@ import shift
 ## Classes:
 
   * [Trader](https://github.com/hanlonlab/shift-python/wiki/shift.Trader)
-  * [BestPrice](#shift.BestPrice)
+  * [BestPrice](https://github.com/hanlonlab/shift-python/wiki/shift.BestPrice)
