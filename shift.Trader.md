@@ -7,7 +7,8 @@
 ## Trader(userName)
 #### Parameters:
 * `userName : str`
-  * The user name used to log in to SHIFT.
+
+    The user name used to log in to SHIFT.
 
 #### Return Value:
 `None` 
@@ -23,9 +24,12 @@
 ## connect(cfgFile,password)
 #### Parameter:
 * `cfgFile : str`
-  * The path to the configuration file, usually named `initiator.cfg`.
+
+    The path to the configuration file, usually named `initiator.cfg`.
+
 * `password : str`
-  * The password required for login.
+
+     The password required for login.
 
 #### Return Value: 
 `bool` : Connected
