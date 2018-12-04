@@ -99,6 +99,13 @@ NA
 
 `bool` : `True` if successfully disconnected, `False` otherwise.
 
+### Example
+
+> The following example shows the usage of the disconnect() method:
+> ```python
+> trader.disconnect()
+> ```
+
 ---
 
 ## isConnected()
@@ -112,6 +119,13 @@ NA
 ### Return Value
 
 `bool` : `True` if there is a stablished connection with the server, `False` otherwise.
+
+### Example
+
+> The following example shows the usage of the isConnected() method:
+> ```python
+> trader.isConnected()
+> ```
 
 ---
 
@@ -131,13 +145,15 @@ NA
 
 > The following example shows the usage of the submitOrder(order) method:
 > ```python
-> limitBuy = shift.Order("AAPL", 100.00, 1, shift.Order.LIMIT_BUY)
+> limitBuy = shift.Order(shift.Order.LIMIT_BUY, "AAPL", 1, 100.00)
 > trader.submitOrder(limitBuy)
 > ```
 
 ---
 
 ## getPortfolioSummary()
+
+This method returns the current summary of the portfolio, which consists of the total buying power, total amount of traded shares, and total realized P&L.
 
 ### Parameters
 
@@ -153,12 +169,13 @@ NA
 > ```python
 > print("%12.2f\t%12d\t%9.2f" % (trader.getPortfolioSummary().totalBP,
 >                                trader.getPortfolioSummary().totalShares,
->                                trader.getPortfolioSummary().totalPL))
+>                                trader.getPortfolioSummary().totalRealizedPL))
 > ```
-
 ---
 
 ## getPortfolioItems()
+
+This method returns the items in the portfolio, the items are in the form of a dictionary with keys as symbol and corresponding traded price, amount of traded shares, and realized P&L.
 
 ### Parameters
 
@@ -174,12 +191,13 @@ NA
 >```python
 > for item in trader.getPortfolioItems().values():
 >     print("%s\t%6d\t%9.2f\t%7.2f" % (item.getSymbol(), item.getShares(),
->                                      item.getPrice(), item.getPL()))
+>                                      item.getPrice(), item.getRealizedPL()))
 >```
-
 ---
 
 ## getPortfolioItem(symbol)
+
+This method returns an item in the portfolio, given a user provided symbol. The item contains information such as traded price, amount of traded shares, and realized P&L.
 
 ### Parameters
 
@@ -197,12 +215,14 @@ NA
 >```python
 > item = trader.getPortfolioItem("AAPL")
 > print("%s\t%6d\t%9.2f\t%7.2f" % (item.getSymbol(), item.getShares(),
->                                  item.getPrice(), item.getPL()))
+>                                  item.getPrice(), item.getRealizedPL()))
 >```
 
 ---
 
 ## getSubmittedOrdersSize()
+
+This method returns the number of orders in the submitted orders list.
 
 ### Parameters
 
@@ -212,9 +232,19 @@ NA
 
 `int` : Number of orders in the submitted orders list.
 
+### Example
+
+> The following example shows the usage of the getSubmittedOrdersSize() method:
+>```python
+> print("Submitted orders size: " + str(trader.getSubmittedOrdersSize()))
+> Submitted orders size: 2
+>```
+
 ---
 
 ## getSubmittedOrders()
+
+This method returns the submitted orders and their information such as symbol, price, size, type, and id. This list contains all previous submitted orders, both executed or not, but does not include cancellation requests.
 
 ### Parameters
 
@@ -229,14 +259,15 @@ NA
 > The following example shows the usage of the getSubmittedOrders() method:
 >```py
 > for order in trader.getSubmittedOrders():
->     print("%s\t%5.2f\t%4d\t%s\t%s" % (order.symbol, order.price,
->                                       order.size, order.type,
->                                       order.id))
+>     print("%s\t%s\t\t%5.2f\t%4d\t%s" %
+>           (order.symbol, order.type, order.price, order.size, order.id))
 >```
 
 ---
 
 ## getWaitingListSize()
+
+This method returns the number of orders in the waiting list, in other words the orders which are not being executed yet.
 
 ### Parameters
 
@@ -246,9 +277,19 @@ NA
 
 `int` : Number of orders in the waiting list.
 
+### Example
+
+> The following example shows the usage of the getWaitingListSize() method:
+>```py
+> print("Waiting list size: " + str(trader.getWaitingListSize()))
+> Waiting list size: 6
+>```
+
 ---
 
 ## getWaitingList()
+
+This method returns orders in the waiting list and their information such as symbol, price, size, type, and id. The list contains all previous submitted orders that are yet to be executed.
 
 ### Parameters
 
@@ -263,9 +304,8 @@ NA
 > The following example shows the usage of the getWaitingList() method:
 >```python
 > for order in trader.getWaitingList():
->     print("%s\t%5.2f\t%4d\t%s\t%s" % (order.symbol, order.price,
->                                       order.size, order.type,
->                                       order.id))
+>     print("%s\t%s\t\t%5.2f\t%4d\t%s\t%s" %
+>           (order.symbol, order.type, order.price, order.size, order.id))
 >```
 
 ---
@@ -288,8 +328,6 @@ NA
 >```py
 > trader.cancelAllPendingOrders()
 > sleep(1)
-> if trader.getWaitingListSize() == 0:
->     print("no pending orders")
 >```
 
 ---
@@ -313,6 +351,7 @@ This method returns the last traded price for a given symbol.
 > The following example shows the usage of the getLastPrice(symbol) method:
 >```py
 > trader.getLastPrice("AAPL")
+> 178.74
 >```
 
 ---
@@ -344,13 +383,14 @@ This method returns what would be the closing price of a position if you were to
 > The following example shows the usage of the getClosePrice(symbol, buy, size) method:
 >```py
 > trader.getClosePrice("AAPL", True, 5)
+> 178.53
 >```
 
 ---
 
 ## getBestPrice(symbol)
 
-This method returns a [shift.BestPrice](https://github.com/hanlonlab/shift-python/wiki/shift.BestPrice) object for a given symbol.
+This method returns a [shift.BestPrice](https://github.com/hanlonlab/shift-python/wiki/shift.BestPrice) object for a given symbol. In other words, it returns the best bid and ask prices and their corresponding volume information.
 
 ### Parameters
 
@@ -367,10 +407,14 @@ This method returns a [shift.BestPrice](https://github.com/hanlonlab/shift-pytho
 > The following example shows the usage of the getBestPrice(symbol) method:
 >```py
 > bp = trader.getBestPrice("AAPL")
-> bp.getAskPrice()
-> bp.getAskSize()
 > bp.getBidPrice()
+> 178.56
 > bp.getBidSize()
+> 22
+> bp.getAskPrice()
+> 178.57
+> bp.getAskSize()
+> 16
 >```
 
 ---
@@ -393,25 +437,13 @@ This method is used to get the order book for a corresponding symbol and type.
 
 `List[shift.OrderBookEntry]` : List of order book entries, see also [shift.OrderBookEntry](https://github.com/hanlonlab/shift-python/wiki/shift.OrderBookEntry).
 
-E.g.
-
-|  Price | Destination | Type | Size | Symbol |
-| ------ | ----------- | ---- | ---- | ------ |
-| 178.66 |      Market |    B |	  18 |   AAPL |
-| 178.65 |      Market |    B |	  49 |   AAPL |
-| 178.64 |      Market |    B |	  16 |   AAPL |
-| 178.63 |      Market |    B |	   1 |   AAPL |
-| 178.61 |      Market |    B |	   6 |   AAPL |
-
-
 ### Example
 
 > The following example shows the usage of the getOrderBook(symbol, type) method:
 >```py
-> for order in trader.getOrderBook("AAPL", "B"):
->     print("%f\t%s\t%s\t%4d\t%s" % (order.price, order.destination,
->                                    order.type, order.size,
->                                    order.symbol))
+> for entry in trader.getOrderBook("AAPL", shift.OrderBookType.GLOBAL_BID, 5):
+>     print("%5.2f\t%4d\t%4d\t\t%s" % (entry.price, entry.size,
+>                                      entry.time, entry.destination))
 >```
 
 ---
@@ -434,32 +466,14 @@ This method is used to get the order book for a corresponding symbol and type, w
 
 `List[shift.OrderBookEntry]` : List of order book entries, see also [shift.OrderBookEntry](https://github.com/hanlonlab/shift-python/wiki/shift.OrderBookEntry).
 
-E.g.
-
-|  Price | Destination | Type | Size | Symbol |     Time |
-| ------ | ----------- | ---- | ---- | ------ | -------- |
-| 178.68 |         NAS |    B |    1 |	 AAPL |	63264.00 |
-| 178.67 |         NAS |    B |    2 |	 AAPL |	63262.00 |
-| 178.67 |         PSE |    B |    2 |	 AAPL |	63155.00 |
-| 178.66 |         BAT |    B |    5 |	 AAPL |	57191.00 |
-| 178.66 |         BOS |    B |    1 |	 AAPL |	62675.00 |
-| 178.66 |         BTY |    B |    1 |	 AAPL |	62668.00 |
-| 178.66 |         DEX |    B |    9 |	 AAPL |	62675.00 |
-| 178.66 |         NAS |    B |    1 |	 AAPL |	62676.00 |
-| 178.66 |         PSE |    B |   12 |	 AAPL |	57191.00 |
-| 178.65 |         DEX |    B |   49 |	 AAPL |	57190.00 |
-| 178.64 |         DEX |    B |    9 |	 AAPL |	43061.00 |
-| 178.64 |         NAS |    B |    2 |	 AAPL |	43063.00 |
-| 178.64 |         PSE |    B |    5 |	 AAPL |	43062.00 |
 
 ### Example
 
 > The following example shows the usage of the getOrderBookWithDestination(symbol, type) method:
 >```py
-> for order in trader.getOrderBookWithDestination("AAPL", "B"):
->     print("%f\t%s\t%s\t%4d\t%s\t%f" % (order.price, order.destination,
->                                        order.type, order.size,
->                                        order.symbol, order.time))
+> for entry in trader.getOrderBookWithDestination("AAPL", shift.OrderBookType.GLOBAL_BID):
+>     print("%5.2f\t%4d\t%4d\t\t%s" % (entry.price, entry.size,
+>                                      entry.time, entry.destination))
 >```
 
 ---
@@ -481,6 +495,8 @@ NA
 > The following example shows the usage of the getStockList() method:
 >```py
 > trader.getStockList()
+> ['AAPL','AXP','BA','CAT','CSCO','CVX','DIS','DWDP','GS','HD','IBM','INTC','JNJ','JPM','KO','MCD',
+> 'MMM','MRK','MSFT','NKE','PFE','PG','TRV','UNH','UTX','V','VZ','WBA','WMT','XOM']
 >```
 
 ---
@@ -496,6 +512,13 @@ NA
 ### Return Value
 
 NA
+
+### Example
+
+> The following example shows the usage of the getCompanyName(symbol) method
+>```py
+>trader.requestCompanyNames()   
+>```
 
 ---
 
@@ -516,13 +539,43 @@ NA
 > The following example shows the usage of getCompanyNames() method:
 >```python
 > trader.getCompanyNames()
+> {'AAPL': 'Apple Inc.',  
+> 'AXP': 'American Express Company',  
+> 'BA': 'The Boeing Company',  
+> 'CAT': 'Caterpillar Inc.',  
+> 'CSCO': 'Cisco Systems, Inc.',  
+> 'CVX': 'Chevron Corporation',  
+> 'DIS': 'The Walt Disney Company',  
+> 'DWDP': 'DowDuPont Inc.',  
+> 'GS': 'The Goldman Sachs Group, Inc.',  
+> 'HD': 'The Home Depot, Inc.',  
+> 'IBM': 'International Business Machines Corporation',  
+> 'INTC': 'Intel Corporation',  
+> 'JNJ': 'Johnson & Johnson',  
+> 'JPM': 'JPMorgan Chase & Co.',  
+> 'KO': 'The Coca-Cola Company',  
+> 'MCD': "McDonald's Corporation",  
+> 'MMM': '3M Company',  
+> 'MRK': 'Merck & Co., Inc.',  
+> 'MSFT': 'Microsoft Corporation',  
+> 'NKE': 'NIKE, Inc.',  
+> 'PFE': 'Pfizer Inc.',  
+> 'PG': 'The Procter & Gamble Company',  
+> 'TRV': 'The Travelers Companies, Inc.',  
+> 'UNH': 'UnitedHealth Group Incorporated',  
+> 'UTX': 'United Technologies Corporation',  
+> 'V': 'Visa Inc.',  
+> 'VZ': 'Verizon Communications Inc.',  
+> 'WBA': 'Walgreens Boots Alliance, Inc.',  
+> 'WMT': 'Walmart Inc.',  
+> 'XOM': 'Exxon Mobil Corporation'}  
 >```
 
 ---
 
 ## getCompanyName(symbol)
 
-This method return the company name for the requested symbol. A call to [requestCompanyNames()](#requestCompanyNames) is required before using this function.
+This method returns the company name for the requested symbol. A call to [requestCompanyNames()](#requestCompanyNames) is required before using this function.
 
 ### Parameters
 
@@ -538,7 +591,8 @@ This method return the company name for the requested symbol. A call to [request
 
 > The following example shows the usage of the getCompanyName(symbol) method
 >```py
-> trader.getCompanyName("AAPL")
+>trader.getCompanyName("AAPL")   
+> 'Apple Inc.'  
 >```
 
 ---
@@ -609,6 +663,13 @@ NA
 
 `bool` :  `True` if successfully cancelled, `False` otherwise (e.g. there were no processes to cancel).
 
+### Example
+
+> The following example shows the usage of the getSamplePricesSize(symbol) method:
+>```python
+>trader.cancelAllSamplePricesRequests()  
+>```
+
 ---
 
 ## getSamplePricesSize(symbol)
@@ -629,7 +690,8 @@ This method returns the number of prices currently sampled for the requested sym
 
 > The following example shows the usage of the getSamplePricesSize(symbol) method:
 >```python
-> trader.getSamplePricesSize("AAPL")
+> trader.getSamplePricesSize("AAPL")  
+> 31
 >```
 
 ---
@@ -680,7 +742,8 @@ This method returns the number of log returns currently sampled for the requeste
 
 > The following example shows the usage of the getLogReturnsSize(symbol) method
 >```python
-> trader.getLogReturnsSize("AAPL")
+> trader.getLogReturnsSize("AAPL")  
+> 30
 >```
 
 ---
@@ -708,7 +771,7 @@ This method returns all current sampled log returns for the requested symbol. A 
 > The following example shows the usage of the getLogReturns(symbol) method:
 >```py
 > trader.getLogReturns("AAPL")
-> [0.00011203854137598057, -5.6017701608901405e-05, 0.00011203226540956734, 0.000112019715587941, 0.0, 0.0, 0.0, 0.00016800604861266777, 0.0, 0.0, 0.0, 0.0, 0.0, 5.599574433823307e-05..
+> [0.00011203854137598057, -5.6017701608901405e-05, 0.00011203226540956734, 0.000112019715587941, 0.0, 0.0, 0.0, 0.00016800604861266777..
 >```
 
 ---
@@ -771,6 +834,14 @@ NA
 
 `bool` : `True` if subscription request was accepted, `False` otherwise (it will be refused if tall requested symbols are already subscribed).
 
+### Example
+
+> The following example shows the usage of the getSubscribedOrderBookList() method:
+>```python
+> trader.subAllOrderBook()
+>```
+
+
 ---
 
 ## unsubAllOrderBook()
@@ -784,6 +855,13 @@ NA
 ### Return Value
 
 `bool` : `True` if unsubscription request was accepted, `False` otherwise (it will be refused if all requested symbols are already unsubscribed).
+
+### Example
+
+> The following example shows the usage of the getSubscribedOrderBookList() method:
+>```python
+> trader.unsubAllOrderBook()
+>```
 
 ---
 
