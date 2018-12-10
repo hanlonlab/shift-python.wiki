@@ -145,7 +145,7 @@ NA
 
 > The following example shows the usage of the submitOrder(order) method:
 > ```python
-> limitBuy = shift.Order(shift.Order.LIMIT_BUY, "AAPL", 1, 100.00)
+> limitBuy = shift.Order(shift.Order.LIMIT_BUY, "AAPL", 1, 50.00)
 > trader.submitOrder(limitBuy)
 > ```
 
@@ -167,9 +167,13 @@ NA
 
 > The following example shows the usage of the getPortfolioSummary() method:
 > ```python
-> print("%12.2f\t%12d\t%9.2f" % (trader.getPortfolioSummary().totalBP,
->                                trader.getPortfolioSummary().totalShares,
->                                trader.getPortfolioSummary().totalRealizedPL))
+> print("Buying Power\tTotal Shares\tTotal P&L\tTimestamp")
+> print("%12.2f\t%12d\t%9.2f\t%s" % (trader.getPortfolioSummary().totalBP,
+>                                    trader.getPortfolioSummary().totalShares,
+>                                    trader.getPortfolioSummary().totalRealizedPL,
+>                                    trader.getPortfolioSummary().timestamp))
+> Buying Power  Total Shares    Total P&L   Timestamp
+>     72769.00           600        -4.00   2018-12-10 18:04:20.395905
 > ```
 ---
 
@@ -189,9 +193,14 @@ NA
 
 > The following example shows the usage of the getPortfolioItems() method:
 >```python
+> print("Symbol\t\tShares\t\tPrice\t\tP&L\t\tTimestamp")
 > for item in trader.getPortfolioItems().values():
->     print("%s\t%6d\t%9.2f\t%7.2f" % (item.getSymbol(), item.getShares(),
->                                      item.getPrice(), item.getRealizedPL()))
+>     print("%s\t\t%6d\t%9.2f\t%7.2f\t\t%s" %
+>           (item.getSymbol(), item.getShares(), item.getPrice(), item.getRealizedPL(), item.getTimestamp()))
+> Symbol        Shares      Price       P&L     Timestamp
+> AAPL             100     178.83     -3.00     2018-12-10 18:04:20.393751
+> MSFT             100      93.44     -1.00     2018-12-10 18:04:20.395630
+>
 >```
 ---
 
@@ -214,8 +223,11 @@ This method returns an item in the portfolio, given a user provided symbol. The 
 > The following example shows the usage of the getPortfolioItem(symbol) method:
 >```python
 > item = trader.getPortfolioItem("AAPL")
-> print("%s\t%6d\t%9.2f\t%7.2f" % (item.getSymbol(), item.getShares(),
->                                  item.getPrice(), item.getRealizedPL()))
+> print("Symbol\t\tShares\t\tPrice\t\tP&L\t\tTimestamp")
+> print("%s\t\t%6d\t%9.2f\t%7.2f\t\t%s" %
+        (item.getSymbol(), item.getShares(), item.getPrice(), item.getRealizedPL(), item.getTimestamp()))
+> Symbol        Shares      Price       P&L     Timestamp
+> AAPL             100     178.83     -3.00     2018-12-10 18:04:20.393751
 >```
 
 ---
@@ -236,8 +248,8 @@ NA
 
 > The following example shows the usage of the getSubmittedOrdersSize() method:
 >```python
-> print("Submitted orders size: " + str(trader.getSubmittedOrdersSize()))
-> Submitted orders size: 2
+> print("Submitted orders size: %d" % trader.getSubmittedOrdersSize())
+> Submitted orders size: 6
 >```
 
 ---
@@ -258,9 +270,17 @@ NA
 
 > The following example shows the usage of the getSubmittedOrders() method:
 >```py
+> print("Symbol\tType\t\t\t\t\t\tPrice\tSize\tID\t\t\t\t\t\t\t\t\t\tTimestamp")
 > for order in trader.getSubmittedOrders():
->     print("%s\t%s\t\t%5.2f\t%4d\t%s" %
->           (order.symbol, order.type, order.price, order.size, order.id))
+>     print("%s\t%s\t\t%5.2f\t%4d\t%s\t%s" %
+>           (order.symbol, order.type, order.price, order.size, order.id, order.timestamp))
+> Symbol    Type                        Price   Size    ID                                      Timestamp
+> AAPL      OrderType.MARKET_BUY         0.00      1    306bf636-96bb-4a70-bea3-0a294b8f8bd8    2018-12-10 18:04:13.206968
+> MSFT      OrderType.MARKET_BUY         0.00      1    22f6881c-df69-4832-9876-530675bf9041    2018-12-10 18:04:13.212949
+> AAPL      OrderType.MARKET_SELL        0.00      1    a85cbcbd-79ad-4cc9-aa85-5235fd0f8f44    2018-12-10 18:04:16.388690
+> MSFT      OrderType.MARKET_SELL        0.00      1    9d6bea14-b044-494d-af51-2e426f5674c5    2018-12-10 18:04:16.388982
+> AAPL      OrderType.MARKET_BUY         0.00      1    7dd0556f-1eeb-406b-8051-b8c836f713f9    2018-12-10 18:04:20.283382
+> MSFT      OrderType.MARKET_BUY         0.00      1    ade35816-4e6f-44e9-8adb-01a42a4f0e08    2018-12-10 18:04:20.283664
 >```
 
 ---
@@ -281,8 +301,8 @@ NA
 
 > The following example shows the usage of the getWaitingListSize() method:
 >```py
-> print("Waiting list size: " + str(trader.getWaitingListSize()))
-> Waiting list size: 6
+> print("Waiting list size: %d" % trader.getWaitingListSize())
+> Waiting list size: 2
 >```
 
 ---
@@ -303,9 +323,13 @@ NA
 
 > The following example shows the usage of the getWaitingList() method:
 >```python
+> print("Symbol\tType\t\t\t\t\tPrice\tSize\tID\t\t\t\t\t\t\t\t\t\tTimestamp")
 > for order in trader.getWaitingList():
 >     print("%s\t%s\t\t%5.2f\t%4d\t%s\t%s" %
->           (order.symbol, order.type, order.price, order.size, order.id))
+>           (order.symbol, order.type, order.price, order.size, order.id, order.timestamp))
+> Symbol    Type                    Price   Size    ID                                      Timestamp
+> MSFT      OrderType.LIMIT_BUY     50.00     10    1852d7ac-c088-4ffa-b805-2bf0c8166fc4    2018-12-10 18:11:25.165196
+> AAPL      OrderType.LIMIT_BUY     50.00     10    f9b8e05e-2b54-43e5-addd-c3917d824e24    2018-12-10 18:11:25.165198
 >```
 
 ---
@@ -327,7 +351,6 @@ NA
 > The following example shows the usage of the cancelAllPendingOrders() method:
 >```py
 > trader.cancelAllPendingOrders()
-> sleep(1)
 >```
 
 ---
@@ -419,7 +442,7 @@ This method returns a [shift.BestPrice](https://github.com/hanlonlab/shift-pytho
 
 ---
 
-## getOrderBook(symbol, type)
+## getOrderBook(symbol, type, no_of_entries)
 
 This method is used to get the order book for a corresponding symbol and type.
 
@@ -431,7 +454,11 @@ This method is used to get the order book for a corresponding symbol and type.
 
 * `type: shift::OrderBook::Type`
 
-    The type of the requested order book: "A" for Global Ask; "B" for Global Bid; "a" for Local Ask; and "b" for Local Bid.
+    The type of the requested order book: GLOBAL_ASK; GLOBAL_BID; LOCAL_ASK;LOCAL_BID.
+
+* `no_of_entries: int`
+
+    Display only n(no_of_entries) entries. 
 
 ### Return Value
 
@@ -441,9 +468,16 @@ This method is used to get the order book for a corresponding symbol and type.
 
 > The following example shows the usage of the getOrderBook(symbol, type) method:
 >```py
-> for entry in trader.getOrderBook("AAPL", shift.OrderBookType.GLOBAL_BID, 5):
->     print("%5.2f\t%4d\t%4d\t\t%s" % (entry.price, entry.size,
->                                      entry.time, entry.destination))
+> print("Price\tSize\tDest\tTime")
+> for order in trader.getOrderBook("AAPL", shift.OrderBookType.GLOBAL_BID, 5):
+>     print("%5.2f\t%4d\t%s\t%4d" %
+>           (order.price, order.size, order.destination, order.time))
+> Price     Size    Dest    Time
+> 178.67      41    Market  895197
+> 178.66      17    Market  895181
+> 178.65      18    Market  894804
+> 178.64       8    Market  883155
+> 178.63       9    Market  882932
 >```
 
 ---
@@ -460,7 +494,7 @@ This method is used to get the order book for a corresponding symbol and type, w
 
 * `type: shift::OrderBook::Type`
 
-    The type of the requested order book: "A" for Global Ask; "B" for Global Bid; "a" for Local Ask; and "b" for Local Bid.
+    The type of the requested order book: GLOBAL_ASK; GLOBAL_BID; LOCAL_ASK; LOCAL_BID.
 
 ### Return Value
 
@@ -471,9 +505,22 @@ This method is used to get the order book for a corresponding symbol and type, w
 
 > The following example shows the usage of the getOrderBookWithDestination(symbol, type) method:
 >```py
-> for entry in trader.getOrderBookWithDestination("AAPL", shift.OrderBookType.GLOBAL_BID):
->     print("%5.2f\t%4d\t%4d\t\t%s" % (entry.price, entry.size,
->                                      entry.time, entry.destination))
+> print("Price\tSize\tDest\tTime")
+> for order in trader.getOrderBookWithDestination("AAPL", shift.OrderBookType.GLOBAL_BID):
+>     print("%5.2f\t%4d\t%s\t\t%4d" %
+>           (order.price, order.size, order.destination, order.time))
+> Price     Size    Dest    Time
+> 178.66       6    BAT     899455
+> 178.66       7    DEX     898231
+> 178.66       9    NAS     895181
+> 178.66       5    PSE     895176
+> 178.65       5    BAT     894804
+> 178.65       6    DEX     894435
+> 178.65       2    NAS     894648
+> 178.65       4    PSE     894752
+> 178.64       2    BAT     883155
+> 178.64       2    DEX     882936
+> ...
 >```
 
 ---
@@ -517,7 +564,7 @@ NA
 
 > The following example shows the usage of the getCompanyName(symbol) method
 >```py
->trader.requestCompanyNames()   
+> trader.requestCompanyNames()   
 >```
 
 ---
@@ -591,7 +638,7 @@ This method returns the company name for the requested symbol. A call to [reques
 
 > The following example shows the usage of the getCompanyName(symbol) method
 >```py
->trader.getCompanyName("AAPL")   
+> trader.getCompanyName("AAPL")   
 > 'Apple Inc.'  
 >```
 
@@ -667,7 +714,7 @@ NA
 
 > The following example shows the usage of the getSamplePricesSize(symbol) method:
 >```python
->trader.cancelAllSamplePricesRequests()  
+> trader.cancelAllSamplePricesRequests()  
 >```
 
 ---
