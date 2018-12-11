@@ -145,7 +145,7 @@ NA
 
 > The following example shows the usage of the submitOrder(order) method:
 > ```python
-> limitBuy = shift.Order(shift.Order.LIMIT_BUY, "AAPL", 1, 50.00)
+> limitBuy = shift.Order(shift.Order.LIMIT_BUY, "AAPL", 1, 10.00)
 > trader.submitOrder(limitBuy)
 > ```
 
@@ -328,8 +328,8 @@ NA
 >     print("%s\t%s\t\t%5.2f\t%4d\t%s\t%s" %
 >           (order.symbol, order.type, order.price, order.size, order.id, order.timestamp))
 > Symbol    Type                    Price   Size    ID                                      Timestamp
-> MSFT      OrderType.LIMIT_BUY     50.00     10    1852d7ac-c088-4ffa-b805-2bf0c8166fc4    2018-12-10 18:11:25.165196
-> AAPL      OrderType.LIMIT_BUY     50.00     10    f9b8e05e-2b54-43e5-addd-c3917d824e24    2018-12-10 18:11:25.165198
+> MSFT      OrderType.LIMIT_BUY     10.00     10    1852d7ac-c088-4ffa-b805-2bf0c8166fc4    2018-12-10 18:11:25.165196
+> AAPL      OrderType.LIMIT_BUY     10.00     10    f9b8e05e-2b54-43e5-addd-c3917d824e24    2018-12-10 18:11:25.165198
 >```
 
 ---
