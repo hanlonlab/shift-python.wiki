@@ -136,7 +136,7 @@ This method submits an order to the server.
 
 ### Parameters
 
-`shift.Order`: [[Order]]
+`shift.Order`: [[shift.Order|Order]]
 
 ### Return Value
 
@@ -162,7 +162,7 @@ NA
 
 ### Return Value
 
-`shift.PortfolioSummary` : The current portfolio summary, see also [[PortfolioSummary]].
+`shift.PortfolioSummary` : The current portfolio summary, see also [[shift.PortfolioSummary|PortfolioSummary]].
 
 ### Example
 
@@ -188,7 +188,7 @@ NA
 
 ### Return Value
 
-`Dict[str, shift.PortfolioItem]` : The current portfolio items, with tickers as keys to the dictionary, see also [[PortfolioItem]].
+`Dict[str, shift.PortfolioItem]` : The current portfolio items, with tickers as keys to the dictionary, see also [[shift.PortfolioItem|PortfolioItem]].
 
 ### Example
 
@@ -217,7 +217,7 @@ This method returns an item in the portfolio, given a user provided symbol. The 
 
 ### Return Value
 
-`shift.PortfolioItem` : The portfolio item for the requested symbol, see also [[PortfolioItem]].
+`shift.PortfolioItem` : The portfolio item for the requested symbol, see also [[shift.PortfolioItem|PortfolioItem]].
 
 ### Example
 
@@ -265,7 +265,7 @@ NA
 
 ### Return Value
 
-`List[shift.Order]` : List of submitted orders, see also [[Order]].
+`List[shift.Order]` : List of submitted orders, see also [[shift.Order|Order]].
 
 ### Example
 
@@ -318,7 +318,7 @@ NA
 
 ### Return Value
 
-`List[shift.Order]` : List of orders in the waiting list, see also [[Order]].
+`List[shift.Order]` : List of orders in the waiting list, see also [[shift.Order|Order]].
 
 ### Example
 
@@ -414,7 +414,7 @@ This method returns what would be the closing price of a position if you were to
 
 ## <a id="getbestprice"></a> getBestPrice(symbol)
 
-This method returns a [[BestPrice]] object for a given symbol. In other words, it returns the best bid and ask prices and their corresponding volume information.
+This method returns a [[shift.BestPrice|BestPrice]] object for a given symbol. In other words, it returns the best bid and ask prices and their corresponding volume information.
 
 ### Parameters
 
@@ -424,7 +424,7 @@ This method returns a [[BestPrice]] object for a given symbol. In other words, i
 
 ### Return Value
 
-`shift.BestPrice` : The best price object for the requested symbol, see also [[BestPrice]].
+`shift.BestPrice` : The best price object for the requested symbol, see also [[shift.BestPrice|BestPrice]].
 
 ### Example
 
@@ -463,7 +463,7 @@ This method is used to get the order book for a corresponding symbol and type.
 
 ### Return Value
 
-`List[shift.OrderBookEntry]` : List of order book entries, see also [[OrderBookEntry]].
+`List[shift.OrderBookEntry]` : List of order book entries, see also [[shift.OrderBookEntry|OrderBookEntry]].
 
 ### Example
 
@@ -499,7 +499,7 @@ This method is used to get the order book for a corresponding symbol and type, w
 
 ### Return Value
 
-`List[shift.OrderBookEntry]` : List of order book entries, see also [[OrderBookEntry]].
+`List[shift.OrderBookEntry]` : List of order book entries, see also [[shift.OrderBookEntry|OrderBookEntry]].
 
 ### Example
 
