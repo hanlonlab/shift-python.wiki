@@ -1,5 +1,6 @@
 ### Constructors:
   * [Trader(username)](#Traderusername)
+
 ### Member Functions
   * [connect(cfgFile, password)](#connectcfgFile-password)
   * [disconnect()](#disconnect)
