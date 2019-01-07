@@ -1,5 +1,6 @@
 ### Constructors:
   * [BestPrice(globalBidPrice, globalBidSize, globalAskPrice, globalAskSize, localBidPrice, localBidSize, localAskPrice, localAskSize)](#bestprice)
+
 ### Member Functions:
   * [func(arg)](#)
 
