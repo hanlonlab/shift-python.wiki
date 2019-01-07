@@ -178,7 +178,7 @@ NA
 > ```
 ---
 
-## <a id="getporfolioitems"></a> getPortfolioItems()
+## <a id="getportfolioitems"></a> getPortfolioItems()
 
 This method returns the items in the portfolio, the items are in the form of a dictionary with keys as symbol and corresponding traded price, amount of traded shares, and realized P&L.
 
@@ -205,7 +205,7 @@ NA
 >```
 ---
 
-## <a id="getporfolioitem"></a> getPortfolioItem(symbol)
+## <a id="getportfolioitem"></a> getPortfolioItem(symbol)
 
 This method returns an item in the portfolio, given a user provided symbol. The item contains information such as traded price, amount of traded shares, and realized P&L.
 
