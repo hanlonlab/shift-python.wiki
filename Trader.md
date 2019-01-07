@@ -162,7 +162,7 @@ NA
 
 ### Return Value
 
-`shift.PortfolioSummary` : The current portfolio summary, see also [[PortfolioSummary]](https://github.com/hanlonlab/shift-python/wiki/shift.PortfolioSummary).
+`shift.PortfolioSummary` : The current portfolio summary, see also [[PortfolioSummary]].
 
 ### Example
 
@@ -188,7 +188,7 @@ NA
 
 ### Return Value
 
-`Dict[str, shift.PortfolioItem]` : The current porfolio items, with tickers as keys to the dictionary, see also [shift.PortfolioItem](https://github.com/hanlonlab/shift-python/wiki/shift.PortfolioItem).
+`Dict[str, shift.PortfolioItem]` : The current portfolio items, with tickers as keys to the dictionary, see also [[PortfolioItem]].
 
 ### Example
 
@@ -217,7 +217,7 @@ This method returns an item in the portfolio, given a user provided symbol. The 
 
 ### Return Value
 
-`shift.PortfolioItem` : The portfolio item for the requested symbol, see also [shift.PortfolioItem](https://github.com/hanlonlab/shift-python/wiki/shift.PortfolioItem).
+`shift.PortfolioItem` : The portfolio item for the requested symbol, see also [[PortfolioItem]].
 
 ### Example
 
