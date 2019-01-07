@@ -136,7 +136,7 @@ This method submits an order to the server.
 
 ### Parameters
 
-`shift.Order`: [shift.Order](https://github.com/hanlonlab/shift-python/wiki/shift.Order)
+`shift.Order`: [[Order]]
 
 ### Return Value
 
@@ -265,7 +265,7 @@ NA
 
 ### Return Value
 
-`List[shift.Order]` : List of submitted orders, see also [shift.Order](https://github.com/hanlonlab/shift-python/wiki/shift.Order).
+`List[shift.Order]` : List of submitted orders, see also [[Order]].
 
 ### Example
 
@@ -318,7 +318,7 @@ NA
 
 ### Return Value
 
-`List[shift.Order]` : List of orders in the waiting list, see also [shift.Order](https://github.com/hanlonlab/shift-python/wiki/shift.Order).
+`List[shift.Order]` : List of orders in the waiting list, see also [[Order]].
 
 ### Example
 
@@ -414,7 +414,7 @@ This method returns what would be the closing price of a position if you were to
 
 ## <a id="getbestprice"></a> getBestPrice(symbol)
 
-This method returns a [shift.BestPrice](https://github.com/hanlonlab/shift-python/wiki/shift.BestPrice) object for a given symbol. In other words, it returns the best bid and ask prices and their corresponding volume information.
+This method returns a [[BestPrice]] object for a given symbol. In other words, it returns the best bid and ask prices and their corresponding volume information.
 
 ### Parameters
 
@@ -424,7 +424,7 @@ This method returns a [shift.BestPrice](https://github.com/hanlonlab/shift-pytho
 
 ### Return Value
 
-`shift.BestPrice` : The best price object for the requested symbol, see also [shift.BestPrice](https://github.com/hanlonlab/shift-python/wiki/shift.BestPrice).
+`shift.BestPrice` : The best price object for the requested symbol, see also [[BestPrice]].
 
 ### Example
 
@@ -463,7 +463,7 @@ This method is used to get the order book for a corresponding symbol and type.
 
 ### Return Value
 
-`List[shift.OrderBookEntry]` : List of order book entries, see also [shift.OrderBookEntry](https://github.com/hanlonlab/shift-python/wiki/shift.OrderBookEntry).
+`List[shift.OrderBookEntry]` : List of order book entries, see also [[OrderBookEntry]].
 
 ### Example
 
@@ -499,7 +499,7 @@ This method is used to get the order book for a corresponding symbol and type, w
 
 ### Return Value
 
-`List[shift.OrderBookEntry]` : List of order book entries, see also [shift.OrderBookEntry](https://github.com/hanlonlab/shift-python/wiki/shift.OrderBookEntry).
+`List[shift.OrderBookEntry]` : List of order book entries, see also [[OrderBookEntry]].
 
 ### Example
 
