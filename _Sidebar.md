@@ -1,8 +1,9 @@
 **Overview**
 
- * [[SHIFT Python API]]
+  * [[SHIFT Python API]]
 
 **Classes**
 
- * [[BestPrice]]
- * [[Trader]]
+  * [[BestPrice]]
+  * [[Trader]]
+    * [[connect|Trader#connect]]
