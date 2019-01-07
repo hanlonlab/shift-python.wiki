@@ -1,8 +1,8 @@
 **Overview**
 
- * [[Home]]
+ * [[SHIFT Python API]]
 
 **Classes**
 
- * [[shift.BestPrice]]
- * [[shift.Trader]]
+ * [[BestPrice]]
+ * [[Trader]]
