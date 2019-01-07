@@ -6,4 +6,4 @@
 
   * [[BestPrice]]
   * [[Trader]]
-    * [[connect|Trader#connect]]
+    * [connect](https://github.com/hanlonlab/shift-python/wiki/Trader#connect)
