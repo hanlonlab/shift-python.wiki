@@ -1,4 +1,8 @@
-## Classes:
+**Overview**
 
-  * [[BestPrice|shift.BestPrice]]
-  * [[Trader|shift.Trader]]
+ * [[Home]]
+
+**Classes**
+
+ * [[shift.BestPrice]]
+ * [[shift.Trader]]
