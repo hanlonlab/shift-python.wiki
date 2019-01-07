@@ -162,7 +162,7 @@ NA
 
 ### Return Value
 
-`shift.PortfolioSummary` : The current portfolio summary, see also [shift.PortfolioSummary](https://github.com/hanlonlab/shift-python/wiki/shift.PortfolioSummary).
+`shift.PortfolioSummary` : The current portfolio summary, see also [[PortfolioSummary]](https://github.com/hanlonlab/shift-python/wiki/shift.PortfolioSummary).
 
 ### Example
 
