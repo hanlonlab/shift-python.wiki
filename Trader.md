@@ -152,7 +152,7 @@ NA
 
 ---
 
-## <a id="getporfoliosummary"></a> getPortfolioSummary()
+## <a id="getportfoliosummary"></a> getPortfolioSummary()
 
 This method returns the current summary of the portfolio, which consists of the total buying power, total amount of traded shares, and total realized P&L.
 
