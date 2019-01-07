@@ -1,44 +1,44 @@
 ### Constructors:
-  * [Trader(username)](#Traderusername)
+  * [Trader(username)](#trader)
 
 ### Member Functions:
-  * [connect(cfgFile, password)](#connectcfgFile-password)
+  * [connect(cfgFile, password)](#connect)
   * [disconnect()](#disconnect)
-  * [isConnected()](#isConnected)
-  * [submitOrder(order)](#submitOrderorder)
-  * [getPortfolioSummary()](#getPortfolioSummary)
-  * [getPortfolioItems()](#getPortfolioItems)
-  * [getPortfolioItem(symbol)](#getPortfolioItemsymbol)
-  * [getSubmittedOrdersSize()](#getSubmittedOrdersSize)
-  * [getSubmittedOrders()](#getSubmittedOrders)
-  * [getWaitingListSize()](#getWaitingListSize)
-  * [getWaitingList()](#getWaitingList)
-  * [cancelAllPendingOrders()](#cancelAllPendingOrders)
-  * [getLastPrice(symbol)](#getLastPricesymbol)
-  * [getClosePrice(symbol, buy, size)](#getClosePricesymbol-buy-size)
-  * [getBestPrice(symbol)](#getBestPricesymbol)
-  * [getOrderBook(symbol, type)](#getOrderBooksymbol-type)
-  * [getOrderBookWithDestination(symbol, type)](#getOrderBookWithDestinationsymbol-type)
-  * [getStockList()](#getStockList)
-  * [requestCompanyNames()](#requestCompanyNames)
-  * [getCompanyNames()](#getCompanyNames)
-  * [getCompanyName(symbol)](#getCompanyNamesymbol)
-  * [requestSamplePrices(symbols, samplingFrequency, samplingWindow)](#requestSamplePricessymbols-samplingFrequency-samplingWindow)
-  * [cancelSamplePricesRequest(symbols)](#cancelSamplePricesRequestsymbols)
-  * [cancelAllSamplePricesRequests()](#cancelAllSamplePricesRequests)
-  * [getSamplePricesSize(symbol)](#getSamplePricesSizesymbol)
-  * [getSamplePrices(symbol, midprices)](#getSamplePricessymbol-midprices)
-  * [getLogReturnsSize(symbol)](#getLogReturnsSizesymbol)
-  * [getLogReturns(symbol, midprices)](#getLogReturnssymbol-midprices)
-  * [subOrderBook(symbol)](#subOrderBooksymbol)
-  * [unsubOrderBook(symbol)](#unsubOrderBooksymbol)
-  * [subAllOrderBook()](#subAllOrderBook)
-  * [unsubAllOrderBook()](#unsubAllOrderBook)
-  * [getSubscribedOrderBookList()](#getSubscribedOrderBookList)
+  * [isConnected()](#isconnected)
+  * [submitOrder(order)](#submitorder)
+  * [getPortfolioSummary()](#getportfoliosummary)
+  * [getPortfolioItems()](#getportfolioitems)
+  * [getPortfolioItem(symbol)](#getportfolioitem)
+  * [getSubmittedOrdersSize()](#getsubmittedorderssize)
+  * [getSubmittedOrders()](#getsubmittedorders)
+  * [getWaitingListSize()](#getwaitinglistsize)
+  * [getWaitingList()](#getwaitinglist)
+  * [cancelAllPendingOrders()](#cancelallpendingorders)
+  * [getLastPrice(symbol)](#getlastprice)
+  * [getClosePrice(symbol, buy, size)](#getcloseprice)
+  * [getBestPrice(symbol)](#getbestprice)
+  * [getOrderBook(symbol, type)](#getorderbook)
+  * [getOrderBookWithDestination(symbol, type)](#getorderbookwithdestination)
+  * [getStockList()](#getstocklist)
+  * [requestCompanyNames()](#requestcompanynames)
+  * [getCompanyNames()](#getcompanynames)
+  * [getCompanyName(symbol)](#getcompanyname)
+  * [requestSamplePrices(symbols, samplingFrequency, samplingWindow)](#requestsampleprices)
+  * [cancelSamplePricesRequest(symbols)](#cancelsamplepricesrequest)
+  * [cancelAllSamplePricesRequests()](#cancelallsamplepricesrequests)
+  * [getSamplePricesSize(symbol)](#getsamplepricessize)
+  * [getSamplePrices(symbol, midprices)](#getsampleprices)
+  * [getLogReturnsSize(symbol)](#getlogreturnssize)
+  * [getLogReturns(symbol, midprices)](#getlogreturns)
+  * [subOrderBook(symbol)](#suborderbook)
+  * [unsubOrderBook(symbol)](#unsuborderbook)
+  * [subAllOrderBook()](#suballorderbook)
+  * [unsubAllOrderBook()](#unsuballorderbook)
+  * [getSubscribedOrderBookList()](#getsubscribedorderbooklist)
 
 ---
 
-## Trader(userName)
+## <a id="trader"></a> Trader(userName)
 
 ### Parameters
 
@@ -61,7 +61,7 @@
 
 ---
 
-## connect(cfgFile, password)
+## <a id="connect"></a> connect(cfgFile, password)
 
 This method connects to the server.
 
@@ -88,7 +88,7 @@ This method connects to the server.
 
 ---
 
-## disconnect()
+## <a id="disconnect"></a> disconnect()
 
 This method disconnects from the server.
 
@@ -109,7 +109,7 @@ NA
 
 ---
 
-## isConnected()
+## <a id="isconnected"></a> isConnected()
 
 This method returns the status of the connection to the server.
 
@@ -130,7 +130,7 @@ NA
 
 ---
 
-## submitOrder(order)
+## <a id="submitorder"></a> submitOrder(order)
 
 This method submits an order to the server.
 
@@ -152,7 +152,7 @@ NA
 
 ---
 
-## getPortfolioSummary()
+## <a id="getporfoliosummary"></a> getPortfolioSummary()
 
 This method returns the current summary of the portfolio, which consists of the total buying power, total amount of traded shares, and total realized P&L.
 
@@ -178,7 +178,7 @@ NA
 > ```
 ---
 
-## getPortfolioItems()
+## <a id="getporfolioitems"></a> getPortfolioItems()
 
 This method returns the items in the portfolio, the items are in the form of a dictionary with keys as symbol and corresponding traded price, amount of traded shares, and realized P&L.
 
@@ -205,7 +205,7 @@ NA
 >```
 ---
 
-## getPortfolioItem(symbol)
+## <a id="getporfolioitem"></a> getPortfolioItem(symbol)
 
 This method returns an item in the portfolio, given a user provided symbol. The item contains information such as traded price, amount of traded shares, and realized P&L.
 
@@ -233,7 +233,7 @@ This method returns an item in the portfolio, given a user provided symbol. The 
 
 ---
 
-## getSubmittedOrdersSize()
+## <a id="getsubmittedorderssize"></a> getSubmittedOrdersSize()
 
 This method returns the number of orders in the submitted orders list.
 
@@ -255,7 +255,7 @@ NA
 
 ---
 
-## getSubmittedOrders()
+## <a id="getsubmittedorders"></a> getSubmittedOrders()
 
 This method returns the submitted orders and their information such as symbol, price, size, type, and id. This list contains all previous submitted orders, both executed or not, but does not include cancellation requests.
 
@@ -286,7 +286,7 @@ NA
 
 ---
 
-## getWaitingListSize()
+## <a id="getwaitinglistsize"></a> getWaitingListSize()
 
 This method returns the number of orders in the waiting list, in other words the orders which are not being executed yet.
 
@@ -308,7 +308,7 @@ NA
 
 ---
 
-## getWaitingList()
+## <a id="getwaitinglist"></a> getWaitingList()
 
 This method returns orders in the waiting list and their information such as symbol, price, size, type, and id. The list contains all previous submitted orders that are yet to be executed.
 
@@ -335,7 +335,7 @@ NA
 
 ---
 
-## cancelAllPendingOrders()
+## <a id="cancelallpendingorders"></a> cancelAllPendingOrders()
 
 This method cancels all pending orders (i.e. the current orders in the waiting list).
 
@@ -356,7 +356,7 @@ NA
 
 ---
 
-## getLastPrice(symbol)
+## <a id="getlastprice"></a> getLastPrice(symbol)
 
 This method returns the last traded price for a given symbol.
 
@@ -380,7 +380,7 @@ This method returns the last traded price for a given symbol.
 
 ---
 
-## getClosePrice(symbol, buy, size)
+## <a id="getcloseprice"></a> getClosePrice(symbol, buy, size)
 
 This method returns what would be the closing price of a position if you were to buy/sell (a boolean parameter) a given amount of stocks (size) at the moment of the function call for a given symbol.
 
@@ -412,7 +412,7 @@ This method returns what would be the closing price of a position if you were to
 
 ---
 
-## getBestPrice(symbol)
+## <a id="getbestprice"></a> getBestPrice(symbol)
 
 This method returns a [shift.BestPrice](https://github.com/hanlonlab/shift-python/wiki/shift.BestPrice) object for a given symbol. In other words, it returns the best bid and ask prices and their corresponding volume information.
 
@@ -443,7 +443,7 @@ This method returns a [shift.BestPrice](https://github.com/hanlonlab/shift-pytho
 
 ---
 
-## getOrderBook(symbol, type, no_of_entries)
+## <a id="getorderbook"></a> getOrderBook(symbol, type, no_of_entries)
 
 This method is used to get the order book for a corresponding symbol and type.
 
@@ -483,7 +483,7 @@ This method is used to get the order book for a corresponding symbol and type.
 
 ---
 
-## getOrderBookWithDestination(symbol, type)
+## <a id="getorderbookwithdestination"></a> getOrderBookWithDestination(symbol, type)
 
 This method is used to get the order book for a corresponding symbol and type, with routing (destination) information.
  
@@ -500,7 +500,6 @@ This method is used to get the order book for a corresponding symbol and type, w
 ### Return Value
 
 `List[shift.OrderBookEntry]` : List of order book entries, see also [shift.OrderBookEntry](https://github.com/hanlonlab/shift-python/wiki/shift.OrderBookEntry).
-
 
 ### Example
 
@@ -526,7 +525,7 @@ This method is used to get the order book for a corresponding symbol and type, w
 
 ---
 
-## getStockList()
+## <a id="getstocklist"></a> getStockList()
 
 This method returns a list of all current tradable symbols.
 
@@ -549,7 +548,7 @@ NA
 
 ---
 
-## requestCompanyNames()
+## <a id="requestcompanynames"></a> requestCompanyNames()
 
 This method requests the download of company names for the current tradable symbols.
 
@@ -570,7 +569,7 @@ NA
 
 ---
 
-## getCompanyNames()
+## <a id="getcompanynames"></a> getCompanyNames()
 
 This method returns the company names for all the current tradable symbols. A call to [requestCompanyNames()](#requestCompanyNames) is required before using this function.
 
@@ -621,7 +620,7 @@ NA
 
 ---
 
-## getCompanyName(symbol)
+## <a id="getcompanyname"></a> getCompanyName(symbol)
 
 This method returns the company name for the requested symbol. A call to [requestCompanyNames()](#requestCompanyNames) is required before using this function.
 
@@ -645,7 +644,7 @@ This method returns the company name for the requested symbol. A call to [reques
 
 ---
 
-## requestSamplePrices(symbols, samplingFrequency, samplingWindow)
+## <a id="requestsampleprices"></a> requestSamplePrices(symbols, samplingFrequency, samplingWindow)
 
 This method creates a separate thread that sample prices for a given list of symbols. These sample prices can then be used to compute statistics.
 
@@ -676,7 +675,7 @@ This method creates a separate thread that sample prices for a given list of sym
 
 ---
 
-## cancelSamplePricesRequest(symbols)
+## <a id="cancelsamplepricesrequest"></a> cancelSamplePricesRequest(symbols)
 
 This method cancels all current price sampling processes for the specified symbols.
 
@@ -699,7 +698,7 @@ This method cancels all current price sampling processes for the specified symbo
 
 ---
 
-## cancelAllSamplePricesRequests()
+## <a id="cancelallsamplepricesrequests"></a> cancelAllSamplePricesRequests()
 
 This method cancels all current price sampling processes.
 
@@ -720,7 +719,7 @@ NA
 
 ---
 
-## getSamplePricesSize(symbol)
+## <a id="getsamplepricessize"></a> getSamplePricesSize(symbol)
 
 This method returns the number of prices currently sampled for the requested symbol.  A call to [requestSamplePrices(symbols, samplingFrequency, samplingWindow)](#requestSamplePricessymbols-samplingFrequency-samplingWindow) is required before using this function. The result will not exceed the `samplingWindow` size of the sample prices request.
 
@@ -744,7 +743,7 @@ This method returns the number of prices currently sampled for the requested sym
 
 ---
 
-## getSamplePrices(symbol, midprices)
+## <a id="getsampleprices"></a> getSamplePrices(symbol, midprices)
 
 This method returns all current sampled prices for the requested symbol. A call to [requestSamplePrices(symbols, samplingFrequency, samplingWindow)](#requestSamplePricessymbols-samplingFrequency-samplingWindow) is required before using this function.
 
@@ -772,7 +771,7 @@ This method returns all current sampled prices for the requested symbol. A call 
 
 ---
 
-## getLogReturnsSize(symbol)
+## <a id="getlogreturnssize"></a> getLogReturnsSize(symbol)
 
 This method returns the number of log returns currently sampled for the requested symbol.  A call to [requestSamplePrices(symbols, samplingFrequency, samplingWindow)](#requestSamplePricessymbols-samplingFrequency-samplingWindow) is required before using this function. The result will not exceed the `samplingWindow` size of the sample prices request, minus 1.
 
@@ -796,7 +795,7 @@ This method returns the number of log returns currently sampled for the requeste
 
 ---
 
-## getLogReturns(symbol, midPrices)
+## <a id="getlogreturns"></a> getLogReturns(symbol, midPrices)
 
 This method returns all current sampled log returns for the requested symbol. A call to [requestSamplePrices(symbols, samplingFrequency, samplingWindow)](#requestSamplePricessymbols-samplingFrequency-samplingWindow) is required before using this function.
 
@@ -824,7 +823,7 @@ This method returns all current sampled log returns for the requested symbol. A 
 
 ---
 
-## subOrderBook(symbol)
+## <a id="suborderbook"></a> subOrderBook(symbol)
 
 This method subscribes to the order book data stream of the requested symbol.
 
@@ -847,7 +846,7 @@ This method subscribes to the order book data stream of the requested symbol.
 
 ---
 
-## unsubOrderBook(symbol)
+## <a id="unsuborderbook"></a> unsubOrderBook(symbol)
 
 This method unsubscribes to the order book data stream of the requested symbol.
 
@@ -870,7 +869,7 @@ This method unsubscribes to the order book data stream of the requested symbol.
 
 ---
 
-## subAllOrderBook()
+## <a id="suballorderbook"></a> subAllOrderBook()
 
 This method subscribes to all order book data streams.
 
@@ -889,10 +888,9 @@ NA
 > trader.subAllOrderBook()
 >```
 
-
 ---
 
-## unsubAllOrderBook()
+## <a id="unsuballorderbook"></a> unsubAllOrderBook()
 
 This method unsubscribes from all order book data streams.
 
@@ -913,7 +911,7 @@ NA
 
 ---
 
-## getSubscribedOrderBookList()
+## <a id="getsubscribedorderbooklist"></a> getSubscribedOrderBookList()
 
 This method returns the list of all symbols for which an order book data stream subscription is active.
 
