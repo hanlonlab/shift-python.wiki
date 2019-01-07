@@ -20,7 +20,7 @@ npm install -g github-wikito-converter
 git clone https://github.com/hanlonlab/shift-python.wiki.git
 
 # Convert your GitHub wiki
-gwtc ./shift-python.wiki -t "SHIFT Python API"
+gwtc ./shift-python.wiki -n "shift-python" -t "SHIFT Python API"
 ```
 
 ### More information:
