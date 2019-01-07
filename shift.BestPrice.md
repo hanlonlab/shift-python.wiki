@@ -1,8 +1,8 @@
 ### Constructors:
-* [BestPrice(globalBidPrice, globalBidSize, globalAskPrice, globalAskSize, localBidPrice, localBidSize, localAskPrice, localAskSize)](#bestpriceglobalbidprice-globalbidsize-globalaskprice-globalasksize-localbidprice-localbidsize-localaskprice-localasksize)
+* [BestPrice(globalBidPrice, globalBidSize, globalAskPrice, globalAskSize, localBidPrice, localBidSize, localAskPrice, localAskSize)](#bestprice)
 ### Member Functions:
 * [func(arg)](#)
-## BestPrice(globalBidPrice, globalBidSize, globalAskPrice, globalAskSize, localBidPrice, localBidSize, localAskPrice, localAskSize)
+## <a id="bestprice"></a> BestPrice(globalBidPrice, globalBidSize, globalAskPrice, globalAskSize, localBidPrice, localBidSize, localAskPrice, localAskSize)
 #### Parameters:
 * `...` 
 
