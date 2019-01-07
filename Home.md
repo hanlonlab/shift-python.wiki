@@ -6,5 +6,5 @@ import shift
 ```
 ## Classes:
 
-  * BestPrice
-  * Trader
+  * [[BestPrice|shift.BestPrice]]
+  * [[Trader|shift.Trader]]
