@@ -23,13 +23,13 @@
   * [requestCompanyNames()](#requestcompanynames)
   * [getCompanyNames()](#getcompanynames)
   * [getCompanyName(symbol)](#getcompanyname)
-  * [requestSamplePrices(symbols, samplingFrequency, samplingWindow)](#requestsampleprices)
+  * [requestSamplePrices(symbols, samplingFrequency=1, samplingWindow=31)](#requestsampleprices)
   * [cancelSamplePricesRequest(symbols)](#cancelsamplepricesrequest)
   * [cancelAllSamplePricesRequests()](#cancelallsamplepricesrequests)
   * [getSamplePricesSize(symbol)](#getsamplepricessize)
-  * [getSamplePrices(symbol, midprices)](#getsampleprices)
+  * [getSamplePrices(symbol, midprices=False)](#getsampleprices)
   * [getLogReturnsSize(symbol)](#getlogreturnssize)
-  * [getLogReturns(symbol, midprices)](#getlogreturns)
+  * [getLogReturns(symbol, midprices=False)](#getlogreturns)
   * [subOrderBook(symbol)](#suborderbook)
   * [unsubOrderBook(symbol)](#unsuborderbook)
   * [subAllOrderBook()](#suballorderbook)
@@ -644,7 +644,7 @@ This method returns the company name for the requested symbol. A call to [reques
 
 ---
 
-## <a id="requestsampleprices"></a> requestSamplePrices(symbols, samplingFrequency, samplingWindow)
+## <a id="requestsampleprices"></a> requestSamplePrices(symbols, samplingFrequency=1, samplingWindow=31)
 
 This method creates a separate thread that sample prices for a given list of symbols. These sample prices can then be used to compute statistics.
 
@@ -743,7 +743,7 @@ This method returns the number of prices currently sampled for the requested sym
 
 ---
 
-## <a id="getsampleprices"></a> getSamplePrices(symbol, midprices)
+## <a id="getsampleprices"></a> getSamplePrices(symbol, midprices=False)
 
 This method returns all current sampled prices for the requested symbol. A call to [requestSamplePrices(symbols, samplingFrequency, samplingWindow)](#requestSamplePricessymbols-samplingFrequency-samplingWindow) is required before using this function.
 
@@ -795,7 +795,7 @@ This method returns the number of log returns currently sampled for the requeste
 
 ---
 
-## <a id="getlogreturns"></a> getLogReturns(symbol, midPrices)
+## <a id="getlogreturns"></a> getLogReturns(symbol, midPrices=False)
 
 This method returns all current sampled log returns for the requested symbol. A call to [requestSamplePrices(symbols, samplingFrequency, samplingWindow)](#requestSamplePricessymbols-samplingFrequency-samplingWindow) is required before using this function.
 
