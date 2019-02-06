@@ -23,19 +23,35 @@
 
 * `globalBidPrice : float`
 
+    Current best global bid price.
+
 * `globalBidSize : int`
+
+    Current available volume at the best global bid price level.
 
 * `globalAskPrice : float`
 
+    Current best global ask price.
+
 * `globalAskSize : int`
+
+   Current available volume at the best global ask price level.
 
 * `localBidPrice : float`
 
+   Current best local bid price.
+
 * `localBidSize : int`
+
+   Current available volume at the best local bid price level.
 
 * `localAskPrice : float`
 
+   Current best local ask price.
+
 * `localAskSize : int`
+
+   Current available volume at the best local ask price level.
 
 ### Return Value
 
