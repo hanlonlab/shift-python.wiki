@@ -2,10 +2,10 @@
   * [OrderBookEntry(price, size, destination, time)](#orderbookentry)
 
 ### Properties:
-  * price
-  * size
-  * destination
-  * time
+  * `price : float`
+  * `size : int`
+  * `destination : str`
+  * `time : datetime.datetime`
 
 ---
 
