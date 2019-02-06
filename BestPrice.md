@@ -98,3 +98,59 @@ NA
 `int` : Current available volume at the best ask price level, among both global and local order books.
 
 ---
+
+## <a id="getglobalbidprice"></a> getGlobalBidPrice()
+
+This method returns the best global bid price.
+
+### Parameters
+
+NA
+
+### Return Value
+
+`float` : Current best global bid price.
+
+---
+
+## <a id="getglobalbidsize"></a> getGlobalBidSize()
+
+This method returns the available volume at the best global bid price level.
+
+### Parameters
+
+NA
+
+### Return Value
+
+`int` : Current available volume at the best global bid price level.
+
+---
+
+## <a id="getglobalaskprice"></a> getGlobalAskPrice()
+
+This method returns the best global ask price.
+
+### Parameters
+
+NA
+
+### Return Value
+
+`float` : Current best global ask price.
+
+---
+
+## <a id="getglobalasksize"></a> getGlobalAskSize()
+
+This method returns the available volume at the best global ask price level.
+
+### Parameters
+
+NA
+
+### Return Value
+
+`int` : Current available volume at the best global ask price level.
+
+---
