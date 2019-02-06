@@ -154,3 +154,57 @@ NA
 `int` : Current available volume at the best global ask price level.
 
 ---
+
+## <a id="getlocalbidprice"></a> getLocalBidPrice()
+
+This method returns the best local bid price.
+
+### Parameters
+
+NA
+
+### Return Value
+
+`float` : Current best local bid price.
+
+---
+
+## <a id="getlocalbidsize"></a> getLocalBidSize()
+
+This method returns the available volume at the best local bid price level.
+
+### Parameters
+
+NA
+
+### Return Value
+
+`int` : Current available volume at the best local bid price level.
+
+---
+
+## <a id="getlocalaskprice"></a> getLocalAskPrice()
+
+This method returns the best local ask price.
+
+### Parameters
+
+NA
+
+### Return Value
+
+`float` : Current best local ask price.
+
+---
+
+## <a id="getlocalasksize"></a> getLocalAskSize()
+
+This method returns the available volume at the best local ask price level.
+
+### Parameters
+
+NA
+
+### Return Value
+
+`int` : Current available volume at the best local ask price level.
