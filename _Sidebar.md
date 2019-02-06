@@ -6,4 +6,5 @@
 
   * [[BestPrice]]
   * [[Order]]
+  * [[OrderBookEntry]]
   * [[Trader]]
