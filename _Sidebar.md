@@ -7,4 +7,6 @@
   * [[BestPrice]]
   * [[Order]]
   * [[OrderBookEntry]]
+  * [[PortfolioItem]]
+  * [[PortfolioSummary]]
   * [[Trader]]
