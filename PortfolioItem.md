@@ -20,27 +20,27 @@
 
 * `symbol : str`
 
-    A
+    Symbol of the portfolio item.
 
 * `longShares : int`
 
-    A
+    Amount of long shares in the portfolio item.
 
 * `shortShares : int `
 
-    A
+    Amount of short shares in the portfolio item.
 
 * `longPrice : float`
 
-    A
+    Average price of the long shares of the portfolio item.
 
 * `shortPrice : float`
 
-    A
+    Average price of the short shares of the portfolio item.
 
 * `realizedPL : float`
 
-    A
+    Realized P&L of the portfolio item.
 
 ### Return Value
 
@@ -50,7 +50,7 @@
 
 ## <a id="getsymbol"></a> getSymbol()
 
-A
+This method returns the symbol of the portfolio item.
 
 ### Parameters
 
@@ -58,13 +58,13 @@ NA
 
 ### Return Value
 
-`str` : A
+`str` : Symbol of the portfolio item.
 
 ---
 
 ## <a id="getshares"></a> getShares()
 
-A
+This method returns the amount of shares one has in the portfolio item.
 
 ### Parameters
 
@@ -72,13 +72,13 @@ NA
 
 ### Return Value
 
-`int` : A
+`int` : Amount of shares in the portfolio item, summarized from both long and short shares.
 
 ---
 
 ## <a id="getlongshares"></a> getLongShares()
 
-A
+This method returns the amount of long shares one has in the portfolio item.
 
 ### Parameters
 
@@ -86,13 +86,13 @@ NA
 
 ### Return Value
 
-`int` : A
+`int` : Amount of long shares in the portfolio item.
 
 ---
 
 ## <a id="getshortshares"></a> getShortShares()
 
-A
+This method returns the amount of short shares one has in the portfolio item.
 
 ### Parameters
 
@@ -100,13 +100,13 @@ NA
 
 ### Return Value
 
-`int` : A
+`int` : Amount of short shares in the portfolio item.
 
 ---
 
 ## <a id="getprice"></a> getPrice()
 
-A
+This method returns the average price of the shares of the portfolio item.
 
 ### Parameters
 
@@ -114,13 +114,13 @@ NA
 
 ### Return Value
 
-`float` : A
+`float` : Average price of the shares of the portfolio item, summarized from both long and short shares.
 
 ---
 
 ## <a id="getlongprice"></a> getLongPrice()
 
-A
+This method returns the average price of the long shares of the portfolio item.
 
 ### Parameters
 
@@ -128,13 +128,13 @@ NA
 
 ### Return Value
 
-`float` : A
+`float` : Average price of the long shares of the portfolio item.
 
 ---
 
 ## <a id="getshortprice"></a> getShortPrice()
 
-A
+This method returns the average price of the short shares of the portfolio item.
 
 ### Parameters
 
@@ -142,13 +142,13 @@ NA
 
 ### Return Value
 
-`float` : A
+`float` : Average price of the short shares of the portfolio item.
 
 ---
 
 ## <a id="getrealizedpl"></a> getRealizedPL()
 
-A
+This method returns the realized P&L of the portfolio item.
 
 ### Parameters
 
@@ -156,13 +156,13 @@ NA
 
 ### Return Value
 
-`float` : A
+`float` : Realized P&L of the portfolio item.
 
 ---
 
 ## <a id="gettimestamp"></a> getTimestamp()
 
-A
+This method returns the timestamp of when the portfolio item was last updated.
 
 ### Parameters
 
@@ -170,6 +170,6 @@ NA
 
 ### Return Value
 
-`datetime.datetime` : A
+`datetime.datetime` : Timestamp of when the portfolio item was last updated.
 
 ---
