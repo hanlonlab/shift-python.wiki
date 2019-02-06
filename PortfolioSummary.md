@@ -15,15 +15,15 @@
 
 * `totalBP : float`
 
-    A
+    Total buying power available in the account.
 
 * `totalShares : int`
 
-    A
+    Total amount of (long and short) shares traded so far by the account.
 
 * `totalRealizedPL : float `
 
-    A
+    Total realized P&L of the account.
 
 ### Return Value
 
@@ -33,7 +33,7 @@
 
 ## <a id="gettotalbp"></a> getTotalBP()
 
-A
+This method returns the total buying power available in the account.
 
 ### Parameters
 
@@ -41,13 +41,13 @@ NA
 
 ### Return Value
 
-`float` : A
+`float` : Total buying power available in the account.
 
 ---
 
 ## <a id="gettotalshares"></a> gettotalshares()
 
-A
+This method returns the total amount of (long and short) shares traded so far by the account.
 
 ### Parameters
 
@@ -55,13 +55,13 @@ NA
 
 ### Return Value
 
-`int` : A
+`int` : Total amount of (long and short) shares traded so far by the account.
 
 ---
 
 ## <a id="gettotalrealizedpl"></a> getTotalRealizedPL()
 
-A
+This method returns the total realized P&L of the account.
 
 ### Parameters
 
@@ -69,7 +69,7 @@ NA
 
 ### Return Value
 
-`float` : A
+`float` : Total realized P&L of the account.
 
 ---
 
