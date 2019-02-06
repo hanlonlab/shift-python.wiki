@@ -173,8 +173,8 @@ NA
 >                                      trader.getPortfolioSummary().getTotalShares(),
 >                                      trader.getPortfolioSummary().getTotalRealizedPL(),
 >                                      trader.getPortfolioSummary().getTimestamp()))
-> Buying Power  Total Shares    Total P&L   Timestamp
->     72769.00           600        -4.00   2018-12-10 18:04:20.395905
+> Buying Power	Total Shares	Total P&L	Timestamp
+>    975810.00	         600	     3.00	2019-02-06 14:12:21.069935
 > ```
 ---
 
@@ -198,9 +198,9 @@ NA
 > for item in trader.getPortfolioItems().values():
 >     print("%6s\t\t%6d\t%9.2f\t%7.2f\t\t%26s" %
 >           (item.getSymbol(), item.getShares(), item.getPrice(), item.getRealizedPL(), item.getTimestamp()))
-> Symbol        Shares      Price       P&L     Timestamp
->   AAPL           100     178.83     -3.00     2018-12-10 18:04:20.393751
->   MSFT           100      93.44     -1.00     2018-12-10 18:04:20.395630
+> Symbol		Shares	    Price	    P&L		Timestamp
+>   AAPL		  -100	   166.92	   0.00		2019-02-06 14:12:21.069960
+>    XOM		  -100	    75.01	   3.00		2019-02-06 14:12:21.068282
 >
 >```
 ---
@@ -227,8 +227,8 @@ This method returns an item in the portfolio, given a user provided symbol. The 
 > print("Symbol\t\tShares\t\tPrice\t\tP&L\t\tTimestamp")
 > print("%6s\t\t%6d\t%9.2f\t%7.2f\t\t%26s" %
 >       (item.getSymbol(), item.getShares(), item.getPrice(), item.getRealizedPL(), item.getTimestamp()))
-> Symbol        Shares      Price       P&L     Timestamp
->   AAPL           100     178.83     -3.00     2018-12-10 18:04:20.393751
+> Symbol		Shares	    Price	    P&L		Timestamp
+>   AAPL		  -100	   166.92	   0.00		2019-02-06 14:12:21.069960
 >```
 
 ---
@@ -250,7 +250,7 @@ NA
 > The following example shows the usage of the getSubmittedOrdersSize() method:
 >```python
 > print("Submitted orders size: %d" % trader.getSubmittedOrdersSize())
-> Submitted orders size: 6
+> Submitted orders size: 9
 >```
 
 ---
@@ -275,13 +275,16 @@ NA
 > for order in trader.getSubmittedOrders():
 >     print("%6s\t%21s\t%7.2f\t\t%4d\t%36s\t%26s" %
 >           (order.symbol, order.type, order.price, order.size, order.id, order.timestamp))
-> Symbol                     Type        Price   Size    ID                                      Timestamp
->   AAPL     OrderType.MARKET_BUY         0.00      1    306bf636-96bb-4a70-bea3-0a294b8f8bd8    2018-12-10 18:04:13.206968
->   MSFT     OrderType.MARKET_BUY         0.00      1    22f6881c-df69-4832-9876-530675bf9041    2018-12-10 18:04:13.212949
->   AAPL    OrderType.MARKET_SELL         0.00      1    a85cbcbd-79ad-4cc9-aa85-5235fd0f8f44    2018-12-10 18:04:16.388690
->   MSFT    OrderType.MARKET_SELL         0.00      1    9d6bea14-b044-494d-af51-2e426f5674c5    2018-12-10 18:04:16.388982
->   AAPL     OrderType.MARKET_BUY         0.00      1    7dd0556f-1eeb-406b-8051-b8c836f713f9    2018-12-10 18:04:20.283382
->   MSFT     OrderType.MARKET_BUY         0.00      1    ade35816-4e6f-44e9-8adb-01a42a4f0e08    2018-12-10 18:04:20.283664
+> Symbol			 Type	  Price		Size	ID					Timestamp
+>   AAPL	  OrderType.LIMIT_BUY	  10.00		   1	7a4c180d-eb7d-4b5c-ad8a-811dace2bb80	2019-02-06 14:08:36.910916
+>   AAPL	  OrderType.LIMIT_BUY	  10.00		  10	fdc63be9-14db-498d-a9aa-2747ac944eb8	2019-02-06 14:08:39.024619
+>    XOM	  OrderType.LIMIT_BUY	  10.00		  10	0ac9874c-62dd-439d-afc0-c859fb91fb90	2019-02-06 14:08:39.024905
+>   AAPL	 OrderType.MARKET_BUY	   0.00		   1	d7608d65-1e88-4bee-b554-67369c516db0	2019-02-06 14:10:41.599557
+>    XOM	 OrderType.MARKET_BUY	   0.00		   1	3552989b-e547-4fa3-88e7-ee6dff3021a2	2019-02-06 14:10:41.599861
+>   AAPL	OrderType.MARKET_SELL	   0.00		   1	9b8282c0-be5c-4045-b8b2-dcfa02e68488	2019-02-06 14:11:59.011548
+>    XOM	OrderType.MARKET_SELL	   0.00		   1	52779f1e-35b0-418c-86de-0ead3c87f348	2019-02-06 14:11:59.011790
+>   AAPL	OrderType.MARKET_SELL	   0.00		   1	854832a7-bad3-49e4-9e86-e8d574ac471e	2019-02-06 14:12:21.016001
+>    XOM	OrderType.MARKET_SELL	   0.00		   1	1a34cafd-6652-48b7-8808-9e5629e505bf	2019-02-06 14:12:21.017010
 >```
 
 ---
@@ -303,7 +306,7 @@ NA
 > The following example shows the usage of the getWaitingListSize() method:
 >```py
 > print("Waiting list size: %d" % trader.getWaitingListSize())
-> Waiting list size: 2
+> Waiting list size: 3
 >```
 
 ---
@@ -328,9 +331,10 @@ NA
 > for order in trader.getWaitingList():
 >     print("%6s\t%21s\t%7.2f\t\t%4d\t%36s\t%26s" %
 >           (order.symbol, order.type, order.price, order.size, order.id, order.timestamp))
-> Symbol                   Type     Price   Size    ID                                      Timestamp
->   MSFT    OrderType.LIMIT_BUY     10.00     10    1852d7ac-c088-4ffa-b805-2bf0c8166fc4    2018-12-10 18:11:25.165196
->   AAPL    OrderType.LIMIT_BUY     10.00     10    f9b8e05e-2b54-43e5-addd-c3917d824e24    2018-12-10 18:11:25.165198
+> Symbol			 Type	  Price		Size	ID					Timestamp
+>    XOM	  OrderType.LIMIT_BUY	  10.00		  10	0ac9874c-62dd-439d-afc0-c859fb91fb90	2019-02-06 14:08:39.106050
+>   AAPL	  OrderType.LIMIT_BUY	  10.00		   1	7a4c180d-eb7d-4b5c-ad8a-811dace2bb80	2019-02-06 14:08:39.106052
+>   AAPL	  OrderType.LIMIT_BUY	  10.00		  10	fdc63be9-14db-498d-a9aa-2747ac944eb8	2019-02-06 14:08:39.106053
 >```
 
 ---
@@ -375,7 +379,7 @@ This method returns the last traded price for a given symbol.
 > The following example shows the usage of the getLastPrice(symbol) method:
 >```py
 > trader.getLastPrice("AAPL")
-> 178.74
+> 166.75
 >```
 
 ---
@@ -407,7 +411,7 @@ This method returns what would be the closing price of a position if you were to
 > The following example shows the usage of the getClosePrice(symbol, buy, size) method:
 >```py
 > trader.getClosePrice("AAPL", True, 5)
-> 178.53
+> 166.89
 >```
 
 ---
@@ -432,13 +436,13 @@ This method returns a [[shift.BestPrice|BestPrice]] object for a given symbol. I
 >```py
 > bp = trader.getBestPrice("AAPL")
 > bp.getBidPrice()
-> 178.56
+> 166.64
 > bp.getBidSize()
-> 22
+> 28
 > bp.getAskPrice()
-> 178.57
+> 178.68
 > bp.getAskSize()
-> 16
+> 12
 >```
 
 ---
@@ -473,12 +477,12 @@ This method is used to get the order book for a corresponding symbol and type.
 > for order in trader.getOrderBook("AAPL", shift.OrderBookType.GLOBAL_BID, 5):
 >     print("%7.2f\t\t%4d\t%6s\t\t%19s" %
 >           (order.price, order.size, order.destination, order.time))
-> Price     Size    Dest    Time
-> 178.67      41    Market  895197
-> 178.66      17    Market  895181
-> 178.65      18    Market  894804
-> 178.64       8    Market  883155
-> 178.63       9    Market  882932
+>   Price		Size	  Dest		Time
+>  166.64		  11	Market		2018-12-17 04:39:37
+>  166.63		   9	Market		2018-12-17 04:39:27
+>  166.62		   3	Market		2018-12-17 04:39:27
+>  166.61		   1	Market		2018-12-17 04:39:27
+>  166.60		  18	Market		2018-12-17 04:39:26
 >```
 
 ---
@@ -509,17 +513,19 @@ This method is used to get the order book for a corresponding symbol and type, w
 > for order in trader.getOrderBookWithDestination("AAPL", shift.OrderBookType.GLOBAL_BID):
 >     print("%7.2f\t\t%4d\t%6s\t\t%19s" %
 >           (order.price, order.size, order.destination, order.time))
-> Price     Size    Dest    Time
-> 178.66       6    BAT     899455
-> 178.66       7    DEX     898231
-> 178.66       9    NAS     895181
-> 178.66       5    PSE     895176
-> 178.65       5    BAT     894804
-> 178.65       6    DEX     894435
-> 178.65       2    NAS     894648
-> 178.65       4    PSE     894752
-> 178.64       2    BAT     883155
-> 178.64       2    DEX     882936
+>   Price		Size	  Dest		Time
+>  166.34		   2	   NAS		2018-12-17 04:41:08
+>  166.34		   3	   BAT		2018-12-17 04:41:08
+>  166.34		   1	   BAT		2018-12-17 04:41:08
+>  166.34		   3	   DEX		2018-12-17 04:41:08
+>  166.34		   4	   NYS		2018-12-17 04:41:08
+>  166.34		   6	   NYS		2018-12-17 04:41:08
+>  166.33		   4	   BAT		2018-12-17 04:32:46
+>  166.33		   1	   BAT		2018-12-17 04:32:37
+>  166.33		   1	   BAT		2018-12-17 04:32:45
+>  166.33		   1	   BAT		2018-12-17 04:32:45
+>  166.33		   8	   BAT		2018-12-17 04:32:45
+>  166.33		   8	   BAT		2018-12-17 04:32:45
 > ...
 >```
 
@@ -766,7 +772,7 @@ This method returns all current sampled prices for the requested symbol. A call 
 > The following example shows the usage of the getSamplePrices(symbol) method:
 >```python
 > trader.getSamplePrices("AAPL")
-> [179.39, 179.38, 179.38, 179.38, 179.38, 179.38, 179.38, 179.39, 179.39, 179.39, 179.40, 179.40, 179.40, 179.39..
+> [166.19, 166.19, 166.19, 166.2, 166.19, 166.18, 166.15, 166.15, 166.12, 166.13, 166.08, 166.08, 166.06, 166.06..
 >```
 
 ---
@@ -818,7 +824,7 @@ This method returns all current sampled log returns for the requested symbol. A 
 > The following example shows the usage of the getLogReturns(symbol) method:
 >```py
 > trader.getLogReturns("AAPL")
-> [0.00011203854137598057, -5.6017701608901405e-05, 0.00011203226540956734, 0.000112019715587941, 0.0, 0.0, 0.0, 0.00016800604861266777..
+> [0.0001205182285284323, 0.0, -0.00030132280940353695, 0.00012054001943262449, 0.0, -0.000241094570513134..
 >```
 
 ---
