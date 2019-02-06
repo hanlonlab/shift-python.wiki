@@ -5,4 +5,5 @@
 **Classes**
 
   * [[BestPrice]]
+  * [[Order]]
   * [[Trader]]
