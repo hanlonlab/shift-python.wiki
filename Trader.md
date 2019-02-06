@@ -226,7 +226,7 @@ This method returns an item in the portfolio, given a user provided symbol. The 
 > item = trader.getPortfolioItem("AAPL")
 > print("Symbol\t\tShares\t\tPrice\t\tP&L\t\tTimestamp")
 > print("%6s\t\t%6d\t%9.2f\t%7.2f\t\t%26s" %
-        (item.getSymbol(), item.getShares(), item.getPrice(), item.getRealizedPL(), item.getTimestamp()))
+>       (item.getSymbol(), item.getShares(), item.getPrice(), item.getRealizedPL(), item.getTimestamp()))
 > Symbol        Shares      Price       P&L     Timestamp
 >   AAPL           100     178.83     -3.00     2018-12-10 18:04:20.393751
 >```
