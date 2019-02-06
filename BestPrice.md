@@ -21,4 +21,80 @@
 
 ### Parameters
 
-* `...` 
+* `globalBidPrice : float`
+
+* `globalBidSize : int`
+
+* `globalAskPrice : float`
+
+* `globalAskSize : int`
+
+* `localBidPrice : float`
+
+* `localBidSize : int`
+
+* `localAskPrice : float`
+
+* `localAskSize : int`
+
+### Return Value
+
+`None`
+
+---
+
+## <a id="getbidprice"></a> getBidPrice()
+
+This method returns the best bid price.
+
+### Parameters
+
+NA
+
+### Return Value
+
+`float` : Current best bid price, among both global and local order books.
+
+---
+
+## <a id="getbidsize"></a> getBidSize()
+
+This method returns the available volume at the best bid price level.
+
+### Parameters
+
+NA
+
+### Return Value
+
+`int` : Current available volume at the best bid price level, among both global and local order books.
+
+---
+
+## <a id="getaskprice"></a> getAskPrice()
+
+This method returns the best ask price.
+
+### Parameters
+
+NA
+
+### Return Value
+
+`float` : Current best ask price, among both global and local order books.
+
+---
+
+## <a id="getasksize"></a> getAskSize()
+
+This method returns the available volume at the best ask price level.
+
+### Parameters
+
+NA
+
+### Return Value
+
+`int` : Current available volume at the best ask price level, among both global and local order books.
+
+---
