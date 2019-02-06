@@ -459,7 +459,11 @@ This method is used to get the order book for a corresponding symbol and type.
 
 * `type: shift::OrderBook::Type`
 
-    The type of the requested order book: GLOBAL_BID; GLOBAL_ASK; LOCAL_BID; LOCAL_ASK.
+    The type of the requested order book. The possible values are:
+    * shift.OrderBookType.GLOBAL_BID
+    * shift.OrderBookType.GLOBAL_ASK
+    * shift.OrderBookType.LOCAL_BID
+    * shift.OrderBookType.LOCAL_ASK
 
 * `maxLevel: int`
 
@@ -499,7 +503,11 @@ This method is used to get the order book for a corresponding symbol and type, w
 
 * `type: shift::OrderBook::Type`
 
-    The type of the requested order book: GLOBAL_ASK; GLOBAL_BID; LOCAL_ASK; LOCAL_BID.
+    The type of the requested order book. The possible values are:
+    * shift.OrderBookType.GLOBAL_BID
+    * shift.OrderBookType.GLOBAL_ASK
+    * shift.OrderBookType.LOCAL_BID
+    * shift.OrderBookType.LOCAL_ASK
 
 ### Return Value
 
