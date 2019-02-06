@@ -447,7 +447,7 @@ This method returns a [[shift.BestPrice|BestPrice]] object for a given symbol. I
 
 ---
 
-## <a id="getorderbook"></a> getOrderBook(symbol, type, maxLevel)
+## <a id="getorderbook"></a> getOrderBook(symbol, type, maxLevel=99)
 
 This method is used to get the order book for a corresponding symbol and type.
 
