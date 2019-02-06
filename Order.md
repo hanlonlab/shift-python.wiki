@@ -39,7 +39,7 @@
 
 * `id : str`
 
-    The id of the order. It is only required for the cancellation of orders.
+    The ID of the order. It is only required for the cancellation of orders.
 
 ### Return Value
 
