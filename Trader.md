@@ -670,7 +670,7 @@ This method creates a separate thread that sample prices for a given list of sym
 
 * `samplingFrequency: float`
 
-    The sampling frequency (default = 1).
+    The sampling frequency, in seconds (default = 1).
 
 * `samplingWindow: int`
 
