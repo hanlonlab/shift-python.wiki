@@ -19,7 +19,7 @@
 
 * `size : int`
 
-    The size of the order book entry.
+    The size of the order book entry (1 size = 100 shares).
 
 * `destination : str`
 
