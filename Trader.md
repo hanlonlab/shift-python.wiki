@@ -14,8 +14,10 @@
   * [getWaitingListSize()](#getwaitinglistsize)
   * [getWaitingList()](#getwaitinglist)
   * [cancelAllPendingOrders()](#cancelallpendingorders)
-  * [getLastPrice(symbol)](#getlastprice)
   * [getClosePrice(symbol, buy, size)](#getcloseprice)
+  * [getLastPrice(symbol)](#getlastprice)
+  * [getLastSize(symbol)](#getlastsize)
+  * [getLastTradeTime()](#getlasttradetime)
   * [getBestPrice(symbol)](#getbestprice)
   * [getOrderBook(symbol, type, maxLevel=99)](#getorderbook)
   * [getOrderBookWithDestination(symbol, type)](#getorderbookwithdestination)
@@ -27,9 +29,9 @@
   * [cancelSamplePricesRequest(symbols)](#cancelsamplepricesrequest)
   * [cancelAllSamplePricesRequests()](#cancelallsamplepricesrequests)
   * [getSamplePricesSize(symbol)](#getsamplepricessize)
-  * [getSamplePrices(symbol, midprices=False)](#getsampleprices)
+  * [getSamplePrices(symbol, midPrices=False)](#getsampleprices)
   * [getLogReturnsSize(symbol)](#getlogreturnssize)
-  * [getLogReturns(symbol, midprices=False)](#getlogreturns)
+  * [getLogReturns(symbol, midPrices=False)](#getlogreturns)
   * [subOrderBook(symbol)](#suborderbook)
   * [unsubOrderBook(symbol)](#unsuborderbook)
   * [subAllOrderBook()](#suballorderbook)
@@ -360,30 +362,6 @@ NA
 
 ---
 
-## <a id="getlastprice"></a> getLastPrice(symbol)
-
-This method returns the last traded price for a given symbol.
-
-### Parameters
-
-* `symbol: str`
-
-    The symbol of the requested last price.
-
-### Return Value
-
-`float` : The last price for the requested symbol.
-
-### Example
-
-> The following example shows the usage of the getLastPrice(symbol) method:
->```py
-> trader.getLastPrice("AAPL")
-> 166.75
->```
-
----
-
 ## <a id="getcloseprice"></a> getClosePrice(symbol, buy, size)
 
 This method returns what would be the closing price of a position if you were to buy/sell (a boolean parameter) a given amount of stocks (size) at the moment of the function call for a given symbol.
@@ -412,6 +390,76 @@ This method returns what would be the closing price of a position if you were to
 >```py
 > trader.getClosePrice("AAPL", True, 5)
 > 166.89
+>```
+
+---
+
+## <a id="getlastprice"></a> getLastPrice(symbol)
+
+This method returns the last traded price for a given symbol.
+
+### Parameters
+
+* `symbol: str`
+
+    The symbol of the requested last price.
+
+### Return Value
+
+`float` : The last traded price for the requested symbol.
+
+### Example
+
+> The following example shows the usage of the getLastPrice(symbol) method:
+>```py
+> trader.getLastPrice("AAPL")
+> 166.75
+>```
+
+---
+
+## <a id="getlastsize"></a> [NOT AVAILABLE YET] getLastSize(symbol)
+
+This method returns the last traded size for a given symbol.
+
+### Parameters
+
+* `symbol: str`
+
+    The symbol of the requested last price.
+
+### Return Value
+
+`int` : The last traded size for the requested symbol.
+
+### Example
+
+> The following example shows the usage of the getLastSize(symbol) method:
+>```py
+> trader.getLastSize("AAPL")
+> 2
+>```
+
+---
+
+## <a id="getlasttradetime"></a> [NOT AVAILABLE YET] getLastTradeTime()
+
+This method returns the time of the last trade in the simulation.
+
+### Parameters
+
+NA
+
+### Return Value
+
+`datetime.datetime` : The time of the last trade in the simulation.
+
+### Example
+
+> The following example shows the usage of the getLastTradeTime() method:
+>```py
+> trader.getLastTradeTime()
+> datetime.datetime(2018, 12, 17, 9, 56, 30)
 >```
 
 ---
@@ -576,7 +624,7 @@ NA
 
 ### Example
 
-> The following example shows the usage of the getCompanyName(symbol) method
+> The following example shows the usage of the requestCompanyNames() method
 >```py
 > trader.requestCompanyNames()   
 >```
@@ -682,7 +730,7 @@ This method creates a separate thread that sample prices for a given list of sym
 
 ### Example
 
-> The following example shows the usage of the requestSamplePrices() method
+> The following example shows the usage of the requestSamplePrices(symbols, samplingFrequency, samplingWindow) method
 >```py
 > trader.requestSamplePrices(["AAPL", "CSCO", "INTC", "MSFT"])
 >```
@@ -726,7 +774,7 @@ NA
 
 ### Example
 
-> The following example shows the usage of the getSamplePricesSize(symbol) method:
+> The following example shows the usage of the cancelAllSamplePricesRequests() method:
 >```python
 > trader.cancelAllSamplePricesRequests()  
 >```
@@ -757,7 +805,7 @@ This method returns the number of prices currently sampled for the requested sym
 
 ---
 
-## <a id="getsampleprices"></a> getSamplePrices(symbol, midprices=False)
+## <a id="getsampleprices"></a> getSamplePrices(symbol, midPrices=False)
 
 This method returns all current sampled prices for the requested symbol. A call to [requestSamplePrices(symbols, samplingFrequency, samplingWindow)](#requestSamplePricessymbols-samplingFrequency-samplingWindow) is required before using this function.
 
@@ -777,7 +825,7 @@ This method returns all current sampled prices for the requested symbol. A call 
 
 ### Example
 
-> The following example shows the usage of the getSamplePrices(symbol) method:
+> The following example shows the usage of the getSamplePrices(symbol, midPrices) method:
 >```python
 > trader.getSamplePrices("AAPL")
 > [166.19, 166.19, 166.19, 166.2, 166.19, 166.18, 166.15, 166.15, 166.12, 166.13, 166.08, 166.08, 166.06, 166.06..
@@ -829,7 +877,7 @@ This method returns all current sampled log returns for the requested symbol. A 
 
 ### Example
 
-> The following example shows the usage of the getLogReturns(symbol) method:
+> The following example shows the usage of the getLogReturns(symbol, midPrices) method:
 >```py
 > trader.getLogReturns("AAPL")
 > [0.0001205182285284323, 0.0, -0.00030132280940353695, 0.00012054001943262449, 0.0, -0.000241094570513134..
@@ -897,7 +945,7 @@ NA
 
 ### Example
 
-> The following example shows the usage of the getSubscribedOrderBookList() method:
+> The following example shows the usage of the subAllOrderBook() method:
 >```python
 > trader.subAllOrderBook()
 >```
@@ -918,7 +966,7 @@ NA
 
 ### Example
 
-> The following example shows the usage of the getSubscribedOrderBookList() method:
+> The following example shows the usage of the unsubAllOrderBook() method:
 >```python
 > trader.unsubAllOrderBook()
 >```
