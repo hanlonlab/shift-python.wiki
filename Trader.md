@@ -378,7 +378,7 @@ This method returns what would be the closing price of a position if you were to
 
 * `size: int`
 
-    The size of the position to close.
+    The size of the position to close (1 size = 100 shares).
 
 ### Return Value
 
@@ -396,7 +396,7 @@ This method returns what would be the closing price of a position if you were to
 
 ## <a id="getlastprice"></a> getLastPrice(symbol)
 
-This method returns the last traded price for a given symbol.
+This method returns the last traded price for a given symbol. **Synchronization with [getLastSize(symbol)](#getlastsize) is not guaranteed.**
 
 ### Parameters
 
@@ -420,7 +420,7 @@ This method returns the last traded price for a given symbol.
 
 ## <a id="getlastsize"></a> [NOT AVAILABLE YET] getLastSize(symbol)
 
-This method returns the last traded size for a given symbol.
+This method returns the last traded size for a given symbol. **Synchronization with [getLastPrice(symbol)](#getlastprice) is not guaranteed.**
 
 ### Parameters
 
@@ -430,7 +430,7 @@ This method returns the last traded size for a given symbol.
 
 ### Return Value
 
-`int` : The last traded size for the requested symbol.
+`int` : The last traded size for the requested symbol (1 size = 100 shares).
 
 ### Example
 
@@ -515,7 +515,7 @@ This method is used to get the order book for a corresponding symbol and type.
 
 * `maxLevel: int`
 
-    The display size, i.e. the number of top prices that will be returned (default = 99).
+    The display length, i.e. the number of top prices that will be returned (default = 99).
 
 ### Return Value
 
@@ -633,7 +633,7 @@ NA
 
 ## <a id="getcompanynames"></a> getCompanyNames()
 
-This method returns the company names for all the current tradable symbols. A call to [requestCompanyNames()](#requestCompanyNames) is required before using this function.
+This method returns the company names for all the current tradable symbols. A call to [requestCompanyNames()](#requestcompanynames) is required before using this function.
 
 ### Parameters
 
@@ -783,7 +783,7 @@ NA
 
 ## <a id="getsamplepricessize"></a> getSamplePricesSize(symbol)
 
-This method returns the number of prices currently sampled for the requested symbol.  A call to [requestSamplePrices(symbols, samplingFrequency, samplingWindow)](#requestSamplePricessymbols-samplingFrequency-samplingWindow) is required before using this function. The result will not exceed the `samplingWindow` size of the sample prices request.
+This method returns the number of prices currently sampled for the requested symbol.  A call to [requestSamplePrices(symbols, samplingFrequency, samplingWindow)](#requestsampleprices) is required before using this function. The result will not exceed the `samplingWindow` size of the sample prices request.
 
 ### Parameters
 
@@ -807,7 +807,7 @@ This method returns the number of prices currently sampled for the requested sym
 
 ## <a id="getsampleprices"></a> getSamplePrices(symbol, midPrices=False)
 
-This method returns all current sampled prices for the requested symbol. A call to [requestSamplePrices(symbols, samplingFrequency, samplingWindow)](#requestSamplePricessymbols-samplingFrequency-samplingWindow) is required before using this function.
+This method returns all current sampled prices for the requested symbol. A call to [requestSamplePrices(symbols, samplingFrequency, samplingWindow)](#requestsampleprices) is required before using this function.
 
 ### Parameters
 
@@ -835,7 +835,7 @@ This method returns all current sampled prices for the requested symbol. A call 
 
 ## <a id="getlogreturnssize"></a> getLogReturnsSize(symbol)
 
-This method returns the number of log returns currently sampled for the requested symbol.  A call to [requestSamplePrices(symbols, samplingFrequency, samplingWindow)](#requestSamplePricessymbols-samplingFrequency-samplingWindow) is required before using this function. The result will not exceed the `samplingWindow` size of the sample prices request, minus 1.
+This method returns the number of log returns currently sampled for the requested symbol.  A call to [requestSamplePrices(symbols, samplingFrequency, samplingWindow)](#requestsampleprices) is required before using this function. The result will not exceed the `samplingWindow` size of the sample prices request, minus 1.
 
 ### Parameters
 
@@ -859,7 +859,7 @@ This method returns the number of log returns currently sampled for the requeste
 
 ## <a id="getlogreturns"></a> getLogReturns(symbol, midPrices=False)
 
-This method returns all current sampled log returns for the requested symbol. A call to [requestSamplePrices(symbols, samplingFrequency, samplingWindow)](#requestSamplePricessymbols-samplingFrequency-samplingWindow) is required before using this function.
+This method returns all current sampled log returns for the requested symbol. A call to [requestSamplePrices(symbols, samplingFrequency, samplingWindow)](#requestsampleprices) is required before using this function.
 
 ### Parameters
 
