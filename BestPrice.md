@@ -27,7 +27,7 @@
 
 * `globalBidSize : int`
 
-    Current available volume at the best global bid price level.
+    Current available volume at the best global bid price level (1 size = 100 shares).
 
 * `globalAskPrice : float`
 
@@ -35,7 +35,7 @@
 
 * `globalAskSize : int`
 
-    Current available volume at the best global ask price level.
+    Current available volume at the best global ask price level (1 size = 100 shares).
 
 * `localBidPrice : float`
 
@@ -43,7 +43,7 @@
 
 * `localBidSize : int`
 
-    Current available volume at the best local bid price level.
+    Current available volume at the best local bid price level (1 size = 100 shares).
 
 * `localAskPrice : float`
 
@@ -51,7 +51,7 @@
 
 * `localAskSize : int`
 
-    Current available volume at the best local ask price level.
+    Current available volume at the best local ask price level (1 size = 100 shares).
 
 ### Return Value
 
@@ -83,7 +83,7 @@ NA
 
 ### Return Value
 
-`int` : Current available volume at the best bid price level, among both global and local order books.
+`int` : Current available volume at the best bid price level, among both global and local order books (1 size = 100 shares).
 
 ---
 
@@ -111,7 +111,7 @@ NA
 
 ### Return Value
 
-`int` : Current available volume at the best ask price level, among both global and local order books.
+`int` : Current available volume at the best ask price level, among both global and local order books (1 size = 100 shares).
 
 ---
 
@@ -139,7 +139,7 @@ NA
 
 ### Return Value
 
-`int` : Current available volume at the best global bid price level.
+`int` : Current available volume at the best global bid price level (1 size = 100 shares).
 
 ---
 
@@ -167,7 +167,7 @@ NA
 
 ### Return Value
 
-`int` : Current available volume at the best global ask price level.
+`int` : Current available volume at the best global ask price level (1 size = 100 shares).
 
 ---
 
@@ -195,7 +195,7 @@ NA
 
 ### Return Value
 
-`int` : Current available volume at the best local bid price level.
+`int` : Current available volume at the best local bid price level (1 size = 100 shares).
 
 ---
 
@@ -223,6 +223,6 @@ NA
 
 ### Return Value
 
-`int` : Current available volume at the best local ask price level.
+`int` : Current available volume at the best local ask price level (1 size = 100 shares).
 
 ---
