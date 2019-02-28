@@ -6,6 +6,7 @@
   * [disconnect()](#disconnect)
   * [isConnected()](#isconnected)
   * [submitOrder(order)](#submitorder)
+  * [submitCancellation(order)](#submitcancellation)
   * [getPortfolioSummary()](#getportfoliosummary)
   * [getPortfolioItems()](#getportfolioitems)
   * [getPortfolioItem(symbol)](#getportfolioitem)
@@ -150,6 +151,28 @@ NA
 > ```python
 > limitBuy = shift.Order(shift.Order.LIMIT_BUY, "AAPL", 1, 10.00)
 > trader.submitOrder(limitBuy)
+> ```
+
+---
+
+## <a id="submitcancellation"></a> [NOT AVAILABLE YET] submitCancellation(order)
+
+This method submits a cancel order to the server. Order ID and price must match previously submitted limit orders.
+
+### Parameters
+
+`shift.Order`: [[shift.Order|Order]]
+
+### Return Value
+
+NA
+
+### Example
+
+> The following example shows the usage of the submitCancellation(order) method:
+> ```python
+> for order in trader.getWaitingList():
+>     trader.submitCancellation(order)
 > ```
 
 ---
