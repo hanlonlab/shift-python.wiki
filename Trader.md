@@ -155,7 +155,7 @@ NA
 
 ---
 
-## <a id="submitcancellation"></a> [NOT AVAILABLE YET] submitCancellation(order)
+## <a id="submitcancellation"></a> submitCancellation(order)
 
 This method submits a cancel order to the server. Order ID and price must match previously submitted limit orders.
 
@@ -441,7 +441,7 @@ This method returns the last traded price for a given symbol. **Synchronization 
 
 ---
 
-## <a id="getlastsize"></a> [NOT AVAILABLE YET] getLastSize(symbol)
+## <a id="getlastsize"></a> getLastSize(symbol)
 
 This method returns the last traded size for a given symbol. **Synchronization with [getLastPrice(symbol)](#getlastprice) is not guaranteed.**
 
@@ -465,7 +465,7 @@ This method returns the last traded size for a given symbol. **Synchronization w
 
 ---
 
-## <a id="getlasttradetime"></a> [NOT AVAILABLE YET] getLastTradeTime()
+## <a id="getlasttradetime"></a> getLastTradeTime()
 
 This method returns the time of the last trade in the simulation.
 
