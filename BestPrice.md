@@ -224,5 +224,3 @@ NA
 ### Return Value
 
 `int` : Current available volume at the best local ask price level (1 size = 100 shares).
-
----
