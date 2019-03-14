@@ -171,5 +171,3 @@ NA
 ### Return Value
 
 `datetime.datetime` : Timestamp of when the portfolio item was last updated.
-
----
