@@ -84,5 +84,3 @@ NA
 ### Return Value
 
 `datetime.datetime` : Timestamp of when the portfolio summary was last updated.
-
----
