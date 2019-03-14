@@ -44,5 +44,3 @@
 ### Return Value
 
 `None`
-
----
