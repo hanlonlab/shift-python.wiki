@@ -14,7 +14,6 @@
   * [getSubmittedOrders()](#getsubmittedorders)
   * [getWaitingListSize()](#getwaitinglistsize)
   * [getWaitingList()](#getwaitinglist)
-  * [cancelAllPendingOrders()](#cancelallpendingorders)
   * [getClosePrice(symbol, buy, size)](#getcloseprice)
   * [getLastPrice(symbol)](#getlastprice)
   * [getLastSize(symbol)](#getlastsize)
@@ -201,6 +200,7 @@ NA
 > Buying Power	Total Shares	Total P&L	Timestamp
 >    975810.00	         600	     3.00	2019-02-06 14:12:21.069935
 > ```
+
 ---
 
 ## <a id="getportfolioitems"></a> getPortfolioItems()
@@ -228,6 +228,7 @@ NA
 >    XOM		  -100	    75.01	   3.00		2019-02-06 14:12:21.068282
 >
 >```
+
 ---
 
 ## <a id="getportfolioitem"></a> getPortfolioItem(symbol)
@@ -362,6 +363,8 @@ NA
 >   AAPL	  OrderType.LIMIT_BUY	  10.00		  10	fdc63be9-14db-498d-a9aa-2747ac944eb8	2019-02-06 14:08:39.106053
 >```
 
+<!---
+
 ---
 
 ## <a id="cancelallpendingorders"></a> cancelAllPendingOrders()
@@ -382,6 +385,8 @@ NA
 >```py
 > trader.cancelAllPendingOrders()
 >```
+
+-->
 
 ---
 
@@ -1014,5 +1019,3 @@ NA
 >```python
 > trader.getSubscribedOrderBookList()
 >```
-
----
