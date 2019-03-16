@@ -12,6 +12,7 @@
   * [getPortfolioItem(symbol)](#getportfolioitem)
   * [getSubmittedOrdersSize()](#getsubmittedorderssize)
   * [getSubmittedOrders()](#getsubmittedorders)
+  * [getOrder(orderID)](#getorder)
   * [getWaitingListSize()](#getwaitinglistsize)
   * [getWaitingList()](#getwaitinglist)
   * [getClosePrice(symbol, buy, size)](#getcloseprice)
@@ -156,7 +157,7 @@ NA
 
 ## <a id="submitcancellation"></a> submitCancellation(order)
 
-This method submits a cancel order to the server. Order ID and price must match previously submitted limit orders.
+This method converts a limit order into a cancel order, and submits it to the server. Order ID and price are kept the same, and the size of the order is subtracted by its executed size.
 
 ### Parameters
 
@@ -311,6 +312,33 @@ NA
 >    XOM	OrderType.MARKET_SELL	   0.00		   1	52779f1e-35b0-418c-86de-0ead3c87f348	2019-02-06 14:11:59.011790
 >   AAPL	OrderType.MARKET_SELL	   0.00		   1	854832a7-bad3-49e4-9e86-e8d574ac471e	2019-02-06 14:12:21.016001
 >    XOM	OrderType.MARKET_SELL	   0.00		   1	1a34cafd-6652-48b7-8808-9e5629e505bf	2019-02-06 14:12:21.017010
+>```
+
+---
+
+## <a id="getorder"></a> [NOT AVAILABLE YET] getOrder(orderID)
+
+This method returns a previously submitted order, given a user provided order ID.
+
+### Parameters
+
+* `orderID: str`
+
+    The id of a previously submitted order.
+
+### Return Value
+
+`shift.Order` : The order corresponding to the provided order ID, see also [[shift.Order|Order]].
+
+### Example
+
+> The following example shows the usage of the getOrder(orderID) method:
+>```python
+> order = trader.getOrder("7a4c180d-eb7d-4b5c-ad8a-811dace2bb80")
+> print("%6s\t%21s\t%7.2f\t\t%4d\t%36s\t%26s" %
+>       (order.symbol, order.type, order.price, order.size, order.id, order.timestamp))
+> Symbol			 Type	  Price		Size	ID					Timestamp
+>   AAPL	  OrderType.LIMIT_BUY	  10.00		   1	7a4c180d-eb7d-4b5c-ad8a-811dace2bb80	2019-02-06 14:08:36.910916
 >```
 
 ---
