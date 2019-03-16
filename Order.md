@@ -11,11 +11,11 @@
       * shift.Order.CANCEL_ASK
   * `symbol : str`
   * `size : int`
-  * `executed_size : int`
+  * **[NOT AVAILABLE YET]** `executed_size : int`
   * `price : float`
-  * `executed_price : float`
+  * **[NOT AVAILABLE YET]** `executed_price : float`
   * `id : str`
-  * `status : shift::Order::Status`. The possible values are:
+  * **[NOT AVAILABLE YET]** `status : shift::Order::Status`. The possible values are:
     * shift.Order.PENDING_NEW
     * shift.Order.NEW
     * shift.Order.PARTIALLY_FILLED
