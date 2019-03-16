@@ -2,11 +2,27 @@
   * [Order(type, symbol, size, price=0.0, id="")](#order)
 
 ### Properties:
-  * `type : shift::Order::Type`
+  * `type : shift::Order::Type`. The possible values are:
+      * shift.Order.LIMIT_BUY
+      * shift.Order.LIMIT_SELL
+      * shift.Order.MARKET_BUY
+      * shift.Order.MARKET_SELL
+      * shift.Order.CANCEL_BID
+      * shift.Order.CANCEL_ASK
   * `symbol : str`
   * `size : int`
+  * `executed_size : int`
   * `price : float`
+  * `executed_price : float`
   * `id : str`
+  * `status : shift::Order::Status`. The possible values are:
+    * shift.Order.PENDING_NEW
+    * shift.Order.NEW
+    * shift.Order.PARTIALLY_FILLED
+    * shift.Order.FILLED
+    * shift.Order.CANCELED
+    * shift.Order.PENDING_CANCEL
+    * shift.Order.REJECTED
   * `timestamp : datetime.datetime`
 
 ---
@@ -17,13 +33,7 @@
 
 * `type : shift::Order::Type`
 
-    The type of the order. The possible values are:
-    * shift.Order.LIMIT_BUY
-    * shift.Order.LIMIT_SELL
-    * shift.Order.MARKET_BUY
-    * shift.Order.MARKET_SELL
-    * shift.Order.CANCEL_BID
-    * shift.Order.CANCEL_ASK
+    The type of the order.
 
 * `symbol : str`
 
