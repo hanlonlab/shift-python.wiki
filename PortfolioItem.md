@@ -1,5 +1,5 @@
 ### Constructors:
-  * [PortfolioItem(symbol, longShares, shortShares, longPrice, shortPrice, realizedPL)](#portfolioitem)
+  * [PortfolioItem(symbol, long_shares, short_shares, long_price, short_price, realized_pl)](#portfolioitem)
 
 ### Member Functions:
   * [getSymbol()](#getsymbol)
@@ -14,7 +14,7 @@
 
 ---
 
-## <a id="portfolioitem"></a> PortfolioItem(symbol, longShares, shortShares, longPrice, shortPrice, realizedPL)
+## <a id="portfolioitem"></a> PortfolioItem(symbol, long_shares, short_shares, long_price, short_price, realized_pl)
 
 ### Parameters
 
@@ -22,23 +22,23 @@
 
     Symbol of the portfolio item.
 
-* `longShares : int`
+* `long_shares : int`
 
     Amount of long shares in the portfolio item.
 
-* `shortShares : int `
+* `short_shares : int `
 
     Amount of short shares in the portfolio item.
 
-* `longPrice : float`
+* `long_price : float`
 
     Average price of the long shares of the portfolio item.
 
-* `shortPrice : float`
+* `short_price : float`
 
     Average price of the short shares of the portfolio item.
 
-* `realizedPL : float`
+* `realized_pl : float`
 
     Realized P&L of the portfolio item.
 
