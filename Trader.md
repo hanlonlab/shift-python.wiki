@@ -2,7 +2,7 @@
   * [Trader(username)](#trader)
 
 ### Member Functions:
-  * [connect(cfgFile, password)](#connect)
+  * [connect(cfg_file, password)](#connect)
   * [disconnect()](#disconnect)
   * [isConnected()](#isconnected)
   * [submitOrder(order)](#submitorder)
@@ -12,7 +12,7 @@
   * [getPortfolioItem(symbol)](#getportfolioitem)
   * [getSubmittedOrdersSize()](#getsubmittedorderssize)
   * [getSubmittedOrders()](#getsubmittedorders)
-  * [getOrder(orderID)](#getorder)
+  * [getOrder(order_id)](#getorder)
   * [getWaitingListSize()](#getwaitinglistsize)
   * [getWaitingList()](#getwaitinglist)
   * [getClosePrice(symbol, buy, size)](#getcloseprice)
@@ -20,19 +20,19 @@
   * [getLastSize(symbol)](#getlastsize)
   * [getLastTradeTime()](#getlasttradetime)
   * [getBestPrice(symbol)](#getbestprice)
-  * [getOrderBook(symbol, type, maxLevel=99)](#getorderbook)
+  * [getOrderBook(symbol, type, max_level=99)](#getorderbook)
   * [getOrderBookWithDestination(symbol, type)](#getorderbookwithdestination)
   * [getStockList()](#getstocklist)
   * [requestCompanyNames()](#requestcompanynames)
   * [getCompanyNames()](#getcompanynames)
   * [getCompanyName(symbol)](#getcompanyname)
-  * [requestSamplePrices(symbols, samplingFrequency=1, samplingWindow=31)](#requestsampleprices)
+  * [requestSamplePrices(symbols, sampling_frequency=1, sampling_window=31)](#requestsampleprices)
   * [cancelSamplePricesRequest(symbols)](#cancelsamplepricesrequest)
   * [cancelAllSamplePricesRequests()](#cancelallsamplepricesrequests)
   * [getSamplePricesSize(symbol)](#getsamplepricessize)
-  * [getSamplePrices(symbol, midPrices=False)](#getsampleprices)
+  * [getSamplePrices(symbol, mid_prices=False)](#getsampleprices)
   * [getLogReturnsSize(symbol)](#getlogreturnssize)
-  * [getLogReturns(symbol, midPrices=False)](#getlogreturns)
+  * [getLogReturns(symbol, mid_prices=False)](#getlogreturns)
   * [subOrderBook(symbol)](#suborderbook)
   * [unsubOrderBook(symbol)](#unsuborderbook)
   * [subAllOrderBook()](#suballorderbook)
@@ -64,13 +64,13 @@
 
 ---
 
-## <a id="connect"></a> connect(cfgFile, password)
+## <a id="connect"></a> connect(cfg_file, password)
 
 This method connects to the server.
 
 ### Parameters
 
-* `cfgFile : str`
+* `cfg_file : str`
 
     The path to the configuration file, usually named `initiator.cfg`.
 
@@ -84,7 +84,7 @@ This method connects to the server.
 
 ### Example
 
-> The following example shows the usage of the connect(cfgFile, password) method:
+> The following example shows the usage of the connect(cfg_file, password) method:
 > ```python
 > trader.connect("initiator.cfg", "password")
 > ```
@@ -316,13 +316,13 @@ NA
 
 ---
 
-## <a id="getorder"></a> [NOT AVAILABLE YET] getOrder(orderID)
+## <a id="getorder"></a> [NOT AVAILABLE YET] getOrder(order_id)
 
 This method returns a previously submitted order, given a user provided order ID.
 
 ### Parameters
 
-* `orderID: str`
+* `order_id: str`
 
     The id of a previously submitted order.
 
@@ -332,7 +332,7 @@ This method returns a previously submitted order, given a user provided order ID
 
 ### Example
 
-> The following example shows the usage of the getOrder(orderID) method:
+> The following example shows the usage of the getOrder(order_id) method:
 >```python
 > order = trader.getOrder("7a4c180d-eb7d-4b5c-ad8a-811dace2bb80")
 > print("%6s\t%21s\t%7.2f\t\t%4d\t%36s\t%26s" %
@@ -551,7 +551,7 @@ This method returns a [[shift.BestPrice|BestPrice]] object for a given symbol. I
 
 ---
 
-## <a id="getorderbook"></a> getOrderBook(symbol, type, maxLevel=99)
+## <a id="getorderbook"></a> getOrderBook(symbol, type, max_level=99)
 
 This method is used to get the order book for a corresponding symbol and type.
 
@@ -569,7 +569,7 @@ This method is used to get the order book for a corresponding symbol and type.
     * shift.OrderBookType.LOCAL_BID
     * shift.OrderBookType.LOCAL_ASK
 
-* `maxLevel: int`
+* `max_level: int`
 
     The display length, i.e. the number of top prices that will be returned (default = 99).
 
@@ -579,7 +579,7 @@ This method is used to get the order book for a corresponding symbol and type.
 
 ### Example
 
-> The following example shows the usage of the getOrderBook(symbol, type, maxLevel) method:
+> The following example shows the usage of the getOrderBook(symbol, type, max_level) method:
 >```py
 > print("  Price\t\tSize\t  Dest\t\tTime")
 > for order in trader.getOrderBook("AAPL", shift.OrderBookType.GLOBAL_BID, 5):
@@ -762,7 +762,7 @@ This method returns the company name for the requested symbol. A call to [reques
 
 ---
 
-## <a id="requestsampleprices"></a> requestSamplePrices(symbols, samplingFrequency=1, samplingWindow=31)
+## <a id="requestsampleprices"></a> requestSamplePrices(symbols, sampling_frequency=1, sampling_window=31)
 
 This method creates a separate thread that sample prices for a given list of symbols. These sample prices can then be used to compute statistics.
 
@@ -772,11 +772,11 @@ This method creates a separate thread that sample prices for a given list of sym
 
     List of requested symbols.
 
-* `samplingFrequency: float`
+* `sampling_frequency: float`
 
     The sampling frequency, in seconds (default = 1).
 
-* `samplingWindow: int`
+* `sampling_window: int`
 
     The sampling window size, i.e. the number of sample prices that will be kept in memory (default = 31).
 
@@ -786,7 +786,7 @@ This method creates a separate thread that sample prices for a given list of sym
 
 ### Example
 
-> The following example shows the usage of the requestSamplePrices(symbols, samplingFrequency, samplingWindow) method
+> The following example shows the usage of the requestSamplePrices(symbols, sampling_frequency, sampling_window) method
 >```py
 > trader.requestSamplePrices(["AAPL", "CSCO", "INTC", "MSFT"])
 >```
@@ -861,7 +861,7 @@ This method returns the number of prices currently sampled for the requested sym
 
 ---
 
-## <a id="getsampleprices"></a> getSamplePrices(symbol, midPrices=False)
+## <a id="getsampleprices"></a> getSamplePrices(symbol, mid_prices=False)
 
 This method returns all current sampled prices for the requested symbol. A call to [requestSamplePrices(symbols, samplingFrequency, samplingWindow)](#requestsampleprices) is required before using this function.
 
@@ -871,7 +871,7 @@ This method returns all current sampled prices for the requested symbol. A call 
 
     The symbol of the requested sample prices.
 
-* `midPrices: bool`
+* `mid_prices: bool`
 
     `True` for mid prices, `False` for last prices (default = `False`).
 
@@ -881,7 +881,7 @@ This method returns all current sampled prices for the requested symbol. A call 
 
 ### Example
 
-> The following example shows the usage of the getSamplePrices(symbol, midPrices) method:
+> The following example shows the usage of the getSamplePrices(symbol, mid_prices) method:
 >```python
 > trader.getSamplePrices("AAPL")
 > [166.19, 166.19, 166.19, 166.2, 166.19, 166.18, 166.15, 166.15, 166.12, 166.13, 166.08, 166.08, 166.06, 166.06..
@@ -913,7 +913,7 @@ This method returns the number of log returns currently sampled for the requeste
 
 ---
 
-## <a id="getlogreturns"></a> getLogReturns(symbol, midPrices=False)
+## <a id="getlogreturns"></a> getLogReturns(symbol, mid_prices=False)
 
 This method returns all current sampled log returns for the requested symbol. A call to [requestSamplePrices(symbols, samplingFrequency, samplingWindow)](#requestsampleprices) is required before using this function.
 
@@ -923,7 +923,7 @@ This method returns all current sampled log returns for the requested symbol. A 
 
     The symbol of the requested sample log returns.
 
-* `midPrices: bool`
+* `mid_prices: bool`
 
     `True` for using mid prices to compute log returns, `False` for using last prices (default = `False`).
 
@@ -933,7 +933,7 @@ This method returns all current sampled log returns for the requested symbol. A 
 
 ### Example
 
-> The following example shows the usage of the getLogReturns(symbol, midPrices) method:
+> The following example shows the usage of the getLogReturns(symbol, mid_prices) method:
 >```py
 > trader.getLogReturns("AAPL")
 > [0.0001205182285284323, 0.0, -0.00030132280940353695, 0.00012054001943262449, 0.0, -0.000241094570513134..
