@@ -1,5 +1,5 @@
 ### Constructors:
-  * [BestPrice(globalBidPrice, globalBidSize, globalAskPrice, globalAskSize, localBidPrice, localBidSize, localAskPrice, localAskSize)](#bestprice)
+  * [BestPrice(global_bid_price, global_bid_size, global_ask_price, global_ask_size, local_bid_price, local_bid_size, local_ask_price, local_ask_size)](#bestprice)
 
 ### Member Functions:
   * [getBidPrice()](#getbidprice)
@@ -17,39 +17,39 @@
 
 ---
 
-## <a id="bestprice"></a> BestPrice(globalBidPrice, globalBidSize, globalAskPrice, globalAskSize, localBidPrice, localBidSize, localAskPrice, localAskSize)
+## <a id="bestprice"></a> BestPrice(global_bid_price, global_bid_size, global_ask_price, global_ask_size, local_bid_price, local_bid_size, local_ask_price, local_ask_size)
 
 ### Parameters
 
-* `globalBidPrice : float`
+* `global_bid_price : float`
 
     Current best global bid price.
 
-* `globalBidSize : int`
+* `global_bid_size : int`
 
     Current available volume at the best global bid price level (1 size = 100 shares).
 
-* `globalAskPrice : float`
+* `global_ask_price : float`
 
     Current best global ask price.
 
-* `globalAskSize : int`
+* `global_ask_size : int`
 
     Current available volume at the best global ask price level (1 size = 100 shares).
 
-* `localBidPrice : float`
+* `local_bid_price : float`
 
     Current best local bid price.
 
-* `localBidSize : int`
+* `local_bid_size : int`
 
     Current available volume at the best local bid price level (1 size = 100 shares).
 
-* `localAskPrice : float`
+* `local_ask_price : float`
 
     Current best local ask price.
 
-* `localAskSize : int`
+* `local_ask_size : int`
 
     Current available volume at the best local ask price level (1 size = 100 shares).
 
