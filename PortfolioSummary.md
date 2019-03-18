@@ -1,5 +1,5 @@
 ### Constructors:
-  * [PortfolioSummary(totalBP, totalShares, totalRealizedPL)](#portfoliosummary)
+  * [PortfolioSummary(total_bp, total_shares, total_realized_pl)](#portfoliosummary)
 
 ### Member Functions:
   * [getTotalBP()](#gettotalbp)
@@ -9,19 +9,19 @@
 
 ---
 
-## <a id="portfoliosummary"></a> PortfolioSummary(totalBP, totalShares, totalRealizedPL)
+## <a id="portfoliosummary"></a> PortfolioSummary(total_bp, total_shares, total_realized_pl)
 
 ### Parameters
 
-* `totalBP : float`
+* `total_bp : float`
 
     Total buying power available in the account.
 
-* `totalShares : int`
+* `total_shares : int`
 
     Total amount of (long and short) shares traded so far by the account.
 
-* `totalRealizedPL : float `
+* `total_realized_pl : float `
 
     Total realized P&L of the account.
 
