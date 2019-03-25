@@ -15,6 +15,7 @@
   * [getOrder(order_id)](#getorder)
   * [getWaitingListSize()](#getwaitinglistsize)
   * [getWaitingList()](#getwaitinglist)
+  * [cancelAllPendingOrders()](#cancelallpendingorders)
   * [getClosePrice(symbol, buy, size)](#getcloseprice)
   * [getLastPrice(symbol)](#getlastprice)
   * [getLastSize(symbol)](#getlastsize)
@@ -316,7 +317,7 @@ NA
 
 ---
 
-## <a id="getorder"></a> [NOT AVAILABLE YET] getOrder(order_id)
+## <a id="getorder"></a> getOrder(order_id)
 
 This method returns a previously submitted order, given a user provided order ID.
 
@@ -391,8 +392,6 @@ NA
 >   AAPL	  OrderType.LIMIT_BUY	  10.00		  10	fdc63be9-14db-498d-a9aa-2747ac944eb8	2019-02-06 14:08:39.106053
 >```
 
-<!---
-
 ---
 
 ## <a id="cancelallpendingorders"></a> cancelAllPendingOrders()
@@ -413,8 +412,6 @@ NA
 >```py
 > trader.cancelAllPendingOrders()
 >```
-
--->
 
 ---
 
