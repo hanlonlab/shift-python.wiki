@@ -42,7 +42,7 @@
 
 ---
 
-## <a id="trader"></a> Trader(userName)
+## <a id="trader"></a> [Trader(userName)](#constructors)
 
 ### Parameters
 
@@ -65,7 +65,7 @@
 
 ---
 
-## <a id="connect"></a> connect(cfg_file, password)
+## <a id="connect"></a> [connect(cfg_file, password)](#member-functions)
 
 This method connects to the server.
 
@@ -92,7 +92,7 @@ This method connects to the server.
 
 ---
 
-## <a id="disconnect"></a> disconnect()
+## <a id="disconnect"></a> [disconnect()](#member-functions)
 
 This method disconnects from the server.
 
@@ -113,7 +113,7 @@ NA
 
 ---
 
-## <a id="isconnected"></a> isConnected()
+## <a id="isconnected"></a> [isConnected()](#member-functions)
 
 This method returns the status of the connection to the server.
 
@@ -134,7 +134,7 @@ NA
 
 ---
 
-## <a id="submitorder"></a> submitOrder(order)
+## <a id="submitorder"></a> [submitOrder(order)](#member-functions)
 
 This method submits an order to the server.
 
@@ -156,7 +156,7 @@ NA
 
 ---
 
-## <a id="submitcancellation"></a> submitCancellation(order)
+## <a id="submitcancellation"></a> [submitCancellation(order)](#member-functions)
 
 This method converts a limit order into a cancel order, and submits it to the server. Order ID and price are kept the same, and the size of the order is subtracted by its executed size.
 
@@ -178,7 +178,7 @@ NA
 
 ---
 
-## <a id="getportfoliosummary"></a> getPortfolioSummary()
+## <a id="getportfoliosummary"></a> [getPortfolioSummary()](#member-functions)
 
 This method returns the current summary of the portfolio, which consists of the total buying power, total amount of traded shares, and total realized P&L.
 
@@ -205,7 +205,7 @@ NA
 
 ---
 
-## <a id="getportfolioitems"></a> getPortfolioItems()
+## <a id="getportfolioitems"></a> [getPortfolioItems()](#member-functions)
 
 This method returns the items in the portfolio, the items are in the form of a dictionary with keys as symbol and corresponding traded price, amount of traded shares, and realized P&L.
 
@@ -233,7 +233,7 @@ NA
 
 ---
 
-## <a id="getportfolioitem"></a> getPortfolioItem(symbol)
+## <a id="getportfolioitem"></a> [getPortfolioItem(symbol)](#member-functions)
 
 This method returns an item in the portfolio, given a user provided symbol. The item contains information such as traded price, amount of traded shares, and realized P&L.
 
@@ -261,7 +261,7 @@ This method returns an item in the portfolio, given a user provided symbol. The 
 
 ---
 
-## <a id="getsubmittedorderssize"></a> getSubmittedOrdersSize()
+## <a id="getsubmittedorderssize"></a> [getSubmittedOrdersSize()](#member-functions)
 
 This method returns the number of orders in the submitted orders list.
 
@@ -283,7 +283,7 @@ NA
 
 ---
 
-## <a id="getsubmittedorders"></a> getSubmittedOrders()
+## <a id="getsubmittedorders"></a> [getSubmittedOrders()](#member-functions)
 
 This method returns the submitted orders and their information such as symbol, price, size, type, and id. This list contains all previous submitted orders, both executed or not, but does not include cancellation requests.
 
@@ -317,7 +317,7 @@ NA
 
 ---
 
-## <a id="getorder"></a> getOrder(order_id)
+## <a id="getorder"></a> [getOrder(order_id)](#member-functions)
 
 This method returns a previously submitted order, given a user provided order ID.
 
@@ -344,7 +344,7 @@ This method returns a previously submitted order, given a user provided order ID
 
 ---
 
-## <a id="getwaitinglistsize"></a> getWaitingListSize()
+## <a id="getwaitinglistsize"></a> [getWaitingListSize()](#member-functions)
 
 This method returns the number of orders in the waiting list, in other words the orders which are not being executed yet.
 
@@ -366,7 +366,7 @@ NA
 
 ---
 
-## <a id="getwaitinglist"></a> getWaitingList()
+## <a id="getwaitinglist"></a> [getWaitingList()](#member-functions)
 
 This method returns orders in the waiting list and their information such as symbol, price, size, type, and id. The list contains all previous submitted orders that are yet to be executed.
 
@@ -394,7 +394,7 @@ NA
 
 ---
 
-## <a id="cancelallpendingorders"></a> cancelAllPendingOrders()
+## <a id="cancelallpendingorders"></a> [cancelAllPendingOrders()](#member-functions)
 
 This method cancels all pending orders (i.e. the current orders in the waiting list).
 
@@ -415,7 +415,7 @@ NA
 
 ---
 
-## <a id="getcloseprice"></a> getClosePrice(symbol, buy, size)
+## <a id="getcloseprice"></a> [getClosePrice(symbol, buy, size)](#member-functions)
 
 This method returns what would be the closing price of a position if you were to buy/sell (a boolean parameter) a given amount of stocks (size) at the moment of the function call for a given symbol.
 
@@ -447,7 +447,7 @@ This method returns what would be the closing price of a position if you were to
 
 ---
 
-## <a id="getlastprice"></a> getLastPrice(symbol)
+## <a id="getlastprice"></a> [getLastPrice(symbol)](#member-functions)
 
 This method returns the last traded price for a given symbol. **Synchronization with [getLastSize(symbol)](#getlastsize) is not guaranteed.**
 
@@ -471,7 +471,7 @@ This method returns the last traded price for a given symbol. **Synchronization 
 
 ---
 
-## <a id="getlastsize"></a> getLastSize(symbol)
+## <a id="getlastsize"></a> [getLastSize(symbol)](#member-functions)
 
 This method returns the last traded size for a given symbol. **Synchronization with [getLastPrice(symbol)](#getlastprice) is not guaranteed.**
 
@@ -495,7 +495,7 @@ This method returns the last traded size for a given symbol. **Synchronization w
 
 ---
 
-## <a id="getlasttradetime"></a> getLastTradeTime()
+## <a id="getlasttradetime"></a> [getLastTradeTime()](#member-functions)
 
 This method returns the time of the last trade in the simulation.
 
@@ -517,7 +517,7 @@ NA
 
 ---
 
-## <a id="getbestprice"></a> getBestPrice(symbol)
+## <a id="getbestprice"></a> [getBestPrice(symbol)](#member-functions)
 
 This method returns a [[shift.BestPrice|BestPrice]] object for a given symbol. In other words, it returns the best bid and ask prices and their corresponding volume information.
 
@@ -548,7 +548,7 @@ This method returns a [[shift.BestPrice|BestPrice]] object for a given symbol. I
 
 ---
 
-## <a id="getorderbook"></a> getOrderBook(symbol, type, max_level=99)
+## <a id="getorderbook"></a> [getOrderBook(symbol, type, max_level=99)](#member-functions)
 
 This method is used to get the order book for a corresponding symbol and type.
 
@@ -592,7 +592,7 @@ This method is used to get the order book for a corresponding symbol and type.
 
 ---
 
-## <a id="getorderbookwithdestination"></a> getOrderBookWithDestination(symbol, type)
+## <a id="getorderbookwithdestination"></a> [getOrderBookWithDestination(symbol, type)](#member-functions)
 
 This method is used to get the order book for a corresponding symbol and type, with routing (destination) information.
  
@@ -640,7 +640,7 @@ This method is used to get the order book for a corresponding symbol and type, w
 
 ---
 
-## <a id="getstocklist"></a> getStockList()
+## <a id="getstocklist"></a> [getStockList()](#member-functions)
 
 This method returns a list of all current tradable symbols.
 
@@ -663,7 +663,7 @@ NA
 
 ---
 
-## <a id="requestcompanynames"></a> requestCompanyNames()
+## <a id="requestcompanynames"></a> [requestCompanyNames()](#member-functions)
 
 This method requests the download of company names for the current tradable symbols.
 
@@ -684,7 +684,7 @@ NA
 
 ---
 
-## <a id="getcompanynames"></a> getCompanyNames()
+## <a id="getcompanynames"></a> [getCompanyNames()](#member-functions)
 
 This method returns the company names for all the current tradable symbols. A call to [requestCompanyNames()](#requestcompanynames) is required before using this function.
 
@@ -735,7 +735,7 @@ NA
 
 ---
 
-## <a id="getcompanyname"></a> getCompanyName(symbol)
+## <a id="getcompanyname"></a> [getCompanyName(symbol)](#member-functions)
 
 This method returns the company name for the requested symbol. A call to [requestCompanyNames()](#requestCompanyNames) is required before using this function.
 
@@ -759,7 +759,7 @@ This method returns the company name for the requested symbol. A call to [reques
 
 ---
 
-## <a id="requestsampleprices"></a> requestSamplePrices(symbols, sampling_frequency=1, sampling_window=31)
+## <a id="requestsampleprices"></a> [requestSamplePrices(symbols, sampling_frequency=1, sampling_window=31)](#member-functions)
 
 This method creates a separate thread that sample prices for a given list of symbols. These sample prices can then be used to compute statistics.
 
@@ -790,7 +790,7 @@ This method creates a separate thread that sample prices for a given list of sym
 
 ---
 
-## <a id="cancelsamplepricesrequest"></a> cancelSamplePricesRequest(symbols)
+## <a id="cancelsamplepricesrequest"></a> [cancelSamplePricesRequest(symbols)](#member-functions)
 
 This method cancels all current price sampling processes for the specified symbols.
 
@@ -813,7 +813,7 @@ This method cancels all current price sampling processes for the specified symbo
 
 ---
 
-## <a id="cancelallsamplepricesrequests"></a> cancelAllSamplePricesRequests()
+## <a id="cancelallsamplepricesrequests"></a> [cancelAllSamplePricesRequests()](#member-functions)
 
 This method cancels all current price sampling processes.
 
@@ -834,7 +834,7 @@ NA
 
 ---
 
-## <a id="getsamplepricessize"></a> getSamplePricesSize(symbol)
+## <a id="getsamplepricessize"></a> [getSamplePricesSize(symbol)](#member-functions)
 
 This method returns the number of prices currently sampled for the requested symbol.  A call to [requestSamplePrices(symbols, samplingFrequency, samplingWindow)](#requestsampleprices) is required before using this function. The result will not exceed the `samplingWindow` size of the sample prices request.
 
@@ -858,7 +858,7 @@ This method returns the number of prices currently sampled for the requested sym
 
 ---
 
-## <a id="getsampleprices"></a> getSamplePrices(symbol, mid_prices=False)
+## <a id="getsampleprices"></a> [getSamplePrices(symbol, mid_prices=False)](#member-functions)
 
 This method returns all current sampled prices for the requested symbol. A call to [requestSamplePrices(symbols, samplingFrequency, samplingWindow)](#requestsampleprices) is required before using this function.
 
@@ -886,7 +886,7 @@ This method returns all current sampled prices for the requested symbol. A call 
 
 ---
 
-## <a id="getlogreturnssize"></a> getLogReturnsSize(symbol)
+## <a id="getlogreturnssize"></a> [getLogReturnsSize(symbol)](#member-functions)
 
 This method returns the number of log returns currently sampled for the requested symbol.  A call to [requestSamplePrices(symbols, samplingFrequency, samplingWindow)](#requestsampleprices) is required before using this function. The result will not exceed the `samplingWindow` size of the sample prices request, minus 1.
 
@@ -910,7 +910,7 @@ This method returns the number of log returns currently sampled for the requeste
 
 ---
 
-## <a id="getlogreturns"></a> getLogReturns(symbol, mid_prices=False)
+## <a id="getlogreturns"></a> [getLogReturns(symbol, mid_prices=False)](#member-functions)
 
 This method returns all current sampled log returns for the requested symbol. A call to [requestSamplePrices(symbols, samplingFrequency, samplingWindow)](#requestsampleprices) is required before using this function.
 
@@ -938,7 +938,7 @@ This method returns all current sampled log returns for the requested symbol. A 
 
 ---
 
-## <a id="suborderbook"></a> subOrderBook(symbol)
+## <a id="suborderbook"></a> [subOrderBook(symbol)](#member-functions)
 
 This method subscribes to the order book data stream of the requested symbol.
 
@@ -961,7 +961,7 @@ This method subscribes to the order book data stream of the requested symbol.
 
 ---
 
-## <a id="unsuborderbook"></a> unsubOrderBook(symbol)
+## <a id="unsuborderbook"></a> [unsubOrderBook(symbol)](#member-functions)
 
 This method unsubscribes to the order book data stream of the requested symbol.
 
@@ -984,7 +984,7 @@ This method unsubscribes to the order book data stream of the requested symbol.
 
 ---
 
-## <a id="suballorderbook"></a> subAllOrderBook()
+## <a id="suballorderbook"></a> [subAllOrderBook()](#member-functions)
 
 This method subscribes to all order book data streams.
 
@@ -1005,7 +1005,7 @@ NA
 
 ---
 
-## <a id="unsuballorderbook"></a> unsubAllOrderBook()
+## <a id="unsuballorderbook"></a> [unsubAllOrderBook()](#member-functions)
 
 This method unsubscribes from all order book data streams.
 
@@ -1026,7 +1026,7 @@ NA
 
 ---
 
-## <a id="getsubscribedorderbooklist"></a> getSubscribedOrderBookList()
+## <a id="getsubscribedorderbooklist"></a> [getSubscribedOrderBookList()](#member-functions)
 
 This method returns the list of all symbols for which an order book data stream subscription is active.
 
