@@ -27,7 +27,7 @@
 
 ---
 
-## <a id="order"></a> Order(type, symbol, size, price=0.0, id="")
+## <a id="order"></a> [Order(type, symbol, size, price=0.0, id="")](#constructors)
 
 ### Parameters
 
