@@ -17,7 +17,7 @@
 
 ---
 
-## <a id="bestprice"></a> BestPrice(global_bid_price, global_bid_size, global_ask_price, global_ask_size, local_bid_price, local_bid_size, local_ask_price, local_ask_size)
+## <a id="bestprice"></a> [BestPrice(global_bid_price, global_bid_size, global_ask_price, global_ask_size, local_bid_price, local_bid_size, local_ask_price, local_ask_size)](#constructors)
 
 ### Parameters
 
@@ -59,7 +59,7 @@
 
 ---
 
-## <a id="getbidprice"></a> getBidPrice()
+## <a id="getbidprice"></a> [getBidPrice()](#member-functions)
 
 This method returns the best bid price.
 
@@ -73,7 +73,7 @@ NA
 
 ---
 
-## <a id="getbidsize"></a> getBidSize()
+## <a id="getbidsize"></a> [getBidSize()](#member-functions)
 
 This method returns the available volume at the best bid price level.
 
@@ -87,7 +87,7 @@ NA
 
 ---
 
-## <a id="getaskprice"></a> getAskPrice()
+## <a id="getaskprice"></a> [getAskPrice()](#member-functions)
 
 This method returns the best ask price.
 
@@ -101,7 +101,7 @@ NA
 
 ---
 
-## <a id="getasksize"></a> getAskSize()
+## <a id="getasksize"></a> [getAskSize()](#member-functions)
 
 This method returns the available volume at the best ask price level.
 
@@ -115,7 +115,7 @@ NA
 
 ---
 
-## <a id="getglobalbidprice"></a> getGlobalBidPrice()
+## <a id="getglobalbidprice"></a> [getGlobalBidPrice()](#member-functions)
 
 This method returns the best global bid price.
 
@@ -129,7 +129,7 @@ NA
 
 ---
 
-## <a id="getglobalbidsize"></a> getGlobalBidSize()
+## <a id="getglobalbidsize"></a> [getGlobalBidSize()](#member-functions)
 
 This method returns the available volume at the best global bid price level.
 
@@ -143,7 +143,7 @@ NA
 
 ---
 
-## <a id="getglobalaskprice"></a> getGlobalAskPrice()
+## <a id="getglobalaskprice"></a> [getGlobalAskPrice()](#member-functions)
 
 This method returns the best global ask price.
 
@@ -157,7 +157,7 @@ NA
 
 ---
 
-## <a id="getglobalasksize"></a> getGlobalAskSize()
+## <a id="getglobalasksize"></a> [getGlobalAskSize()](#member-functions)
 
 This method returns the available volume at the best global ask price level.
 
@@ -171,7 +171,7 @@ NA
 
 ---
 
-## <a id="getlocalbidprice"></a> getLocalBidPrice()
+## <a id="getlocalbidprice"></a> [getLocalBidPrice()](#member-functions)
 
 This method returns the best local bid price.
 
@@ -185,7 +185,7 @@ NA
 
 ---
 
-## <a id="getlocalbidsize"></a> getLocalBidSize()
+## <a id="getlocalbidsize"></a> [getLocalBidSize()](#member-functions)
 
 This method returns the available volume at the best local bid price level.
 
@@ -199,7 +199,7 @@ NA
 
 ---
 
-## <a id="getlocalaskprice"></a> getLocalAskPrice()
+## <a id="getlocalaskprice"></a> [getLocalAskPrice()](#member-functions)
 
 This method returns the best local ask price.
 
@@ -213,7 +213,7 @@ NA
 
 ---
 
-## <a id="getlocalasksize"></a> getLocalAskSize()
+## <a id="getlocalasksize"></a> [getLocalAskSize()](#member-functions)
 
 This method returns the available volume at the best local ask price level.
 
