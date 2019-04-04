@@ -9,7 +9,7 @@
 
 ---
 
-## <a id="portfoliosummary"></a> PortfolioSummary(total_bp, total_shares, total_realized_pl)
+## <a id="portfoliosummary"></a> [PortfolioSummary(total_bp, total_shares, total_realized_pl)](#constructors)
 
 ### Parameters
 
@@ -31,7 +31,7 @@
 
 ---
 
-## <a id="gettotalbp"></a> getTotalBP()
+## <a id="gettotalbp"></a> [getTotalBP()](#member-functions)
 
 This method returns the total buying power available in the account.
 
@@ -45,7 +45,7 @@ NA
 
 ---
 
-## <a id="gettotalshares"></a> gettotalshares()
+## <a id="gettotalshares"></a> [gettotalshares()](#member-functions)
 
 This method returns the total amount of (long and short) shares traded so far by the account.
 
@@ -59,7 +59,7 @@ NA
 
 ---
 
-## <a id="gettotalrealizedpl"></a> getTotalRealizedPL()
+## <a id="gettotalrealizedpl"></a> [getTotalRealizedPL()](#member-functions)
 
 This method returns the total realized P&L of the account.
 
@@ -73,7 +73,7 @@ NA
 
 ---
 
-## <a id="gettimestamp"></a> getTimestamp()
+## <a id="gettimestamp"></a> [getTimestamp()](#member-functions)
 
 This method returns the timestamp of when the portfolio summary was last updated.
 
