@@ -9,7 +9,7 @@
 
 ---
 
-## <a id="orderbookentry"></a> OrderBookEntry(price, size, destination, time)
+## <a id="orderbookentry"></a> [OrderBookEntry(price, size, destination, time)](#constructors)
 
 ### Parameters
 
