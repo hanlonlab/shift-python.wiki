@@ -299,20 +299,25 @@ NA
 
 > The following example shows the usage of the getSubmittedOrders() method:
 >```py
-> print("Symbol\t\t\t\t\t Type\t  Price\t\tSize\tID\t\t\t\t\t\t\t\t\t\tTimestamp")
+> print("Symbol\t\t\t\tType\t  Price\t\tSize\tExecuted\tID\t\t\t\t\t\t\t\t\t\t\t\t\t\t Status\t\tTimestamp")
 > for order in trader.getSubmittedOrders():
->     print("%6s\t%21s\t%7.2f\t\t%4d\t%36s\t%26s" %
->           (order.symbol, order.type, order.price, order.size, order.id, order.timestamp))
-> Symbol			 Type	  Price		Size	ID					Timestamp
->   AAPL	  OrderType.LIMIT_BUY	  10.00		   1	7a4c180d-eb7d-4b5c-ad8a-811dace2bb80	2019-02-06 14:08:36.910916
->   AAPL	  OrderType.LIMIT_BUY	  10.00		  10	fdc63be9-14db-498d-a9aa-2747ac944eb8	2019-02-06 14:08:39.024619
->    XOM	  OrderType.LIMIT_BUY	  10.00		  10	0ac9874c-62dd-439d-afc0-c859fb91fb90	2019-02-06 14:08:39.024905
->   AAPL	 OrderType.MARKET_BUY	   0.00		   1	d7608d65-1e88-4bee-b554-67369c516db0	2019-02-06 14:10:41.599557
->    XOM	 OrderType.MARKET_BUY	   0.00		   1	3552989b-e547-4fa3-88e7-ee6dff3021a2	2019-02-06 14:10:41.599861
->   AAPL	OrderType.MARKET_SELL	   0.00		   1	9b8282c0-be5c-4045-b8b2-dcfa02e68488	2019-02-06 14:11:59.011548
->    XOM	OrderType.MARKET_SELL	   0.00		   1	52779f1e-35b0-418c-86de-0ead3c87f348	2019-02-06 14:11:59.011790
->   AAPL	OrderType.MARKET_SELL	   0.00		   1	854832a7-bad3-49e4-9e86-e8d574ac471e	2019-02-06 14:12:21.016001
->    XOM	OrderType.MARKET_SELL	   0.00		   1	1a34cafd-6652-48b7-8808-9e5629e505bf	2019-02-06 14:12:21.017010
+>     if order.executed_size == order.size:
+>         price = order.executed_price
+>     else:
+>         price = order.price
+>     print("%6s\t%16s\t%7.2f\t\t%4d\t\t%4d\t%36s\t%23s\t\t%26s" %
+>           (order.symbol, order.type, order.price, order.size,
+>            order.executed_size, order.id, order.status, order.timestamp))
+> Symbol		    Type	  Price		Size	    Executed	ID						         Status		Timestamp
+>   AAPL	  Type.LIMIT_BUY	  10.00		   1		   1	c544caf9-78d2-4c33-8675-f2d377c96f44	        Status.CANCELED		2019-04-18 20:48:58.768379
+>   AAPL	  Type.LIMIT_BUY	  10.00		  10		  10	a0228bef-7905-41a4-a06a-56f028a60a22	        Status.CANCELED		2019-04-18 20:49:00.772277
+>    XOM	  Type.LIMIT_BUY	  10.00		  10		  10	3d17ccea-c922-4cac-bde7-b388b91ec681	        Status.CANCELED		2019-04-18 20:49:00.772642
+>   AAPL	 Type.MARKET_BUY	 167.71		   1		   1	b3a60493-ad7b-4096-8271-e058fd05be7d	          Status.FILLED		2019-04-18 20:59:55.758615
+>    XOM	 Type.MARKET_BUY	  75.26		   1		   1	3ba983f3-e705-4016-b144-76970712aa11	          Status.FILLED		2019-04-18 20:59:55.758906
+>   AAPL	Type.MARKET_SELL	 167.69		   1		   1	51192791-26b0-453f-8c0e-0e106aa7b076	          Status.FILLED		2019-04-18 20:59:58.425309
+>    XOM	Type.MARKET_SELL	  75.25		   1		   1	e41c61c7-0d2f-4ef6-baa9-95cea3125d11	          Status.FILLED		2019-04-18 20:59:58.425692
+>   AAPL	Type.MARKET_SELL	 167.69		   1		   1	1477caf2-7376-4645-93f0-b0978ba71d03	          Status.FILLED		2019-04-18 20:59:59.598876
+>    XOM	Type.MARKET_SELL	  75.25		   1		   1	118c1315-fdcd-46b8-9aac-cb7292d12a44	          Status.FILLED		2019-04-18 20:59:59.599157
 >```
 
 ---
@@ -335,12 +340,12 @@ This method returns a previously submitted order, given a user provided order ID
 
 > The following example shows the usage of the getOrder(order_id) method:
 >```python
-> order = trader.getOrder("c544caf9-78d2-4c33-8675-f2d377c96f44")
+> order = trader.getOrder("b3a60493-ad7b-4096-8271-e058fd05be7d")
 > print("%6s\t%16s\t%7.2f\t\t%4d\t\t%4d\t%36s\t%23s\t\t%26s" %
 >       (order.symbol, order.type, order.price, order.size,
 >        order.executed_size, order.id, order.status, order.timestamp))
 > Symbol		    Type	  Price		Size	    Executed	ID						         Status		Timestamp
->   AAPL	  Type.LIMIT_BUY	  10.00		   1		   0	c544caf9-78d2-4c33-8675-f2d377c96f44	             Status.NEW		2019-04-18 20:49:00.790482
+>   AAPL	 Type.MARKET_BUY	 167.71		   1		   1	b3a60493-ad7b-4096-8271-e058fd05be7d	          Status.FILLED		2019-04-18 20:59:55.758615
 >```
 
 ---
