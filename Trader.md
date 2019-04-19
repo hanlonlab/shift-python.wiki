@@ -335,11 +335,12 @@ This method returns a previously submitted order, given a user provided order ID
 
 > The following example shows the usage of the getOrder(order_id) method:
 >```python
-> order = trader.getOrder("7a4c180d-eb7d-4b5c-ad8a-811dace2bb80")
-> print("%6s\t%21s\t%7.2f\t\t%4d\t%36s\t%26s" %
->       (order.symbol, order.type, order.price, order.size, order.id, order.timestamp))
-> Symbol			 Type	  Price		Size	ID					Timestamp
->   AAPL	  OrderType.LIMIT_BUY	  10.00		   1	7a4c180d-eb7d-4b5c-ad8a-811dace2bb80	2019-02-06 14:08:36.910916
+> order = trader.getOrder("c544caf9-78d2-4c33-8675-f2d377c96f44")
+> print("%6s\t%16s\t%7.2f\t\t%4d\t\t%4d\t%36s\t%23s\t\t%26s" %
+>       (order.symbol, order.type, order.price, order.size,
+>        order.executed_size, order.id, order.status, order.timestamp))
+> Symbol		    Type	  Price		Size	   Executed	ID						         Status		Timestamp
+>   AAPL	  Type.LIMIT_BUY	  10.00		   1		   0	c544caf9-78d2-4c33-8675-f2d377c96f44	             Status.NEW		2019-04-18 20:49:00.790482
 >```
 
 ---
