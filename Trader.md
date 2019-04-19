@@ -200,7 +200,7 @@ NA
 >                                      trader.getPortfolioSummary().getTotalRealizedPL(),
 >                                      trader.getPortfolioSummary().getTimestamp()))
 > Buying Power	Total Shares	Total P&L	Timestamp
->    975810.00	         600	     3.00	2019-02-06 14:12:21.069935
+>     975703.00	         600	    -3.00	2019-04-18 20:59:59.837795
 > ```
 
 ---
@@ -225,9 +225,9 @@ NA
 > for item in trader.getPortfolioItems().values():
 >     print("%6s\t\t%6d\t%9.2f\t%7.2f\t\t%26s" %
 >           (item.getSymbol(), item.getShares(), item.getPrice(), item.getRealizedPL(), item.getTimestamp()))
-> Symbol		Shares	    Price	    P&L		Timestamp
->   AAPL		  -100	   166.92	   0.00		2019-02-06 14:12:21.069960
->    XOM		  -100	    75.01	   3.00		2019-02-06 14:12:21.068282
+> Symbol		Shares	    Price	      P&L	Timestamp
+>   AAPL		  -100	   167.69	    -2.00	2019-04-18 20:59:59.760297
+>    XOM		  -100	    75.25	    -1.00	2019-04-18 20:59:59.837834
 >
 >```
 
@@ -255,8 +255,8 @@ This method returns an item in the portfolio, given a user provided symbol. The 
 > print("Symbol\t\tShares\t\tPrice\t\tP&L\t\tTimestamp")
 > print("%6s\t\t%6d\t%9.2f\t%7.2f\t\t%26s" %
 >       (item.getSymbol(), item.getShares(), item.getPrice(), item.getRealizedPL(), item.getTimestamp()))
-> Symbol		Shares	    Price	    P&L		Timestamp
->   AAPL		  -100	   166.92	   0.00		2019-02-06 14:12:21.069960
+> Symbol		Shares	    Price	      P&L	Timestamp
+>   AAPL		  -100	   167.69	    -2.00	2019-04-18 20:59:59.760297
 >```
 
 ---
