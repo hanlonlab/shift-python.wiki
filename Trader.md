@@ -339,7 +339,7 @@ This method returns a previously submitted order, given a user provided order ID
 > print("%6s\t%16s\t%7.2f\t\t%4d\t\t%4d\t%36s\t%23s\t\t%26s" %
 >       (order.symbol, order.type, order.price, order.size,
 >        order.executed_size, order.id, order.status, order.timestamp))
-> Symbol		    Type	  Price		Size	   Executed	ID						         Status		Timestamp
+> Symbol		    Type	  Price		Size	    Executed	ID						         Status		Timestamp
 >   AAPL	  Type.LIMIT_BUY	  10.00		   1		   0	c544caf9-78d2-4c33-8675-f2d377c96f44	             Status.NEW		2019-04-18 20:49:00.790482
 >```
 
@@ -388,7 +388,7 @@ NA
 >     print("%6s\t%16s\t%7.2f\t\t%4d\t\t%4d\t%36s\t%23s\t\t%26s" %
 >           (order.symbol, order.type, order.price, order.size,
 >            order.executed_size, order.id, order.status, order.timestamp))
-> Symbol		    Type	  Price		Size	   Executed	ID						         Status		Timestamp
+> Symbol		    Type	  Price		Size	    Executed	ID						         Status		Timestamp
 >    XOM	  Type.LIMIT_BUY	  10.00		  10		   0	3d17ccea-c922-4cac-bde7-b388b91ec681	             Status.NEW		2019-04-18 20:49:00.790479
 >   AAPL	  Type.LIMIT_BUY	  10.00		  10		   0	a0228bef-7905-41a4-a06a-56f028a60a22	             Status.NEW		2019-04-18 20:49:00.790481
 >   AAPL	  Type.LIMIT_BUY	  10.00		   1		   0	c544caf9-78d2-4c33-8675-f2d377c96f44	             Status.NEW		2019-04-18 20:49:00.790482
