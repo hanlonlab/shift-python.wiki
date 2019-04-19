@@ -582,12 +582,12 @@ This method is used to get the order book for a corresponding symbol and type.
 > for order in trader.getOrderBook("AAPL", shift.OrderBookType.GLOBAL_BID, 5):
 >     print("%7.2f\t\t%4d\t%6s\t\t%19s" %
 >           (order.price, order.size, order.destination, order.time))
->   Price		Size	  Dest		Time
->  166.64		  11	Market		2018-12-17 04:39:37
->  166.63		   9	Market		2018-12-17 04:39:27
->  166.62		   3	Market		2018-12-17 04:39:27
->  166.61		   1	Market		2018-12-17 04:39:27
->  166.60		  18	Market		2018-12-17 04:39:26
+>  Price		Size	  Dest		Time
+> 168.06		  22	Market		2018-12-17 11:23:06
+> 168.05		  22	Market		2018-12-17 11:21:32
+> 168.04		  18	Market		2018-12-17 11:21:31
+> 168.03		  23	Market		2018-12-17 11:21:31
+> 168.02		  16	Market		2018-12-17 11:21:28
 >```
 
 ---
@@ -623,18 +623,18 @@ This method is used to get the order book for a corresponding symbol and type, w
 >     print("%7.2f\t\t%4d\t%6s\t\t%19s" %
 >           (order.price, order.size, order.destination, order.time))
 >   Price		Size	  Dest		Time
->  166.34		   2	   NAS		2018-12-17 04:41:08
->  166.34		   3	   BAT		2018-12-17 04:41:08
->  166.34		   1	   BAT		2018-12-17 04:41:08
->  166.34		   3	   DEX		2018-12-17 04:41:08
->  166.34		   4	   NYS		2018-12-17 04:41:08
->  166.34		   6	   NYS		2018-12-17 04:41:08
->  166.33		   4	   BAT		2018-12-17 04:32:46
->  166.33		   1	   BAT		2018-12-17 04:32:37
->  166.33		   1	   BAT		2018-12-17 04:32:45
->  166.33		   1	   BAT		2018-12-17 04:32:45
->  166.33		   8	   BAT		2018-12-17 04:32:45
->  166.33		   8	   BAT		2018-12-17 04:32:45
+>  168.04		   1	   NAS		2018-12-17 11:24:30
+>  168.03		   1	   BAT		2018-12-17 11:24:30
+>  168.03		   1	   PSE		2018-12-17 11:24:30
+>  168.03		   3	   NAS		2018-12-17 11:24:30
+>  168.03		   4	   NAS		2018-12-17 11:24:30
+>  168.03		   2	   PSE		2018-12-17 11:24:30
+>  168.03		   1	   BAT		2018-12-17 11:24:30
+>  168.02		   9	   NYS		2018-12-17 11:24:30
+>  168.02		   3	   NAS		2018-12-17 11:24:30
+>  168.02		   2	   BAT		2018-12-17 11:24:30
+>  168.02		   1	   DEA		2018-12-17 11:24:30
+>  168.02		   2	   DEA		2018-12-17 11:24:30
 > ...
 >```
 
