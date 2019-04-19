@@ -382,14 +382,15 @@ NA
 
 > The following example shows the usage of the getWaitingList() method:
 >```python
-> print("Symbol\t\t\t\t\t Type\t  Price\t\tSize\tID\t\t\t\t\t\t\t\t\t\tTimestamp")
+> print("Symbol\t\t\t\tType\t  Price\t\tSize\tExecuted\tID\t\t\t\t\t\t\t\t\t\t\t\t\t\t Status\t\tTimestamp")
 > for order in trader.getWaitingList():
->     print("%6s\t%21s\t%7.2f\t\t%4d\t%36s\t%26s" %
->           (order.symbol, order.type, order.price, order.size, order.id, order.timestamp))
-> Symbol			 Type	  Price		Size	ID					Timestamp
->    XOM	  OrderType.LIMIT_BUY	  10.00		  10	0ac9874c-62dd-439d-afc0-c859fb91fb90	2019-02-06 14:08:39.106050
->   AAPL	  OrderType.LIMIT_BUY	  10.00		   1	7a4c180d-eb7d-4b5c-ad8a-811dace2bb80	2019-02-06 14:08:39.106052
->   AAPL	  OrderType.LIMIT_BUY	  10.00		  10	fdc63be9-14db-498d-a9aa-2747ac944eb8	2019-02-06 14:08:39.106053
+>     print("%6s\t%16s\t%7.2f\t\t%4d\t\t%4d\t%36s\t%23s\t\t%26s" %
+>           (order.symbol, order.type, order.price, order.size,
+>            order.executed_size, order.id, order.status, order.timestamp))
+> Symbol		    Type	  Price		Size	   Executed	ID						         Status		Timestamp
+>    XOM	  Type.LIMIT_BUY	  10.00		  10		   0	3d17ccea-c922-4cac-bde7-b388b91ec681	             Status.NEW		2019-04-18 20:49:00.790479
+>   AAPL	  Type.LIMIT_BUY	  10.00		  10		   0	a0228bef-7905-41a4-a06a-56f028a60a22	             Status.NEW		2019-04-18 20:49:00.790481
+>   AAPL	  Type.LIMIT_BUY	  10.00		   1		   0	c544caf9-78d2-4c33-8675-f2d377c96f44	             Status.NEW		2019-04-18 20:49:00.790482
 >```
 
 ---
