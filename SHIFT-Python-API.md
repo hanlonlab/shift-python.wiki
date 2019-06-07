@@ -14,6 +14,7 @@ conda activate shift
 conda update -y --all
 cd [directory-you-unzipped-the-package]
 conda install *.tar.bz2
+conda clean -y --all
 ```
 
 ## Module:
