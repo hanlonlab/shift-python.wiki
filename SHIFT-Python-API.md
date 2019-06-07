@@ -9,10 +9,10 @@
 - In the Terminal:
 
 ```bash
+cd [directory-you-unzipped-the-package]
 conda create -y -n shift python=3.6 anaconda
 conda activate shift
 conda update -y --all
-cd [directory-you-unzipped-the-package]
 conda install *.tar.bz2
 conda clean -y --all
 ```
