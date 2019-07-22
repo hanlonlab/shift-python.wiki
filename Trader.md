@@ -367,7 +367,7 @@ This method returns a list of executed orders, given a user provided order ID. O
 
 ### Example
 
-> The following example shows the usage of the getOrder(order_id) method:
+> The following example shows the usage of the getExecutedOrders(order_id) method:
 >```python
 >
 >```
