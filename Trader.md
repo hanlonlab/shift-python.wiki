@@ -13,6 +13,7 @@
   * [getSubmittedOrdersSize()](#getsubmittedorderssize)
   * [getSubmittedOrders()](#getsubmittedorders)
   * [getOrder(order_id)](#getorder)
+  * [getExecutedOrders(order_id)](#getexecutedorders)
   * [getWaitingListSize()](#getwaitinglistsize)
   * [getWaitingList()](#getwaitinglist)
   * [cancelAllPendingOrders()](#cancelallpendingorders)
@@ -346,6 +347,29 @@ This method returns a previously submitted order, given a user provided order ID
 >        order.executed_size, order.id, order.status, order.timestamp))
 > Symbol		    Type	  Price		Size	    Executed	ID						         Status		Timestamp
 >   AAPL	 Type.MARKET_BUY	 167.71		   1		   1	b3a60493-ad7b-4096-8271-e058fd05be7d	          Status.FILLED		2019-04-18 20:59:55.758615
+>```
+
+---
+
+## <a id="getexecutedorders"></a> [getExecutedOrders(order_id)](#member-functions)
+
+This method returns a list of executed orders, given a user provided order ID. One order in the submitted orders list may correspond to several executed orders, but all will share the same order ID. Executed price and size information in these orders correspond to their individual executions. Status information corresponds to the status of the order at the moment of the particular execution.
+
+### Parameters
+
+* `order_id: str`
+
+    The id of a previously submitted order.
+
+### Return Value
+
+`List[shift.Order]` : List of executed orders corresponding to the provided order ID, see also [[shift.Order|Order]].
+
+### Example
+
+> The following example shows the usage of the getOrder(order_id) method:
+>```python
+>
 >```
 
 ---
