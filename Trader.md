@@ -57,11 +57,11 @@
 
 ### Example
 
-> Usage of the constructor Trader(userName) with username `"FooBar"`:
+> Usage of the constructor Trader(username) with username `"foo_bar"`:
 >
 > ```python
 > import shift
-> trader = shift.Trader("FooBar")
+> trader = shift.Trader("foo_bar")
 > ```
 
 ---
@@ -151,8 +151,8 @@ NA
 
 > The following example shows the usage of the submitOrder(order) method:
 > ```python
-> limitBuy = shift.Order(shift.Order.LIMIT_BUY, "AAPL", 1, 10.00)
-> trader.submitOrder(limitBuy)
+> limit_buy = shift.Order(shift.Order.LIMIT_BUY, "AAPL", 1, 10.00)
+> trader.submitOrder(limit_buy)
 > ```
 
 ---
