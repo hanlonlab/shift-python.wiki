@@ -369,7 +369,15 @@ This method returns a list of executed orders, given a user provided order ID. O
 
 > The following example shows the usage of the getExecutedOrders(order_id) method:
 >```python
->
+> limit_buy = shift.Order(shift.Order.LIMIT_BUY, "AAPL", 10, 168.50)
+> print("Symbol\t\t\t\tType\t  Price\t\tSize\tExecuted\tID\t\t\t\t\t\t\t\t\t\t\t\t\t\t Status\t\tTimestamp")
+> for order in trader.getExecutedOrders(limit_buy.id):
+>     print("%6s\t%16s\t%7.2f\t\t%4d\t\t%4d\t%36s\t%23s\t\t%26s" %
+>           (order.symbol, order.type, order.executed_price, order.size,
+>            order.executed_size, order.id, order.status, order.timestamp))
+> Symbol		    Type	  Price		Size	    Executed	ID						         Status		Timestamp
+>   AAPL	 Type.MARKET_BUY	 168.15		  10		   6	d5c5f720-b774-49f8-a0b8-eec699857d69	Status.PARTIALLY_FILLED		2019-07-25 16:54:36.337757
+>   AAPL	 Type.MARKET_BUY	 168.15		  10		   4	d5c5f720-b774-49f8-a0b8-eec699857d69	          Status.FILLED		2019-07-25 16:54:36.337757
 >```
 
 ---
