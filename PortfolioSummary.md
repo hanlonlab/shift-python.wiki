@@ -2,10 +2,10 @@
   * [PortfolioSummary(total_bp, total_shares, total_realized_pl)](#portfoliosummary)
 
 ### Member Functions:
-  * [getTotalBP()](#gettotalbp)
-  * [getTotalShares()](#gettotalshares)
-  * [getTotalRealizedPL()](#gettotalrealizedpl)
-  * [getTimestamp()](#gettimestamp)
+  * [get_total_bp()](#get_total_bp)
+  * [get_total_shares()](#get_total_shares)
+  * [get_total_realized_pl()](#get_total_realized_pl)
+  * [get_timestamp()](#get_timestamp)
 
 ---
 
@@ -31,7 +31,7 @@
 
 ---
 
-## <a id="gettotalbp"></a> [getTotalBP()](#member-functions)
+## <a id="get_total_bp"></a> [get_total_bp()](#member-functions)
 
 This method returns the total buying power available in the account.
 
@@ -45,7 +45,7 @@ NA
 
 ---
 
-## <a id="gettotalshares"></a> [gettotalshares()](#member-functions)
+## <a id="get_total_shares"></a> [get_total_shares()](#member-functions)
 
 This method returns the total amount of (long and short) shares traded so far by the account.
 
@@ -59,7 +59,7 @@ NA
 
 ---
 
-## <a id="gettotalrealizedpl"></a> [getTotalRealizedPL()](#member-functions)
+## <a id="get_total_realized_pl"></a> [get_total_realized_pl()](#member-functions)
 
 This method returns the total realized P&L of the account.
 
@@ -73,7 +73,7 @@ NA
 
 ---
 
-## <a id="gettimestamp"></a> [getTimestamp()](#member-functions)
+## <a id="get_timestamp"></a> [get_timestamp()](#member-functions)
 
 This method returns the timestamp of when the portfolio summary was last updated.
 
