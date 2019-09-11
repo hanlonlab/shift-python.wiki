@@ -788,7 +788,7 @@ This method is used to get the order book for a corresponding symbol and type, w
 >  168.02		   3	   NAS		2018-12-17 11:24:30
 >  168.02		   2	   BAT		2018-12-17 11:24:30
 >  168.02		   1	   DEA		2018-12-17 11:24:30
->     ...                ...       ...          ...
+>     ...		 ...	   ...		...
 > ```
 
 ---
