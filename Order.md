@@ -3,12 +3,12 @@
 
 ### Properties:
   * `type : shift::Order::Type`. The possible values are:
-      * shift.Order.LIMIT_BUY
-      * shift.Order.LIMIT_SELL
-      * shift.Order.MARKET_BUY
-      * shift.Order.MARKET_SELL
-      * shift.Order.CANCEL_BID
-      * shift.Order.CANCEL_ASK
+      * shift.Order.Type.LIMIT_BUY
+      * shift.Order.Type.LIMIT_SELL
+      * shift.Order.Type.MARKET_BUY
+      * shift.Order.Type.MARKET_SELL
+      * shift.Order.Type.CANCEL_BID
+      * shift.Order.Type.CANCEL_ASK
   * `symbol : str`
   * `size : int`
   * `executed_size : int`
@@ -16,13 +16,13 @@
   * `executed_price : float`
   * `id : str`
   * `status : shift::Order::Status`. The possible values are:
-    * shift.Order.PENDING_NEW
-    * shift.Order.NEW
-    * shift.Order.PARTIALLY_FILLED
-    * shift.Order.FILLED
-    * shift.Order.CANCELED
-    * shift.Order.PENDING_CANCEL
-    * shift.Order.REJECTED
+    * shift.Order.Status.PENDING_NEW
+    * shift.Order.Status.NEW
+    * shift.Order.Status.PARTIALLY_FILLED
+    * shift.Order.Status.FILLED
+    * shift.Order.Status.CANCELED
+    * shift.Order.Status.PENDING_CANCEL
+    * shift.Order.Status.REJECTED
   * `timestamp : datetime.datetime`
 
 ---
