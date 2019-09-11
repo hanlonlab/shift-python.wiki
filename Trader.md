@@ -4,42 +4,42 @@
 ### Member Functions:
   * [connect(cfg_file, password)](#connect)
   * [disconnect()](#disconnect)
-  * [isConnected()](#isconnected)
-  * [submitOrder(order)](#submitorder)
-  * [submitCancellation(order)](#submitcancellation)
-  * [getPortfolioSummary()](#getportfoliosummary)
-  * [getPortfolioItems()](#getportfolioitems)
-  * [getPortfolioItem(symbol)](#getportfolioitem)
-  * [getSubmittedOrdersSize()](#getsubmittedorderssize)
-  * [getSubmittedOrders()](#getsubmittedorders)
-  * [getOrder(order_id)](#getorder)
-  * [getExecutedOrders(order_id)](#getexecutedorders)
-  * [getWaitingListSize()](#getwaitinglistsize)
-  * [getWaitingList()](#getwaitinglist)
-  * [cancelAllPendingOrders()](#cancelallpendingorders)
-  * [getClosePrice(symbol, buy, size)](#getcloseprice)
-  * [getLastPrice(symbol)](#getlastprice)
-  * [getLastSize(symbol)](#getlastsize)
-  * [getLastTradeTime()](#getlasttradetime)
-  * [getBestPrice(symbol)](#getbestprice)
-  * [getOrderBook(symbol, type, max_level=99)](#getorderbook)
-  * [getOrderBookWithDestination(symbol, type)](#getorderbookwithdestination)
-  * [getStockList()](#getstocklist)
-  * [requestCompanyNames()](#requestcompanynames)
-  * [getCompanyNames()](#getcompanynames)
-  * [getCompanyName(symbol)](#getcompanyname)
-  * [requestSamplePrices(symbols, sampling_frequency=1, sampling_window=31)](#requestsampleprices)
-  * [cancelSamplePricesRequest(symbols)](#cancelsamplepricesrequest)
-  * [cancelAllSamplePricesRequests()](#cancelallsamplepricesrequests)
-  * [getSamplePricesSize(symbol)](#getsamplepricessize)
-  * [getSamplePrices(symbol, mid_prices=False)](#getsampleprices)
-  * [getLogReturnsSize(symbol)](#getlogreturnssize)
-  * [getLogReturns(symbol, mid_prices=False)](#getlogreturns)
-  * [subOrderBook(symbol)](#suborderbook)
-  * [unsubOrderBook(symbol)](#unsuborderbook)
-  * [subAllOrderBook()](#suballorderbook)
-  * [unsubAllOrderBook()](#unsuballorderbook)
-  * [getSubscribedOrderBookList()](#getsubscribedorderbooklist)
+  * [is_connected()](#is_connected)
+  * [submit_order(order)](#submit_order)
+  * [submit_cancellation(order)](#submit_cancellation)
+  * [get_portfolio_summary()](#get_portfolio_summary)
+  * [get_portfolio_items()](#get_portfolio_items)
+  * [get_portfolio_item(symbol)](#get_portfolio_item)
+  * [get_submitted_orders_size()](#get_submitted_orders_size)
+  * [get_submitted_orders()](#get_submitted_orders)
+  * [get_order(order_id)](#get_order)
+  * [get_executed_orders(order_id)](#get_executed_orders)
+  * [get_waiting_list_size()](#get_waiting_list_size)
+  * [get_waiting_list()](#get_waiting_list)
+  * [cancel_all_pending_orders()](#cancel_all_pending_orders)
+  * [get_close_price(symbol, buy, size)](#get_close_price)
+  * [get_last_price(symbol)](#get_last_price)
+  * [get_last_size(symbol)](#get_last_size)
+  * [get_last_trade_time()](#get_last_trade_time)
+  * [get_best_price(symbol)](#get_best_price)
+  * [get_order_book(symbol, type, max_level=99)](#get_order_book)
+  * [get_order_book_with_destination(symbol, type)](#get_order_book_with_destination)
+  * [get_stock_list()](#get_stock_list)
+  * [request_company_names()](#request_company_names)
+  * [get_company_names()](#get_company_names)
+  * [get_company_name(symbol)](#get_company_name)
+  * [request_sample_prices(symbols, sampling_frequency=1, sampling_window=31)](#request_sample_prices)
+  * [cancel_sample_prices_request(symbols)](#cancel_sample_prices_request)
+  * [cancel_all_sample_prices_requests()](#cancel_all_sample_prices_requests)
+  * [get_sample_prices_size(symbol)](#get_sample_prices_size)
+  * [get_sample_prices(symbol, mid_prices=False)](#get_sample_prices)
+  * [get_log_returns_size(symbol)](#get_log_returns_size)
+  * [get_log_returns(symbol, mid_prices=False)](#get_log_returns)
+  * [sub_order_book(symbol)](#sub_order_book)
+  * [unsub_order_book(symbol)](#unsub_order_book)
+  * [sub_all_order_book()](#sub_all_order_book)
+  * [unsub_all_order_book()](#unsub_all_order_book)
+  * [get_subscribed_order_book_list()](#get_subscribed_order_book_list)
 
 ---
 
@@ -87,6 +87,7 @@ This method connects to the server.
 ### Example
 
 > The following example shows the usage of the connect(cfg_file, password) method:
+>
 > ```python
 > trader.connect("initiator.cfg", "password")
 > ```
@@ -108,13 +109,14 @@ NA
 ### Example
 
 > The following example shows the usage of the disconnect() method:
+>
 > ```python
 > trader.disconnect()
 > ```
 
 ---
 
-## <a id="isconnected"></a> [isConnected()](#member-functions)
+## <a id="is_connected"></a> [is_connected()](#member-functions)
 
 This method returns the status of the connection to the server.
 
@@ -128,14 +130,15 @@ NA
 
 ### Example
 
-> The following example shows the usage of the isConnected() method:
+> The following example shows the usage of the is_connected() method:
+>
 > ```python
-> trader.isConnected()
+> trader.is_connected()
 > ```
 
 ---
 
-## <a id="submitorder"></a> [submitOrder(order)](#member-functions)
+## <a id="submit_order"></a> [submit_order(order)](#member-functions)
 
 This method submits an order to the server.
 
@@ -149,15 +152,16 @@ NA
 
 ### Example
 
-> The following example shows the usage of the submitOrder(order) method:
+> The following example shows the usage of the submit_order(order) method:
+>
 > ```python
 > limit_buy = shift.Order(shift.Order.Type.LIMIT_BUY, "AAPL", 1, 10.00)
-> trader.submitOrder(limit_buy)
+> trader.submit_order(limit_buy)
 > ```
 
 ---
 
-## <a id="submitcancellation"></a> [submitCancellation(order)](#member-functions)
+## <a id="submit_cancellation"></a> [submit_cancellation(order)](#member-functions)
 
 This method converts a limit order into a cancel order, and submits it to the server. Order ID and price are kept the same, and the size of the order is subtracted by its executed size.
 
@@ -171,15 +175,16 @@ NA
 
 ### Example
 
-> The following example shows the usage of the submitCancellation(order) method:
+> The following example shows the usage of the submit_cancellation(order) method:
+>
 > ```python
-> for order in trader.getWaitingList():
->     trader.submitCancellation(order)
+> for order in trader.get_waiting_list():
+>     trader.submit_cancellation(order)
 > ```
 
 ---
 
-## <a id="getportfoliosummary"></a> [getPortfolioSummary()](#member-functions)
+## <a id="get_portfolio_summary"></a> [get_portfolio_summary()](#member-functions)
 
 This method returns the current summary of the portfolio, which consists of the total buying power, total amount of traded shares, and total realized P&L.
 
@@ -193,20 +198,27 @@ NA
 
 ### Example
 
-> The following example shows the usage of the getPortfolioSummary() method:
+> The following example shows the usage of the get_portfolio_summary() method:
+>
 > ```python
 > print("Buying Power\tTotal Shares\tTotal P&L\tTimestamp")
-> print("%12.2f\t%12d\t%9.2f\t%26s" % (trader.getPortfolioSummary().getTotalBP(),
->                                      trader.getPortfolioSummary().getTotalShares(),
->                                      trader.getPortfolioSummary().getTotalRealizedPL(),
->                                      trader.getPortfolioSummary().getTimestamp()))
+> print(
+>     "%12.2f\t%12d\t%9.2f\t%26s"
+>     % (
+>         trader.get_portfolio_summary().get_total_bp(),
+>         trader.get_portfolio_summary().get_total_shares(),
+>         trader.get_portfolio_summary().get_total_realized_pl(),
+>         trader.get_portfolio_summary().get_timestamp(),
+>     )
+> )
+>
 > Buying Power	Total Shares	Total P&L	Timestamp
 >     975703.00	         600	    -3.00	2019-04-18 20:59:59.837795
 > ```
 
 ---
 
-## <a id="getportfolioitems"></a> [getPortfolioItems()](#member-functions)
+## <a id="get_portfolio_items"></a> [get_portfolio_items()](#member-functions)
 
 This method returns the items in the portfolio, the items are in the form of a dictionary with keys as symbol and corresponding traded price, amount of traded shares, and realized P&L.
 
@@ -220,21 +232,30 @@ NA
 
 ### Example
 
-> The following example shows the usage of the getPortfolioItems() method:
->```python
+> The following example shows the usage of the get_portfolio_items() method:
+> ```python
 > print("Symbol\t\tShares\t\tPrice\t\tP&L\t\tTimestamp")
-> for item in trader.getPortfolioItems().values():
->     print("%6s\t\t%6d\t%9.2f\t%7.2f\t\t%26s" %
->           (item.getSymbol(), item.getShares(), item.getPrice(), item.getRealizedPL(), item.getTimestamp()))
+> for item in trader.get_portfolio_items().values():
+>     print(
+>         "%6s\t\t%6d\t%9.2f\t%7.2f\t\t%26s"
+>         % (
+>             item.get_symbol(),
+>             item.get_shares(),
+>             item.get_price(),
+>             item.get_realized_pl(),
+>             item.get_timestamp(),
+>         )
+>     )
+>
 > Symbol		Shares	    Price	      P&L	Timestamp
 >   AAPL		  -100	   167.69	    -2.00	2019-04-18 20:59:59.760297
 >    XOM		  -100	    75.25	    -1.00	2019-04-18 20:59:59.837834
 >
->```
+> ```
 
 ---
 
-## <a id="getportfolioitem"></a> [getPortfolioItem(symbol)](#member-functions)
+## <a id="get_portfolio_item"></a> [get_portfolio_item(symbol)](#member-functions)
 
 This method returns an item in the portfolio, given a user provided symbol. The item contains information such as traded price, amount of traded shares, and realized P&L.
 
@@ -250,19 +271,29 @@ This method returns an item in the portfolio, given a user provided symbol. The 
 
 ### Example
 
-> The following example shows the usage of the getPortfolioItem(symbol) method:
->```python
-> item = trader.getPortfolioItem("AAPL")
+> The following example shows the usage of the get_portfolio_item(symbol) method:
+>
+> ```python
+> item = trader.get_portfolio_item("AAPL")
 > print("Symbol\t\tShares\t\tPrice\t\tP&L\t\tTimestamp")
-> print("%6s\t\t%6d\t%9.2f\t%7.2f\t\t%26s" %
->       (item.getSymbol(), item.getShares(), item.getPrice(), item.getRealizedPL(), item.getTimestamp()))
+> print(
+>     "%6s\t\t%6d\t%9.2f\t%7.2f\t\t%26s"
+>     % (
+>         item.get_symbol(),
+>         item.get_shares(),
+>         item.get_price(),
+>         item.get_realized_pl(),
+>         item.get_timestamp(),
+>     )
+> )
+>
 > Symbol		Shares	    Price	      P&L	Timestamp
 >   AAPL		  -100	   167.69	    -2.00	2019-04-18 20:59:59.760297
->```
+> ```
 
 ---
 
-## <a id="getsubmittedorderssize"></a> [getSubmittedOrdersSize()](#member-functions)
+## <a id="get_submitted_orders_size"></a> [get_submitted_orders_size()](#member-functions)
 
 This method returns the number of orders in the submitted orders list.
 
@@ -276,15 +307,17 @@ NA
 
 ### Example
 
-> The following example shows the usage of the getSubmittedOrdersSize() method:
->```python
-> print("Submitted orders size: %d" % trader.getSubmittedOrdersSize())
+> The following example shows the usage of the get_submitted_orders_size() method:
+>
+> ```python
+> print("Submitted orders size: %d" % trader.get_submitted_orders_size())
+>
 > Submitted orders size: 9
->```
+> ```
 
 ---
 
-## <a id="getsubmittedorders"></a> [getSubmittedOrders()](#member-functions)
+## <a id="get_submitted_orders"></a> [get_submitted_orders()](#member-functions)
 
 This method returns the submitted orders and their information such as symbol, price, size, type, and id. This list contains all previous submitted orders, both executed or not, but does not include cancellation requests.
 
@@ -298,17 +331,31 @@ NA
 
 ### Example
 
-> The following example shows the usage of the getSubmittedOrders() method:
->```py
-> print("Symbol\t\t\t\tType\t  Price\t\tSize\tExecuted\tID\t\t\t\t\t\t\t\t\t\t\t\t\t\t Status\t\tTimestamp")
-> for order in trader.getSubmittedOrders():
+> The following example shows the usage of the get_submitted_orders() method:
+>
+> ```python
+> print(
+>     "Symbol\t\t\t\tType\t  Price\t\tSize\tExecuted\tID\t\t\t\t\t\t\t\t\t\t\t\t\t\t Status\t\tTimestamp"
+> )
+> for order in trader.get_submitted_orders():
 >     if order.executed_size == order.size:
 >         price = order.executed_price
 >     else:
 >         price = order.price
->     print("%6s\t%16s\t%7.2f\t\t%4d\t\t%4d\t%36s\t%23s\t\t%26s" %
->           (order.symbol, order.type, order.price, order.size,
->            order.executed_size, order.id, order.status, order.timestamp))
+>     print(
+>         "%6s\t%16s\t%7.2f\t\t%4d\t\t%4d\t%36s\t%23s\t\t%26s"
+>         % (
+>             order.symbol,
+>             order.type,
+>             order.price,
+>             order.size,
+>             order.executed_size,
+>             order.id,
+>             order.status,
+>             order.timestamp,
+>         )
+>     )
+>
 > Symbol		    Type	  Price		Size	    Executed	ID						         Status		Timestamp
 >   AAPL	  Type.LIMIT_BUY	  10.00		   1		   1	c544caf9-78d2-4c33-8675-f2d377c96f44	        Status.CANCELED		2019-04-18 20:48:58.768379
 >   AAPL	  Type.LIMIT_BUY	  10.00		  10		  10	a0228bef-7905-41a4-a06a-56f028a60a22	        Status.CANCELED		2019-04-18 20:49:00.772277
@@ -319,11 +366,11 @@ NA
 >    XOM	Type.MARKET_SELL	  75.25		   1		   1	e41c61c7-0d2f-4ef6-baa9-95cea3125d11	          Status.FILLED		2019-04-18 20:59:58.425692
 >   AAPL	Type.MARKET_SELL	 167.69		   1		   1	1477caf2-7376-4645-93f0-b0978ba71d03	          Status.FILLED		2019-04-18 20:59:59.598876
 >    XOM	Type.MARKET_SELL	  75.25		   1		   1	118c1315-fdcd-46b8-9aac-cb7292d12a44	          Status.FILLED		2019-04-18 20:59:59.599157
->```
+> ```
 
 ---
 
-## <a id="getorder"></a> [getOrder(order_id)](#member-functions)
+## <a id="get_order"></a> [get_order(order_id)](#member-functions)
 
 This method returns a previously submitted order, given a user provided order ID.
 
@@ -339,19 +386,31 @@ This method returns a previously submitted order, given a user provided order ID
 
 ### Example
 
-> The following example shows the usage of the getOrder(order_id) method:
->```python
-> order = trader.getOrder("b3a60493-ad7b-4096-8271-e058fd05be7d")
-> print("%6s\t%16s\t%7.2f\t\t%4d\t\t%4d\t%36s\t%23s\t\t%26s" %
->       (order.symbol, order.type, order.price, order.size,
->        order.executed_size, order.id, order.status, order.timestamp))
+> The following example shows the usage of the get_order(order_id) method:
+>
+> ```python
+> order = trader.get_order("b3a60493-ad7b-4096-8271-e058fd05be7d")
+> print(
+>     "%6s\t%16s\t%7.2f\t\t%4d\t\t%4d\t%36s\t%23s\t\t%26s"
+>     % (
+>         order.symbol,
+>         order.type,
+>         order.price,
+>         order.size,
+>         order.executed_size,
+>         order.id,
+>         order.status,
+>         order.timestamp,
+>     )
+> )
+>
 > Symbol		    Type	  Price		Size	    Executed	ID						         Status		Timestamp
 >   AAPL	 Type.MARKET_BUY	 167.71		   1		   1	b3a60493-ad7b-4096-8271-e058fd05be7d	          Status.FILLED		2019-04-18 20:59:55.758615
->```
+> ```
 
 ---
 
-## <a id="getexecutedorders"></a> [getExecutedOrders(order_id)](#member-functions)
+## <a id="get_executed_orders"></a> [get_executed_orders(order_id)](#member-functions)
 
 This method returns a list of executed orders, given a user provided order ID. One order in the submitted orders list may correspond to several executed orders, but all will share the same order ID. Executed price and size information in these orders correspond to their individual executions. Status information corresponds to the status of the order at the moment of the particular execution.
 
@@ -367,22 +426,36 @@ This method returns a list of executed orders, given a user provided order ID. O
 
 ### Example
 
-> The following example shows the usage of the getExecutedOrders(order_id) method:
->```python
+> The following example shows the usage of the get_executed_orders(order_id) method:
+>
+> ```python
 > limit_buy = shift.Order(shift.Order.Type.LIMIT_BUY, "AAPL", 10, 168.50)
-> print("Symbol\t\t\t\tType\t  Price\t\tSize\tExecuted\tID\t\t\t\t\t\t\t\t\t\t\t\t\t\t Status\t\tTimestamp")
-> for order in trader.getExecutedOrders(limit_buy.id):
->     print("%6s\t%16s\t%7.2f\t\t%4d\t\t%4d\t%36s\t%23s\t\t%26s" %
->           (order.symbol, order.type, order.executed_price, order.size,
->            order.executed_size, order.id, order.status, order.timestamp))
+> print(
+>     "Symbol\t\t\t\tType\t  Price\t\tSize\tExecuted\tID\t\t\t\t\t\t\t\t\t\t\t\t\t\t Status\t\tTimestamp"
+> )
+> for order in trader.get_executed_orders(limit_buy.id):
+>     print(
+>         "%6s\t%16s\t%7.2f\t\t%4d\t\t%4d\t%36s\t%23s\t\t%26s"
+>         % (
+>             order.symbol,
+>             order.type,
+>             order.executed_price,
+>             order.size,
+>             order.executed_size,
+>             order.id,
+>             order.status,
+>             order.timestamp,
+>         )
+>     )
+>
 > Symbol		    Type	  Price		Size	    Executed	ID						         Status		Timestamp
 >   AAPL	 Type.MARKET_BUY	 168.15		  10		   6	d5c5f720-b774-49f8-a0b8-eec699857d69	Status.PARTIALLY_FILLED		2019-07-25 16:54:36.337757
 >   AAPL	 Type.MARKET_BUY	 168.15		  10		   4	d5c5f720-b774-49f8-a0b8-eec699857d69	          Status.FILLED		2019-07-25 16:54:36.337757
->```
+> ```
 
 ---
 
-## <a id="getwaitinglistsize"></a> [getWaitingListSize()](#member-functions)
+## <a id="get_waiting_list_size"></a> [get_waiting_list_size()](#member-functions)
 
 This method returns the number of orders in the waiting list, in other words the orders which are not being executed yet.
 
@@ -396,15 +469,17 @@ NA
 
 ### Example
 
-> The following example shows the usage of the getWaitingListSize() method:
->```py
-> print("Waiting list size: %d" % trader.getWaitingListSize())
+> The following example shows the usage of the get_waiting_list_size() method:
+>
+> ```python
+> print("Waiting list size: %d" % trader.get_waiting_list_size())
+>
 > Waiting list size: 3
->```
+> ```
 
 ---
 
-## <a id="getwaitinglist"></a> [getWaitingList()](#member-functions)
+## <a id="get_waiting_list"></a> [get_waiting_list()](#member-functions)
 
 This method returns orders in the waiting list and their information such as symbol, price, size, type, and id. The list contains all previous submitted orders that are yet to be executed.
 
@@ -418,22 +493,36 @@ NA
 
 ### Example
 
-> The following example shows the usage of the getWaitingList() method:
->```python
-> print("Symbol\t\t\t\tType\t  Price\t\tSize\tExecuted\tID\t\t\t\t\t\t\t\t\t\t\t\t\t\t Status\t\tTimestamp")
-> for order in trader.getWaitingList():
->     print("%6s\t%16s\t%7.2f\t\t%4d\t\t%4d\t%36s\t%23s\t\t%26s" %
->           (order.symbol, order.type, order.price, order.size,
->            order.executed_size, order.id, order.status, order.timestamp))
+> The following example shows the usage of the get_waiting_list() method:
+>
+> ```python
+> print(
+>     "Symbol\t\t\t\tType\t  Price\t\tSize\tExecuted\tID\t\t\t\t\t\t\t\t\t\t\t\t\t\t Status\t\tTimestamp"
+> )
+> for order in trader.get_waiting_list():
+>     print(
+>         "%6s\t%16s\t%7.2f\t\t%4d\t\t%4d\t%36s\t%23s\t\t%26s"
+>         % (
+>             order.symbol,
+>             order.type,
+>             order.price,
+>             order.size,
+>             order.executed_size,
+>             order.id,
+>             order.status,
+>             order.timestamp,
+>         )
+>     )
+>
 > Symbol		    Type	  Price		Size	    Executed	ID						         Status		Timestamp
 >    XOM	  Type.LIMIT_BUY	  10.00		  10		   0	3d17ccea-c922-4cac-bde7-b388b91ec681	             Status.NEW		2019-04-18 20:49:00.790479
 >   AAPL	  Type.LIMIT_BUY	  10.00		  10		   0	a0228bef-7905-41a4-a06a-56f028a60a22	             Status.NEW		2019-04-18 20:49:00.790481
 >   AAPL	  Type.LIMIT_BUY	  10.00		   1		   0	c544caf9-78d2-4c33-8675-f2d377c96f44	             Status.NEW		2019-04-18 20:49:00.790482
->```
+> ```
 
 ---
 
-## <a id="cancelallpendingorders"></a> [cancelAllPendingOrders()](#member-functions)
+## <a id="cancel_all_pending_orders"></a> [cancel_all_pending_orders()](#member-functions)
 
 This method cancels all pending orders (i.e. the current orders in the waiting list).
 
@@ -447,14 +536,15 @@ NA
 
 ### Example
 
-> The following example shows the usage of the cancelAllPendingOrders() method:
->```py
-> trader.cancelAllPendingOrders()
->```
+> The following example shows the usage of the cancel_all_pending_orders() method:
+>
+> ```python
+> trader.cancel_all_pending_orders()
+> ```
 
 ---
 
-## <a id="getcloseprice"></a> [getClosePrice(symbol, buy, size)](#member-functions)
+## <a id="get_close_price"></a> [get_close_price(symbol, buy, size)](#member-functions)
 
 This method returns what would be the closing price of a position if you were to buy/sell (a boolean parameter) a given amount of stocks (size) at the moment of the function call for a given symbol.
 
@@ -478,17 +568,19 @@ This method returns what would be the closing price of a position if you were to
 
 ### Example
 
-> The following example shows the usage of the getClosePrice(symbol, buy, size) method:
->```py
-> trader.getClosePrice("AAPL", True, 5)
+> The following example shows the usage of the get_close_price(symbol, buy, size) method:
+>
+> ```python
+> trader.get_close_price("AAPL", True, 5)
+>
 > 166.89
->```
+> ```
 
 ---
 
-## <a id="getlastprice"></a> [getLastPrice(symbol)](#member-functions)
+## <a id="get_last_price"></a> [get_last_price(symbol)](#member-functions)
 
-This method returns the last traded price for a given symbol. **Synchronization with [getLastSize(symbol)](#getlastsize) is not guaranteed.**
+This method returns the last traded price for a given symbol. **Synchronization with [get_last_size(symbol)](#get_last_size) is not guaranteed.**
 
 ### Parameters
 
@@ -502,17 +594,19 @@ This method returns the last traded price for a given symbol. **Synchronization 
 
 ### Example
 
-> The following example shows the usage of the getLastPrice(symbol) method:
->```py
-> trader.getLastPrice("AAPL")
+> The following example shows the usage of the get_last_price(symbol) method:
+>
+> ```python
+> trader.get_last_price("AAPL")
+>
 > 166.75
->```
+> ```
 
 ---
 
-## <a id="getlastsize"></a> [getLastSize(symbol)](#member-functions)
+## <a id="get_last_size"></a> [get_last_size(symbol)](#member-functions)
 
-This method returns the last traded size for a given symbol. **Synchronization with [getLastPrice(symbol)](#getlastprice) is not guaranteed.**
+This method returns the last traded size for a given symbol. **Synchronization with [get_last_price(symbol)](#get_last_price) is not guaranteed.**
 
 ### Parameters
 
@@ -526,15 +620,17 @@ This method returns the last traded size for a given symbol. **Synchronization w
 
 ### Example
 
-> The following example shows the usage of the getLastSize(symbol) method:
->```py
-> trader.getLastSize("AAPL")
+> The following example shows the usage of the get_last_size(symbol) method:
+>
+> ```python
+> trader.get_last_size("AAPL")
+>
 > 2
->```
+> ```
 
 ---
 
-## <a id="getlasttradetime"></a> [getLastTradeTime()](#member-functions)
+## <a id="get_last_trade_time"></a> [get_last_trade_time()](#member-functions)
 
 This method returns the time of the last trade in the simulation.
 
@@ -548,15 +644,17 @@ NA
 
 ### Example
 
-> The following example shows the usage of the getLastTradeTime() method:
->```py
-> trader.getLastTradeTime()
+> The following example shows the usage of the get_last_trade_time() method:
+>
+> ```python
+> trader.get_last_trade_time()
+>
 > datetime.datetime(2018, 12, 17, 9, 56, 30)
->```
+> ```
 
 ---
 
-## <a id="getbestprice"></a> [getBestPrice(symbol)](#member-functions)
+## <a id="get_best_price"></a> [get_best_price(symbol)](#member-functions)
 
 This method returns a [[shift.BestPrice|BestPrice]] object for a given symbol. In other words, it returns the best bid and ask prices and their corresponding volume information.
 
@@ -572,22 +670,30 @@ This method returns a [[shift.BestPrice|BestPrice]] object for a given symbol. I
 
 ### Example
 
-> The following example shows the usage of the getBestPrice(symbol) method:
->```py
-> bp = trader.getBestPrice("AAPL")
-> bp.getBidPrice()
+> The following example shows the usage of the get_best_price(symbol) method:
+>
+> ```python
+> bp = trader.get_best_price("AAPL")
+> bp.get_bid_price()
+>
 > 166.64
-> bp.getBidSize()
+>
+> bp.get_bid_size()
+>
 > 28
-> bp.getAskPrice()
+>
+> bp.get_ask_price()
+>
 > 178.68
-> bp.getAskSize()
+>
+> bp.get_ask_size()
+>
 > 12
->```
+> ```
 
 ---
 
-## <a id="getorderbook"></a> [getOrderBook(symbol, type, max_level=99)](#member-functions)
+## <a id="get_order_book"></a> [get_order_book(symbol, type, max_level=99)](#member-functions)
 
 This method is used to get the order book for a corresponding symbol and type.
 
@@ -615,23 +721,27 @@ This method is used to get the order book for a corresponding symbol and type.
 
 ### Example
 
-> The following example shows the usage of the getOrderBook(symbol, type, max_level) method:
->```py
+> The following example shows the usage of the get_order_book(symbol, type, max_level) method:
+>
+> ```python
 > print("  Price\t\tSize\t  Dest\t\tTime")
-> for order in trader.getOrderBook("AAPL", shift.OrderBookType.GLOBAL_BID, 5):
->     print("%7.2f\t\t%4d\t%6s\t\t%19s" %
->           (order.price, order.size, order.destination, order.time))
+> for order in trader.get_order_book("AAPL", shift.OrderBookType.GLOBAL_BID, 5):
+>     print(
+>         "%7.2f\t\t%4d\t%6s\t\t%19s"
+>         % (order.price, order.size, order.destination, order.time)
+>     )
+>
 >  Price		Size	  Dest		Time
 > 168.06		  22	Market		2018-12-17 11:23:06
 > 168.05		  22	Market		2018-12-17 11:21:32
 > 168.04		  18	Market		2018-12-17 11:21:31
 > 168.03		  23	Market		2018-12-17 11:21:31
 > 168.02		  16	Market		2018-12-17 11:21:28
->```
+> ```
 
 ---
 
-## <a id="getorderbookwithdestination"></a> [getOrderBookWithDestination(symbol, type)](#member-functions)
+## <a id="get_order_book_with_destination"></a> [get_order_book_with_destination(symbol, type)](#member-functions)
 
 This method is used to get the order book for a corresponding symbol and type, with routing (destination) information.
  
@@ -655,12 +765,18 @@ This method is used to get the order book for a corresponding symbol and type, w
 
 ### Example
 
-> The following example shows the usage of the getOrderBookWithDestination(symbol, type) method:
->```py
+> The following example shows the usage of the get_order_book_with_destination(symbol, type) method:
+>
+> ```python
 > print("  Price\t\tSize\t  Dest\t\tTime")
-> for order in trader.getOrderBookWithDestination("AAPL", shift.OrderBookType.GLOBAL_BID):
->     print("%7.2f\t\t%4d\t%6s\t\t%19s" %
->           (order.price, order.size, order.destination, order.time))
+> for order in trader.get_order_book_with_destination(
+>     "AAPL", shift.OrderBookType.GLOBAL_BID
+> ):
+>     print(
+>         "%7.2f\t\t%4d\t%6s\t\t%19s"
+>         % (order.price, order.size, order.destination, order.time)
+>     )
+>
 >   Price		Size	  Dest		Time
 >  168.04		   1	   NAS		2018-12-17 11:24:30
 >  168.03		   1	   BAT		2018-12-17 11:24:30
@@ -673,11 +789,11 @@ This method is used to get the order book for a corresponding symbol and type, w
 >  168.02		   2	   BAT		2018-12-17 11:24:30
 >  168.02		   1	   DEA		2018-12-17 11:24:30
 > ...
->```
+> ```
 
 ---
 
-## <a id="getstocklist"></a> [getStockList()](#member-functions)
+## <a id="get_stock_list"></a> [get_stock_list()](#member-functions)
 
 This method returns a list of all current tradable symbols.
 
@@ -691,16 +807,18 @@ NA
 
 ### Example
 
-> The following example shows the usage of the getStockList() method:
->```py
-> trader.getStockList()
+> The following example shows the usage of the get_stock_list() method:
+>
+> ```python
+> trader.get_stock_list()
+>
 > ['AAPL','AXP','BA','CAT','CSCO','CVX','DIS','DWDP','GS','HD','IBM','INTC','JNJ','JPM','KO','MCD',
 > 'MMM','MRK','MSFT','NKE','PFE','PG','TRV','UNH','UTX','V','VZ','WBA','WMT','XOM']
->```
+> ```
 
 ---
 
-## <a id="requestcompanynames"></a> [requestCompanyNames()](#member-functions)
+## <a id="request_company_names"></a> [request_company_names()](#member-functions)
 
 This method requests the download of company names for the current tradable symbols.
 
@@ -714,16 +832,17 @@ NA
 
 ### Example
 
-> The following example shows the usage of the requestCompanyNames() method
->```py
-> trader.requestCompanyNames()   
->```
+> The following example shows the usage of the request_company_names() method
+>
+> ```python
+> trader.request_company_names()   
+> ```
 
 ---
 
-## <a id="getcompanynames"></a> [getCompanyNames()](#member-functions)
+## <a id="get_company_names"></a> [get_company_names()](#member-functions)
 
-This method returns the company names for all the current tradable symbols. A call to [requestCompanyNames()](#requestcompanynames) is required before using this function.
+This method returns the company names for all the current tradable symbols. A call to [request_company_names()](#request_company_names) is required before using this function.
 
 ### Parameters
 
@@ -735,9 +854,11 @@ NA
 
 ### Example
 
-> The following example shows the usage of getCompanyNames() method:
->```python
-> trader.getCompanyNames()
+> The following example shows the usage of get_company_names() method:
+>
+> ```python
+> trader.get_company_names()
+>
 > {'AAPL': 'Apple Inc.',  
 > 'AXP': 'American Express Company',  
 > 'BA': 'The Boeing Company',  
@@ -768,13 +889,13 @@ NA
 > 'WBA': 'Walgreens Boots Alliance, Inc.',  
 > 'WMT': 'Walmart Inc.',  
 > 'XOM': 'Exxon Mobil Corporation'}  
->```
+> ```
 
 ---
 
-## <a id="getcompanyname"></a> [getCompanyName(symbol)](#member-functions)
+## <a id="get_company_name"></a> [get_company_name(symbol)](#member-functions)
 
-This method returns the company name for the requested symbol. A call to [requestCompanyNames()](#requestCompanyNames) is required before using this function.
+This method returns the company name for the requested symbol. A call to [request_company_names()](#request_company_names) is required before using this function.
 
 ### Parameters
 
@@ -788,15 +909,17 @@ This method returns the company name for the requested symbol. A call to [reques
 
 ### Example
 
-> The following example shows the usage of the getCompanyName(symbol) method
->```py
-> trader.getCompanyName("AAPL")   
+> The following example shows the usage of the get_company_name(symbol) method
+>
+> ```python
+> trader.get_company_name("AAPL")   
+>
 > 'Apple Inc.'  
->```
+> ```
 
 ---
 
-## <a id="requestsampleprices"></a> [requestSamplePrices(symbols, sampling_frequency=1, sampling_window=31)](#member-functions)
+## <a id="request_sample_prices"></a> [request_sample_prices(symbols, sampling_frequency=1, sampling_window=31)](#member-functions)
 
 This method creates a separate thread that sample prices for a given list of symbols. These sample prices can then be used to compute statistics.
 
@@ -820,14 +943,15 @@ This method creates a separate thread that sample prices for a given list of sym
 
 ### Example
 
-> The following example shows the usage of the requestSamplePrices(symbols, sampling_frequency, sampling_window) method
->```py
-> trader.requestSamplePrices(["AAPL", "CSCO", "INTC", "MSFT"])
->```
+> The following example shows the usage of the request_sample_prices(symbols, sampling_frequency, sampling_window) method
+>
+> ```python
+> trader.request_sample_prices(["AAPL", "CSCO", "INTC", "MSFT"])
+> ```
 
 ---
 
-## <a id="cancelsamplepricesrequest"></a> [cancelSamplePricesRequest(symbols)](#member-functions)
+## <a id="cancel_sample_prices_request"></a> [cancel_sample_prices_request(symbols)](#member-functions)
 
 This method cancels all current price sampling processes for the specified symbols.
 
@@ -843,14 +967,15 @@ This method cancels all current price sampling processes for the specified symbo
 
 ### Example
 
-> The following example shows the usage of the cancelSamplePricesRequest(symbols) method:
->```python
-> trader.cancelSamplePricesRequest(["AAPL", "CSCO", "INTC", "MSFT"])
->```
+> The following example shows the usage of the cancel_sample_prices_request(symbols) method:
+>
+> ```python
+> trader.cancel_sample_prices_request(["AAPL", "CSCO", "INTC", "MSFT"])
+> ```
 
 ---
 
-## <a id="cancelallsamplepricesrequests"></a> [cancelAllSamplePricesRequests()](#member-functions)
+## <a id="cancel_all_sample_prices_requests"></a> [cancel_all_sample_prices_requests()](#member-functions)
 
 This method cancels all current price sampling processes.
 
@@ -864,16 +989,17 @@ NA
 
 ### Example
 
-> The following example shows the usage of the cancelAllSamplePricesRequests() method:
->```python
-> trader.cancelAllSamplePricesRequests()  
->```
+> The following example shows the usage of the cancel_all_sample_prices_requests() method:
+>
+> ```python
+> trader.cancel_all_sample_prices_requests()  
+> ```
 
 ---
 
-## <a id="getsamplepricessize"></a> [getSamplePricesSize(symbol)](#member-functions)
+## <a id="get_sample_prices_size"></a> [get_sample_prices_size(symbol)](#member-functions)
 
-This method returns the number of prices currently sampled for the requested symbol.  A call to [requestSamplePrices(symbols, samplingFrequency, samplingWindow)](#requestsampleprices) is required before using this function. The result will not exceed the `samplingWindow` size of the sample prices request.
+This method returns the number of prices currently sampled for the requested symbol.  A call to [request_sample_prices(symbols, samplingFrequency, samplingWindow)](#request_sample_prices) is required before using this function. The result will not exceed the `samplingWindow` size of the sample prices request.
 
 ### Parameters
 
@@ -887,17 +1013,19 @@ This method returns the number of prices currently sampled for the requested sym
 
 ### Example
 
-> The following example shows the usage of the getSamplePricesSize(symbol) method:
->```python
-> trader.getSamplePricesSize("AAPL")  
+> The following example shows the usage of the get_sample_prices_size(symbol) method:
+>
+> ```python
+> trader.get_sample_prices_size("AAPL")  
+>
 > 31
->```
+> ```
 
 ---
 
-## <a id="getsampleprices"></a> [getSamplePrices(symbol, mid_prices=False)](#member-functions)
+## <a id="get_sample_prices"></a> [get_sample_prices(symbol, mid_prices=False)](#member-functions)
 
-This method returns all current sampled prices for the requested symbol. A call to [requestSamplePrices(symbols, samplingFrequency, samplingWindow)](#requestsampleprices) is required before using this function.
+This method returns all current sampled prices for the requested symbol. A call to [request_sample_prices(symbols, samplingFrequency, samplingWindow)](#request_sample_prices) is required before using this function.
 
 ### Parameters
 
@@ -915,17 +1043,19 @@ This method returns all current sampled prices for the requested symbol. A call 
 
 ### Example
 
-> The following example shows the usage of the getSamplePrices(symbol, mid_prices) method:
->```python
-> trader.getSamplePrices("AAPL")
+> The following example shows the usage of the get_sample_prices(symbol, mid_prices) method:
+>
+> ```python
+> trader.get_sample_prices("AAPL")
+>
 > [166.19, 166.19, 166.19, 166.2, 166.19, 166.18, 166.15, 166.15, 166.12, 166.13, 166.08, 166.08, 166.06, 166.06..
->```
+> ```
 
 ---
 
-## <a id="getlogreturnssize"></a> [getLogReturnsSize(symbol)](#member-functions)
+## <a id="get_log_returns_size"></a> [get_log_returns_size(symbol)](#member-functions)
 
-This method returns the number of log returns currently sampled for the requested symbol.  A call to [requestSamplePrices(symbols, samplingFrequency, samplingWindow)](#requestsampleprices) is required before using this function. The result will not exceed the `samplingWindow` size of the sample prices request, minus 1.
+This method returns the number of log returns currently sampled for the requested symbol.  A call to [request_sample_prices(symbols, samplingFrequency, samplingWindow)](#request_sample_prices) is required before using this function. The result will not exceed the `samplingWindow` size of the sample prices request, minus 1.
 
 ### Parameters
 
@@ -939,17 +1069,19 @@ This method returns the number of log returns currently sampled for the requeste
 
 ### Example
 
-> The following example shows the usage of the getLogReturnsSize(symbol) method
->```python
-> trader.getLogReturnsSize("AAPL")  
+> The following example shows the usage of the get_log_returns_size(symbol) method
+>
+> ```python
+> trader.get_log_returns_size("AAPL")
+>
 > 30
->```
+> ```
 
 ---
 
-## <a id="getlogreturns"></a> [getLogReturns(symbol, mid_prices=False)](#member-functions)
+## <a id="get_log_returns"></a> [get_log_returns(symbol, mid_prices=False)](#member-functions)
 
-This method returns all current sampled log returns for the requested symbol. A call to [requestSamplePrices(symbols, samplingFrequency, samplingWindow)](#requestsampleprices) is required before using this function.
+This method returns all current sampled log returns for the requested symbol. A call to [request_sample_prices(symbols, samplingFrequency, samplingWindow)](#request_sample_prices) is required before using this function.
 
 ### Parameters
 
@@ -967,15 +1099,17 @@ This method returns all current sampled log returns for the requested symbol. A 
 
 ### Example
 
-> The following example shows the usage of the getLogReturns(symbol, mid_prices) method:
->```py
-> trader.getLogReturns("AAPL")
+> The following example shows the usage of the get_log_returns(symbol, mid_prices) method:
+>
+> ```python
+> trader.get_log_returns("AAPL")
+>
 > [0.0001205182285284323, 0.0, -0.00030132280940353695, 0.00012054001943262449, 0.0, -0.000241094570513134..
->```
+> ```
 
 ---
 
-## <a id="suborderbook"></a> [subOrderBook(symbol)](#member-functions)
+## <a id="sub_order_book"></a> [sub_order_book(symbol)](#member-functions)
 
 This method subscribes to the order book data stream of the requested symbol.
 
@@ -991,14 +1125,15 @@ This method subscribes to the order book data stream of the requested symbol.
 
 ### Example
 
-> The following example shows the usage of the subOrderBook(symbol) method:
->```py
-> trader.subOrderBook("AAPL")
->```
+> The following example shows the usage of the sub_order_book(symbol) method:
+>
+> ```python
+> trader.sub_order_book("AAPL")
+> ```
 
 ---
 
-## <a id="unsuborderbook"></a> [unsubOrderBook(symbol)](#member-functions)
+## <a id="unsub_order_book"></a> [unsub_order_book(symbol)](#member-functions)
 
 This method unsubscribes to the order book data stream of the requested symbol.
 
@@ -1014,14 +1149,15 @@ This method unsubscribes to the order book data stream of the requested symbol.
 
 ### Example
 
-> The following example shows the usage of the unsubOrderBook(symbol) method:
->```python
-> trader.unsubOrderBook("AAPL")
->```
+> The following example shows the usage of the unsub_order_book(symbol) method:
+>
+> ```python
+> trader.unsub_order_book("AAPL")
+> ```
 
 ---
 
-## <a id="suballorderbook"></a> [subAllOrderBook()](#member-functions)
+## <a id="sub_all_order_book"></a> [sub_all_order_book()](#member-functions)
 
 This method subscribes to all order book data streams.
 
@@ -1035,14 +1171,15 @@ NA
 
 ### Example
 
-> The following example shows the usage of the subAllOrderBook() method:
->```python
-> trader.subAllOrderBook()
->```
+> The following example shows the usage of the sub_all_order_book() method:
+>
+> ```python
+> trader.sub_all_order_book()
+> ```
 
 ---
 
-## <a id="unsuballorderbook"></a> [unsubAllOrderBook()](#member-functions)
+## <a id="unsub_all_order_book"></a> [unsub_all_order_book()](#member-functions)
 
 This method unsubscribes from all order book data streams.
 
@@ -1056,14 +1193,15 @@ NA
 
 ### Example
 
-> The following example shows the usage of the unsubAllOrderBook() method:
->```python
-> trader.unsubAllOrderBook()
->```
+> The following example shows the usage of the unsub_all_order_book() method:
+>
+> ```python
+> trader.unsub_all_order_book()
+> ```
 
 ---
 
-## <a id="getsubscribedorderbooklist"></a> [getSubscribedOrderBookList()](#member-functions)
+## <a id="get_subscribed_order_book_list"></a> [get_subscribed_order_book_list()](#member-functions)
 
 This method returns the list of all symbols for which an order book data stream subscription is active.
 
@@ -1077,7 +1215,8 @@ NA
 
 ### Example
 
-> The following example shows the usage of the getSubscribedOrderBookList() method:
->```python
-> trader.getSubscribedOrderBookList()
->```
+> The following example shows the usage of the get_subscribed_order_book_list() method:
+>
+> ```python
+> trader.get_subscribed_order_book_list()
+> ```
