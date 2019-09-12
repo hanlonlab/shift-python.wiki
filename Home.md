@@ -4,7 +4,7 @@ This wiki is your guide to using, and perhaps contributing to the SHIFT Python A
 
 ### Prerequisites:
 
-- [Node.js](https://nodejs.org/) or [io.js](https://iojs.org/en/index.html)
+- [Node.js](https://nodejs.org/)
 - [wkhtmltopdf](http://wkhtmltopdf.org/downloads.html) (only necessary for pdf output format)
 
 ### Installation:
