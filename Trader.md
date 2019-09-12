@@ -347,7 +347,7 @@ NA
 >         % (
 >             order.symbol,
 >             order.type,
->             order.price,
+>             price,
 >             order.size,
 >             order.executed_size,
 >             order.id,
@@ -395,7 +395,7 @@ This method returns a previously submitted order, given a user provided order ID
 >     % (
 >         order.symbol,
 >         order.type,
->         order.price,
+>         order.executed_price,
 >         order.size,
 >         order.executed_size,
 >         order.id,
