@@ -338,7 +338,7 @@ NA
 >     "Symbol\t\t\t\tType\t  Price\t\tSize\tExecuted\tID\t\t\t\t\t\t\t\t\t\t\t\t\t\t Status\t\tTimestamp"
 > )
 > for order in trader.get_submitted_orders():
->     if order.executed_size == order.size:
+>     if order.status == shift.Order.Status.FILLED:
 >         price = order.executed_price
 >     else:
 >         price = order.price
