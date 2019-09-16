@@ -10,7 +10,7 @@
 
 ```bash
 cd [directory-you-unzipped-the-package]
-conda create -n shift python=3.6 anaconda -y
+conda create -n shift python=3.7 anaconda -y
 conda activate shift
 conda update --all -y
 conda install *.tar.bz2
