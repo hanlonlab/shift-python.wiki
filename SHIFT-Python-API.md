@@ -1,8 +1,8 @@
 ## Installation:
 
 - Download our latest release from our [GitHub Releases Page](https://github.com/hanlonlab/shift-python/releases):
-    - macOS: shift-python_x.x.x_conda_macos.zip
-    - Ubuntu (including Windows Subsystem for Linux): shift-python_x.x.x_conda_linux.zip
+    - macOS: shift_python-x.x.x-conda_macos.zip
+    - Ubuntu (including Windows Subsystem for Linux): shift_python-x.x.x-conda_linux.zip
 
 - Unzip the downloaded file to somewhere you like.
 
