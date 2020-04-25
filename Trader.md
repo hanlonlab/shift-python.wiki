@@ -311,10 +311,10 @@ This method returns the estimated unrealized P&L of the current position for a g
 
 ### Example
 
-> The following example shows the usage of the get_close_price(symbol) method:
+> The following example shows the usage of the get_unrealized_pl(symbol) method:
 >
 > ```python
-> trader.get_close_price("AAPL")
+> trader.get_unrealized_pl("AAPL")
 >
 > 3.00
 > ```
