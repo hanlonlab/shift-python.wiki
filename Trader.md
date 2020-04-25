@@ -10,6 +10,7 @@
   * [get_portfolio_summary()](#get_portfolio_summary)
   * [get_portfolio_items()](#get_portfolio_items)
   * [get_portfolio_item(symbol)](#get_portfolio_item)
+  * [get_unrealized_pl(symbol="")](#get_unrealized_pl)
   * [get_submitted_orders_size()](#get_submitted_orders_size)
   * [get_submitted_orders()](#get_submitted_orders)
   * [get_order(order_id)](#get_order)
@@ -18,6 +19,7 @@
   * [get_waiting_list()](#get_waiting_list)
   * [cancel_all_pending_orders()](#cancel_all_pending_orders)
   * [get_close_price(symbol, buy, size)](#get_close_price)
+  * [get_close_price(symbol)](#get_close_price2)
   * [get_last_price(symbol)](#get_last_price)
   * [get_last_size(symbol)](#get_last_size)
   * [get_last_trade_time()](#get_last_trade_time)
@@ -289,6 +291,32 @@ This method returns an item in the portfolio, given a user provided symbol. The 
 >
 > Symbol		Shares	    Price	      P&L	Timestamp
 >   AAPL		  -100	   167.69	    -2.00	2019-04-18 20:59:59.760297
+> ```
+
+---
+
+## <a id="get_unrealized_pl"></a> [get_unrealized_pl(symbol="")](#member-functions)
+
+This method returns the estimated unrealized P&L of the current position for a given symbol. If the symbol parameter is missing, it returns the estimated unrealized P&L of the whole current porfolio.
+
+### Parameters
+
+* `symbol: str`
+
+    The symbol of the requested estimated unrealized P&L (default = "").
+
+### Return Value
+
+`float:` The estimated unrealized P&L for the requested symbol.
+
+### Example
+
+> The following example shows the usage of the get_close_price(symbol) method:
+>
+> ```python
+> trader.get_close_price("AAPL")
+>
+> 3.00
 > ```
 
 ---
@@ -572,6 +600,32 @@ This method returns what would be the closing price of a position if you were to
 >
 > ```python
 > trader.get_close_price("AAPL", True, 5)
+>
+> 166.89
+> ```
+
+---
+
+## <a id="get_close_price2"></a> [get_close_price(symbol)](#member-functions)
+
+This method returns what would be the closing price of the current position for a given symbol.
+
+### Parameters
+
+* `symbol: str`
+
+    The symbol of the requested close price.
+
+### Return Value
+
+`float:` The close price for the requested symbol.
+
+### Example
+
+> The following example shows the usage of the get_close_price(symbol) method:
+>
+> ```python
+> trader.get_close_price("AAPL")
 >
 > 166.89
 > ```
