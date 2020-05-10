@@ -991,7 +991,7 @@ This method creates a separate thread that sample prices for a given list of sym
 
 * `sampling_window: int`
 
-    The sampling window size, i.e. the number of sample prices that will be kept in memory (default = 31, minimum = 2).
+    The number of sample prices that will be kept in memory (default = 31, minimum = 2).
 
 ### Return Value
 
