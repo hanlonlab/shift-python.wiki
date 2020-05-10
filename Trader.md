@@ -30,7 +30,7 @@
   * [request_company_names()](#request_company_names)
   * [get_company_names()](#get_company_names)
   * [get_company_name(symbol)](#get_company_name)
-  * [request_sample_prices(symbols, sampling_frequency=1, sampling_window=31)](#request_sample_prices)
+  * [request_sample_prices(symbols, sampling_frequency=1.0, sampling_window=31)](#request_sample_prices)
   * [cancel_sample_prices_request(symbols)](#cancel_sample_prices_request)
   * [cancel_all_sample_prices_requests()](#cancel_all_sample_prices_requests)
   * [get_sample_prices_size(symbol)](#get_sample_prices_size)
@@ -975,7 +975,7 @@ This method returns the company name for the requested symbol. A call to [reques
 
 ---
 
-## <a id="request_sample_prices"></a> [request_sample_prices(symbols, sampling_frequency=1, sampling_window=31)](#member-functions)
+## <a id="request_sample_prices"></a> [request_sample_prices(symbols, sampling_frequency=1.0, sampling_window=31)](#member-functions)
 
 This method creates a separate thread that sample prices for a given list of symbols. These sample prices can then be used to compute statistics.
 
@@ -987,11 +987,11 @@ This method creates a separate thread that sample prices for a given list of sym
 
 * `sampling_frequency: float`
 
-    The sampling frequency, in seconds (default = 1).
+    The sampling frequency, in seconds (default = 1.0, minimum = 0.000001).
 
 * `sampling_window: int`
 
-    The sampling window size, i.e. the number of sample prices that will be kept in memory (default = 31).
+    The sampling window size, i.e. the number of sample prices that will be kept in memory (default = 31, minimum = 2).
 
 ### Return Value
 
