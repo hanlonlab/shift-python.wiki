@@ -17,7 +17,7 @@
   * [get_executed_orders(order_id)](#get_executed_orders)
   * [get_waiting_list_size()](#get_waiting_list_size)
   * [get_waiting_list()](#get_waiting_list)
-  * [cancel_all_pending_orders()](#cancel_all_pending_orders)
+  * [cancel_all_pending_orders(timeout=10)](#cancel_all_pending_orders)
   * [get_close_price(symbol, buy, size)](#get_close_price)
   * [get_close_price(symbol)](#get_close_price2)
   * [get_last_price(symbol)](#get_last_price)
@@ -550,13 +550,15 @@ NA
 
 ---
 
-## <a id="cancel_all_pending_orders"></a> [cancel_all_pending_orders()](#member-functions)
+## <a id="cancel_all_pending_orders"></a> [cancel_all_pending_orders(timeout=10)](#member-functions)
 
 This method cancels all pending orders (i.e. the current orders in the waiting list).
 
 ### Parameters
 
-NA
+* `timeout: int`
+
+    Maximum amount of time (in seconds) to wait until cancellations go through (default = 10).
 
 ### Return Value
 
