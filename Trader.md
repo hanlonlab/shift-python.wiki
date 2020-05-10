@@ -995,11 +995,11 @@ This method creates a separate thread that sample prices for a given list of sym
 
 ### Return Value
 
-`bool` : `True` if request was accepted, `False` otherwise (it will be refused if all the requested symbols are already being processed by another thread).
+`bool` : `True` if request was accepted, `False` otherwise (it will be refused if all the requested symbols are already being processed by another thread or with invalid parameter values are used).
 
 ### Example
 
-> The following example shows the usage of the request_sample_prices(symbols, sampling_frequency, sampling_window) method
+> The following example shows the usage of the request_sample_prices(symbols, sampling_frequency, sampling_window) method:
 >
 > ```python
 > trader.request_sample_prices(["AAPL", "CSCO", "INTC", "MSFT"])
