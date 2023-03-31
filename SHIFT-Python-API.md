@@ -6,7 +6,7 @@
 
 - Unzip the downloaded file to somewhere you like.
 
-- (Optional) If you use Mac/Macbook with M1/M2 chips (ARM arch), do the following before moving to the next step:
+- (For ARM Mac users) If you use Mac/Macbook with M1/M2 chips (ARM arch), do the following before moving to the next step:
 ```bash
 conda config --env --set subdir osx-64
 ```
