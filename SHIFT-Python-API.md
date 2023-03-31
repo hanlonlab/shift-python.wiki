@@ -6,6 +6,12 @@
 
 - Unzip the downloaded file to somewhere you like.
 
+- (Optional) If you use Mac/Macbook with M1/M2 chips (ARM arch), do the following before moving to the next step:
+```bash
+conda config --env --set subdir osx-64
+```
+This step makes conda to use x86_64 architecture channel(s).
+
 - In the Terminal:
 
 ```bash
